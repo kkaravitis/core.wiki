@@ -50,7 +50,7 @@ Releases are available through maven central like this:
 * annotation
 * calendarviews-parent
 * client-and-server-validation
-* datatable-autocomplete-parent
+* [[Datatable Auto Complete |datatable-autocomplete]]
 * gmap2-parent
 * googlecharts-parent
 * inmethod-grid-parent
