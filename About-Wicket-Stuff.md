@@ -27,6 +27,33 @@ The contract is that we build Java 5 modules first and then Java 6.
 
 Wicket is Apache licensed, but Wicket Stuff is not. Anyone is free to contribute and the various modules are licensed under whatever terms their authors choose. This enables authors to use some cool libraries that can never be used in Wicket Core or Wicket Extensions because their licenses are incompatible the ASF one.  The pom.xml of your project is the place to set the licence.  By default your project will be licensed under the Apache 2 license (this is inherited from the root pom.xml).
 
+## Git Workflow
+
+The main git documentation is here:
+http://git-scm.com/documentation (If you have an hour the Linus Torvalds video is fun)
+
+We are using the same topology that we used with subversion.  There is a central server (github) that has the repository and then each developer has a local working copy where they make their changes.  The difference is that in git each 'working copy' on the developers computer is a full copy of the remote repository with all of the commit, branch and tag history.
+
+```text
+Developer Git:                               GitHub
+
+Local Branch
+(core-1.4.x)     
+       |
+      \ /                      
+Remote Branch                    -->          Local Branch 
+(remotes/origin/core-1.4.x)                   (core-1.4.x)
+```
+
+From your local repository you can 'pull' changes from the GitHub Local Branch into your Remote Branch and then merge those changes into your Local Branch.
+
+If you are a committer then you can 'push' the changes (possibly several commits) you have made on your Local Branch through to GitHub which will update both your Remote Branch (a copy of the github local branch) and the GitHub Local Branch.
+
+**Important**  Git has many tools for altering the commit history of a branch.  While these are useful for local work they should not be used on the github published branches themselves. 
+
+This is because if you change the commit history of a branch that has been shared with others it will break all of those users the next time they pull down new changes.
+
+
 # Downloading Releases
 
 Releases are available through maven central like this: 
