@@ -8,7 +8,7 @@ For example, for the wicket 1.4.14 release we then release the 1.4.14 wicketstuf
 
 ## Reporting Issues
 
-Issues can be entered here: https://github.com/wicketstuff/core/issues
+Issues can be entered here: [[https://github.com/wicketstuff/core/issues]]
 
 ## Gaining Commit (Push) Access
 
@@ -30,7 +30,7 @@ Wicket is Apache licensed, but Wicket Stuff is not. Anyone is free to contribute
 ## Git Workflow
 
 The main git documentation is here:
-http://git-scm.com/documentation (If you have an hour the Linus Torvalds video is fun)
+[[http://git-scm.com/documentation]] (If you have an hour the Linus Torvalds video is fun)
 
 We are using the same topology that we used with subversion.  There is a central server (github) that has the repository and then each developer has a local working copy where they make their changes.  The difference is that in git each 'working copy' on the developers computer is a full copy of the remote repository with all of the commit, branch and tag history.
 
@@ -54,7 +54,9 @@ If you are a committer then you can 'push' the changes (possibly several commits
 This is because if you change the commit history of a branch that has been shared with others it will break all of those users the next time they pull down new changes.
 
 
-# Downloading Releases
+# Downloading Wicket Stuff Core Releases
+
+Although all participating projects are released under one umbrella you need to specify the artifactId's of interest individually (see the **Participating Projects** section below for information on the artifact names).
 
 Releases are available through maven central like this: 
 
