@@ -1,1 +1,0 @@
-This page describes how you can setup an Eclipse environment to develop and commit for wicketstuff.
