@@ -5,15 +5,16 @@ If there hasn't been a wicket release we will release a point release on the cur
 # Steps to create New Version
 
 Preliminaries:
-We are assuming that the core-1.4.x pom.xml has a version of 1.4.15-SNAPSHOT and we are going to be creating the 1.4.15 release and also a stable branch called core-1.4.x-stable that will have a version of 1.4.15.1-SNAPSHOT.
+
+We are assuming that the core-1.4.x pom.xml has a version of 1.4.15-SNAPSHOT and we are going to be creating the 1.4.15 release
 
 First we set the start point on the current 1.4 trunk:
 
 `git checkout core-1.4.x`
 
-Second we create the new stable branch
+Second we create a local branch to stage the stable release into.
 
-`git checkout -b core-1.4.15.x core-1.4.x`
+`git checkout -b core-1.4.15 core-1.4.x`
 
 Third we edit the pom.xml and change **<wicket.version>** in the properties section to be **1.4.15**.
 
@@ -72,7 +73,7 @@ GPG Passphrase: *******
 
 Seventh we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
 
-Eighth we commit the change to the **1.4.15** stable branch and tag the release:
+Eighth we commit any changes to the local **core-1.4.15** stable branch and tag the release:
 
 ```text
 git commit -a
@@ -80,16 +81,23 @@ git tag -s wicketstuff-core-1.4.15 -m "wicketstuff-core-1.4.15 release tag"
 ```
 Enter your GPG phass phrase to sign the tag using the same key used for the release
 
-Ninth we bump up the pom version of the stable branch to 1.4.15.1-SNAPSHOT and commit the changes:
+Ninth we push the release tag into github
 
 ```text
-TODO
+git push origin wicketstuff-core-1.4.15
 ```
 
-Tenth we push the new branch and tags up to github:
+Tenth we bump up the core-1.4.x pom version to **1.4.16-SNAPSHOT**:
 
 ```text
-TODO
+mvn -Pnext-version versions:set -DnewVersion=1.4.16-SNAPSHOT
+```
+
+Eleventh we commit the changes to the core-1.4.x branch and push them into github:
+
+```text
+git commit -a
+git push origin core-1.4.x
 ```
 
 
