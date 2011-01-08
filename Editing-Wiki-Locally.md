@@ -18,4 +18,6 @@ They can then be referred to using an absolute name like
 [[/path/to/image.png]]
 ```
 
+Example:  Look at the [[https://github.com/wicketstuff/core/wiki/Wicket-Stuff-Core-Release-Process]] page (/Wicket-Stuff-Core-Release-Process.md in the wiki git repository).
+
 
