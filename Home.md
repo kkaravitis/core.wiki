@@ -1,1 +1,113 @@
-test
+This is the wiki for the WicketStuff Core projects.  These are user contributed projects that are paired with Apache Wicket releases.
+
+Our release process is separate but the intent is to give end users an easy way to track a project relative to the wicket release cycle.
+
+For example, for the wicket 1.4.14 release we then release the 1.4.14 wicketstuff-core release that includes all projects and a transitive dependency on wicket 1.4.14.
+
+# Developer Information
+
+## Reporting Issues
+
+Issues can be entered here: [[https://github.com/wicketstuff/core/issues]]
+
+## Gaining Commit (Push) Access
+
+Please send an email to the wicket developer mailing list with a subject of  **Wicket Stuff commit access** and your githib.com username.
+
+## Java Version
+
+Wicket is compiled under Java 5 so the default is to have your project in the jdk-1.5-parent subdirectory.
+
+If you project has Java 6 dependencies then it should be placed into the jdk-1.6-parent subdirectory.    It is also possible to have split projects where some modules are Java 5 and others are Java 6.
+
+The contract is that we build Java 5 modules first and then Java 6.
+
+
+## Licensing
+
+Wicket is Apache licensed, but Wicket Stuff is not. Anyone is free to contribute and the various modules are licensed under whatever terms their authors choose. This enables authors to use some cool libraries that can never be used in Wicket Core or Wicket Extensions because their licenses are incompatible the ASF one.  The pom.xml of your project is the place to set the licence.  By default your project will be licensed under the Apache 2 license (this is inherited from the root pom.xml).
+
+## Git Workflow
+
+The main git documentation is here:
+[[http://git-scm.com/documentation]] (If you have an hour the Linus Torvalds video is fun)
+
+We are using the same topology that we used with subversion.  There is a central server (github) that has the repository and then each developer has a local working copy where they make their changes.  The difference is that in git each 'working copy' on the developers computer is a full copy of the remote repository with all of the commit, branch and tag history.
+
+```text
+Developer Git:                               GitHub
+
+Local Branch
+(core-1.4.x)     
+       |
+      \ /                      
+Remote Branch                    -->          Local Branch 
+(remotes/origin/core-1.4.x)                   (core-1.4.x)
+```
+
+From your local repository you can 'pull' changes from the GitHub Local Branch into your Remote Branch and then merge those changes into your Local Branch.
+
+If you are a committer then you can 'push' the changes (possibly several commits) you have made on your Local Branch through to GitHub which will update both your Remote Branch (a copy of the github local branch) and the GitHub Local Branch.
+
+**Important**  Git has many tools for altering the commit history of a branch.  While these are useful for local work they should not be used on the github published branches themselves. 
+
+This is because if you change the commit history of a branch that has been shared with others it will break all of those users the next time they pull down new changes.
+
+
+# Downloading Wicket Stuff Core Releases
+
+Although all participating projects are released under one umbrella you need to specify the artifactId's of interest individually (see the **Participating Projects** section below for information on the artifact names).
+
+Releases are available through maven central like this: 
+
+<dependency>
+<groupId>org.wicketstuff</groupId>
+<artifactId>phonebook</artifactId>
+<version>1.4.14</version>
+</dependency
+
+
+
+
+# Participating Projects
+
+(This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
+
+* progressbar-parent
+* push-parent-jdk-1.5
+* scala-extensions-parent
+* annotation
+* calendarviews-parent
+* client-and-server-validation
+* [[Datatable Auto Complete |datatable-autocomplete]]
+* gmap2-parent
+* googlecharts-parent
+* inmethod-grid-parent
+* input-events-parent
+* jslibraries
+* jquery-parent
+* jsr303-parent
+* misc
+* minis-parent
+ * objectautocomplete-parent
+ * openlayers-parent
+ * phonebook
+ * prototype
+ * scriptaculous-parent
+ * simile-timeline-parent
+* tinymce-parent
+* yui-parent
+* artwork-parent
+* yav-parent
+* plugin
+* sitemap-xml-parent
+ * multi-text-input-parent
+* shiro-security 
+* flot-parent
+* jwicket-parent
+ * mbeanview-parent
+* ddcalendar-parent
+* fixed-feedback-panel
+* maven-support
+* theme-parent
+* jasperreports-parent
