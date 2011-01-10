@@ -83,7 +83,7 @@ This is because if you change the commit history of a branch that has been share
 * annotation
 * calendarviews-parent
 * client-and-server-validation
-* [[Datatable Autocomplete | Datatable-Auto-Complete ]]
+* [[Datatable Autocomplete | Datatable-Autocomplete ]]
 * gmap2-parent
 * googlecharts-parent
 * inmethod-grid-parent
