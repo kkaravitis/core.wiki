@@ -73,7 +73,15 @@ GPG Passphrase: *******
 
 Seventh we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
 
+* `A` : Click on the **Staging Repositories** Link.
+* `B` : Observe the two (2) rows.  One is the java 5 compiled artifacts and the other is the java 6 compiled artifacts.
+* `C` : Check both repository check boxes and then click on **Close** to close the staging repositories.  
+* `D` : In B if you select a row (not the url part) you can expand this section to check the uploaded content.
+
 [[/dev/images/staging-repository.png]]
+
+* In the first phase of closing a repository you assign a comment message that is emailed to the other repository users.
+* This screen shows the second phase where the closing process is taking place.  If there are problems with the structure of the pom or versions it will be detected here and the close operation will fail.
 
 [[/dev/images/closing-repositories.png]]
 

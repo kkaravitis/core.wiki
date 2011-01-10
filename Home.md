@@ -6,16 +6,17 @@ For example, for the wicket 1.4.14 release we then release the 1.4.14 wicketstuf
 
 # User Information
 
-Although all participating projects are released under the wiketstuff-core umbrella you need to specify the artifactId's of interest individually (see the **Participating Projects** section below for information on the artifact names).
+Although all participating projects are released under the wiketstuff-core umbrella you need to specify the artifacts of interest individually (see the **Participating Projects** section below for information on the artifact names).
 
 Releases are available through maven central like this: 
 
+```text
 <dependency>
 <groupId>org.wicketstuff</groupId>
 <artifactId>phonebook</artifactId>
 <version>1.4.14</version>
-</dependency
-
+</dependency>
+```
 
 # Developer Information
 
@@ -77,7 +78,7 @@ This is because if you change the commit history of a branch that has been share
 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
 
-* progressbar-parent
+* [[Progressbar | Progressbar]]
 * push-parent-jdk-1.5
 * scala-extensions-parent
 * annotation
