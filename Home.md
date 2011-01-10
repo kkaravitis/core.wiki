@@ -26,9 +26,9 @@ Issues can be entered here: [[https://github.com/wicketstuff/core/issues]]
 
 ## Editing the Wiki
 
-Changes to pages in this wiki can be modified by developers with `push` access.  Simple changes can be done using the edit and new page functionality within github.  
+Changes to pages in this wiki can be modified by any github user.  Simple changes can be done using the edit and new page functionality within github.  
 
-Inserting images needs to be done by checking out the wiki git repository.  See [[Editing Wiki Locally | Editing-Wiki-Locally ]] for more instructions.
+Inserting images needs to be done by checking out the wiki git repository (you will need push access to submit changes this way).  See [[Editing Wiki Locally | Editing-Wiki-Locally ]] for more instructions.
 
 ## Gaining Commit (Push) Access
 
