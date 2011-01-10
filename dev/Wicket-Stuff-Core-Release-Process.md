@@ -73,9 +73,9 @@ GPG Passphrase: *******
 
 Seventh we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
 
-[[/images/staging-repository.png]]
+[[/dev/images/staging-repository.png]]
 
-[[/images/closing-repositories.png]]
+[[/dev/images/closing-repositories.png]]
 
 Eighth we commit any changes to the local **core-1.4.15** stable branch and tag the release:
 

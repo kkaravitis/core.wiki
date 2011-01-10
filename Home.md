@@ -4,11 +4,30 @@ Our release process is separate but the intent is to give end users an easy way 
 
 For example, for the wicket 1.4.14 release we then release the 1.4.14 wicketstuff-core release that includes all projects and a transitive dependency on wicket 1.4.14.
 
+# User Information
+
+Although all participating projects are released under the wiketstuff-core umbrella you need to specify the artifactId's of interest individually (see the **Participating Projects** section below for information on the artifact names).
+
+Releases are available through maven central like this: 
+
+<dependency>
+<groupId>org.wicketstuff</groupId>
+<artifactId>phonebook</artifactId>
+<version>1.4.14</version>
+</dependency
+
+
 # Developer Information
 
 ## Reporting Issues
 
 Issues can be entered here: [[https://github.com/wicketstuff/core/issues]]
+
+## Editing the Wiki
+
+Changes to pages in this wiki can be modified by developers with `push` access.  Simple changes can be done using the edit and new page functionality within github.  
+
+Inserting images needs to be done by checking out the wiki git repository.  See [[/dev/Editing-Wiki-Locally.md]] for more instructions.
 
 ## Gaining Commit (Push) Access
 
@@ -54,21 +73,6 @@ If you are a committer then you can 'push' the changes (possibly several commits
 This is because if you change the commit history of a branch that has been shared with others it will break all of those users the next time they pull down new changes.
 
 
-# Downloading Wicket Stuff Core Releases
-
-Although all participating projects are released under one umbrella you need to specify the artifactId's of interest individually (see the **Participating Projects** section below for information on the artifact names).
-
-Releases are available through maven central like this: 
-
-<dependency>
-<groupId>org.wicketstuff</groupId>
-<artifactId>phonebook</artifactId>
-<version>1.4.14</version>
-</dependency
-
-
-
-
 # Participating Projects
 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
@@ -79,7 +83,7 @@ Releases are available through maven central like this:
 * annotation
 * calendarviews-parent
 * client-and-server-validation
-* [[Datatable Auto Complete |datatable-autocomplete]]
+* [[Datatable Auto Complete |/projects/Datatable-Autocomplete.md]]
 * gmap2-parent
 * googlecharts-parent
 * inmethod-grid-parent
