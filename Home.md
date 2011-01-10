@@ -27,7 +27,7 @@ Issues can be entered here: [[https://github.com/wicketstuff/core/issues]]
 
 Changes to pages in this wiki can be modified by developers with `push` access.  Simple changes can be done using the edit and new page functionality within github.  
 
-Inserting images needs to be done by checking out the wiki git repository.  See [[/dev/Editing-Wiki-Locally.md]] for more instructions.
+Inserting images needs to be done by checking out the wiki git repository.  See [[Editing Wiki Locally | Editing-Wiki-Locally ]] for more instructions.
 
 ## Gaining Commit (Push) Access
 
@@ -83,7 +83,7 @@ This is because if you change the commit history of a branch that has been share
 * annotation
 * calendarviews-parent
 * client-and-server-validation
-* [[Datatable Auto Complete | Datatable-Autocomplete.md]]
+* [[Datatable Autocomplete | Datatable-Auto-Complete ]]
 * gmap2-parent
 * googlecharts-parent
 * inmethod-grid-parent
