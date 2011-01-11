@@ -73,6 +73,13 @@ If you are a committer then you can 'push' the changes (possibly several commits
 
 This is because if you change the commit history of a branch that has been shared with others it will break all of those users the next time they pull down new changes.
 
+## Alternate Workflow
+
+You can **fork** the project in github, make your changes and then create a pull request from your fork of the project.
+
+## Helpful Git Commands
+
+Some useful git commands are located on the [[Helpful-Git-Commands]] page.
 
 # Participating Projects
 
