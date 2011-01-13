@@ -1,3 +1,7 @@
+# Helpful Git Commands
+
+This page contains useful git commands.
+
 # Get back the previous version of a file that has been deleted.
 
 In Jan 2011 we deleted all of the hidden eclipse files from the repository and added them into the `/.gitignore` file.
