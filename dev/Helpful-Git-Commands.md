@@ -48,3 +48,60 @@ A clone of wicketstuff-core/push-parent project.
 The aim is to upgrade it to latest Cometd and Jetty versions.
 
 ```
+
+# Port Features from core-1.4.x into master
+
+As we get started with 1.5 releases much of the content in the master branch is from when the branch was originally split from the core-1.4.x branch.
+
+Since most development has occured on the core-1.4.x branch it is likely to be common that we want to merge the changes from the core-1.4.x branch back into master.
+
+Approach:
+* Create a new project-1.4.x branch from core-1.4.x
+* Use `git filter-branch --subdirectory-filter jdk-1.5-parent/module` to create a new branch containing only the module files.
+* Switch back to master and use a subtree merge to merge the core-1.4.x module on top of the existing 1.5 module.
+* Commit everything as a squashed commit.
+
+The only downside to this approach is that the filter-branch process creates new commits so if the end result is not squashed togather it might not make sense.
+
+## In depth steps
+
+```text
+$ git checkout core-1.4.x
+
+$ git checkout -b jasperreports-parent-1.4.x core-1.4.x
+
+$ git filter-branch --subdirectory-filter jdk-1.5-parent/jasperreports-parent
+
+$ git ls-tree jasperreports-parent-1.4.x
+100644 blob 54ca1ea045a5259f66be37ce28bf6d53a2ffd5fd    .cvsignore
+100644 blob d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe    LICENSE.txt
+040000 tree 43cedd6d3f165f4361e61f0451f7fd539e729d07    jasperreports-examples
+040000 tree 42ecc877c2024ad25ff3025a811e456f3386d107    jasperreports
+040000 tree 6ddeb41e46e8d1daa9e8516ed9ae030686be752e    licenses
+100644 blob 05c303f26465dc24f0ffcf4bce1709ad9d9f8961    pom.xml
+040000 tree a90503204708143e3e0914d9bbbb78ac18f44fbc    xdocs
+
+$ git checkout master
+
+$ git merge -s subtree --squash --no-commit jasperreports-parent-1.4.x
+
+$ git status
+# On branch master
+# Changes to be committed:
+#   (use "git reset HEAD <file>..." to unstage)
+#
+#       new file:   jdk-1.5-parent/jasperreports-parent/.cvsignore
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports-examples/pom.xml
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/pom.xml
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/EmbeddedJRReport.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/JRConcreteResource.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/JRImageResource.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/JRResource.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/pom.xml
+
+"Note that the pom's have changed so you will have to change them pack to 1.5-SNAPSHOT"
+
+$ git commit
+<Enter a comprehensive descirption of the changes that are included>
+
+```
