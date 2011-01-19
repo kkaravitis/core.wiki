@@ -53,15 +53,19 @@ The aim is to upgrade it to latest Cometd and Jetty versions.
 
 As we get started with 1.5 releases much of the content in the master branch is from when the branch was originally split from the core-1.4.x branch.
 
-Since most development has occured on the core-1.4.x branch it is likely to be common that we want to merge the changes from the core-1.4.x branch back into master.
+Since most development has occurred on the core-1.4.x branch it is likely to be common that we want to merge the changes from the core-1.4.x branch back into master.
 
-Approach:
+**Approach:**
+
 * Create a new project-1.4.x branch from core-1.4.x
+
 * Use `git filter-branch --subdirectory-filter jdk-1.5-parent/module` to create a new branch containing only the module files.
+
 * Switch back to master and use a subtree merge to merge the core-1.4.x module on top of the existing 1.5 module.
+
 * Commit everything as a squashed commit.
 
-The only downside to this approach is that the filter-branch process creates new commits so if the end result is not squashed togather it might not make sense.
+The only downside to this approach is that the filter-branch process creates new commits so if the end result is not squashed together it might not make sense.
 
 ## In depth steps
 
@@ -82,9 +86,11 @@ $ git ls-tree jasperreports-parent-1.4.x
 040000 tree a90503204708143e3e0914d9bbbb78ac18f44fbc    xdocs
 
 $ git checkout master
+```
 
-$ git merge -s subtree --squash --no-commit jasperreports-parent-1.4.x
+* From the root directory run the merge command `git merge -s subtree --squash --no-commit jasperreports-parent-1.4.x`.
 
+```text
 $ git status
 # On branch master
 # Changes to be committed:
@@ -93,15 +99,21 @@ $ git status
 #       new file:   jdk-1.5-parent/jasperreports-parent/.cvsignore
 #       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports-examples/pom.xml
 #       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/pom.xml
-#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/EmbeddedJRReport.java
-#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/JRConcreteResource.java
-#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/JRImageResource.java
-#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/wicketstuff/jasperreports/JRResource.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/
+wicketstuff/jasperreports/EmbeddedJRReport.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/
+wicketstuff/jasperreports/JRConcreteResource.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/
+wicketstuff/jasperreports/JRImageResource.java
+#       modified:   jdk-1.5-parent/jasperreports-parent/jasperreports/src/main/java/org/
+wicketstuff/jasperreports/JRResource.java
 #       modified:   jdk-1.5-parent/jasperreports-parent/pom.xml
-
-"Note that the pom's have changed so you will have to change them pack to 1.5-SNAPSHOT"
-
-$ git commit
-<Enter a comprehensive descirption of the changes that are included>
-
 ```
+
+* **Note** that the pom's have changed back to 1.4-SNAPSHOT so you will have to change them back to 1.5-SNAPSHOT
+
+* After making the changes to the pom.xml's you can commit the merge `git commit`.  Write a single commit message to represent the changes merged in from the core-1.4.x branch.  Build up a description based on the squashed commits that make up the initial message.
+
+
+
+
