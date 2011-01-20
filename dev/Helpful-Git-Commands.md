@@ -114,6 +114,16 @@ wicketstuff/jasperreports/JRResource.java
 
 * After making the changes to the pom.xml's you can commit the merge `git commit`.  Write a single commit message to represent the changes merged in from the core-1.4.x branch.  Build up a description based on the squashed commits that make up the initial message.
 
+# Reverting a commit
+
+If you committed something that is wrong to a public branch the only way to undo it is to create a new commit that undoes the damage.
+
+Steps:
+
+* You get the **SHA1** of the commit that was made in error.
+
+* You run `git revert <SHA1>` and then if there are conflicts resolve them with `git mergetool`.
+
 
 
 
