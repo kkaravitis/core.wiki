@@ -25,6 +25,89 @@ the latest committed values for each file.  If you want to see what your latest 
 * `/dev` This is the directory for topics related to wicketstuff/core development like releases and this document.
 * `/projects` This is a directory for holding each projects top level pages.
 
+## Project Pages
+
+Each project should have its own page located in `/projects/ProjectName.md`.
+
+Images for each project should be placed into the `/projects/images/project-parent/` directory.
+
+The Home page `/Home.md` should be updated with a link to the project.
+
+### Project Page Markdown Template
+
+```text
+# Overview
+
+Description of the project and a representative picture of the control:
+
+
+[[/projects/images/project-parent/project-screenshot.png]]
+
+# Maven Artifacts
+
+* project-parent
+* project
+* project-examples
+
+ 
+# Documentation
+
+## Maven Stable
+ ```xml
+<dependency>
+    <groupId>org.wicketstuff</groupId>
+    <artifactId>project</artifactId>
+    <version>1.4.14</version>
+</dependency>
+
+ ```
+
+## Maven Development
+
+ ```xml
+<dependency>
+    <groupId>org.wicketstuff</groupId>
+    <artifactId>project</artifactId>
+    <version>1.4-SNAPSHOT</version>
+</dependency>
+
+<repository>
+	<id>wicketstuff-core-snapshots</id>
+	<url>ttps://oss.sonatype.org/content/repositories/snapshots</url>
+	<snapshots>
+		<enabled>true</enabled>
+	</snapshots>		
+</repository>
+ ```
+
+## Java
+ ```java
+
+// Example in Java of how the component can be used.
+ ```
+
+## HTML
+ ```html
+<!-- HTML example of how the component can be attached to markup -->
+<div wicket:id="grid"></div>
+ ```
+
+# Project Maintainers
+
+The list of project maintainers.  A good starting point would be the contents of the project/pom.xml.  
+Or it could list historical contributors.
+
+# Source Code
+
+## core-1.4.x Branch
+
+Path on github to core-1.4.x version of the project files.
+
+## master Branch
+
+Path on githun to master version of the project files.
+```
+
 ## Page Links
 
 ```text
