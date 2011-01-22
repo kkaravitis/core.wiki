@@ -1,4 +1,3 @@
-# Overview
 
 The Google Charts Project allows creation of charts using the [[Google Chart API | http://code.google.com/apis/chart/ ]].
 
