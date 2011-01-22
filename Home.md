@@ -118,7 +118,7 @@ Some useful git commands are located on the [[Helpful-Git-Commands]] page.
 * [[Datatable Autocomplete | Datatable-Autocomplete ]]
 * gmap2-parent
 * googlecharts-parent
-* inmethod-grid-parent
+* [[InMethodGrid | InMethodGrid]]
 * input-events-parent
 * jslibraries
 * jquery-parent
