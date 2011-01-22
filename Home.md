@@ -4,11 +4,11 @@ Our release process is separate but the intent is to give end users an easy way 
 
 For example, for the wicket 1.4.14 release we then release the 1.4.14 wicketstuff-core release that includes all projects and a transitive dependency on wicket 1.4.14.
 
-# User Information
+# Downloading Releases
 
 Although all participating projects are released under the wiketstuff-core umbrella you need to specify the artifacts of interest individually (see the **Participating Projects** section below for information on the artifact names).
 
-Releases are available through maven central like this: 
+Releases are available through [[maven central|http://repo2.maven.org/maven2/org/wicketstuff]] like this: 
 
 ```text
 <dependency>
@@ -16,6 +16,28 @@ Releases are available through maven central like this:
 <artifactId>phonebook</artifactId>
 <version>1.4.14</version>
 </dependency>
+```
+
+## Downloading Snapshot Releases
+
+Presently there are two snapshot versions available:
+
+* 1.4-SNAPSHOT that tracks wicket 1.4-SNAPSHOT
+
+* 1.5-SNAPSHOT that tracks wicket 1.5-SNAPSHOT
+
+Both are available through the [[OSS Sonatype Snapshot Repository| https://oss.sonatype.org/content/repositories/snapshots/org/wicketstuff/wicketstuff-core/ ]].
+
+You can use them by adding the following `<repository>` to your own projects `pom.xml`:
+
+```xml
+<repository>
+	<id>wicketstuff-core-snapshots</id>
+	<url>ttps://oss.sonatype.org/content/repositories/snapshots</url>
+	<snapshots>
+		<enabled>true</enabled>
+	</snapshots>		
+</repository>
 ```
 
 # Developer Information
