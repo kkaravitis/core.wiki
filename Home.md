@@ -123,6 +123,14 @@ You can **fork** the project in github, make your changes and then create a pull
 
 Some useful git commands are located on the [[Helpful-Git-Commands]] page.
 
+## Release Process
+
+Development proceeds along the **core-1.4.x** and **master** branches.  On at least a monthly basis a release is cut on each branch.  
+
+As a developer you don't need to care about what the next release is.  Once you commit changes they will be included automatically in the **next** release on that branch.
+
+The release version will match the current wicket release if the wicket release is new.   Otherwise it will be a point release like 1.4.9.1 which still matched wicket 1.4.9 but included wicketstuff core changes committed after 1.4.9 was released.
+
 # Participating Projects
 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
