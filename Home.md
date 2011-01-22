@@ -109,7 +109,7 @@ Some useful git commands are located on the [[Helpful-Git-Commands]] page.
 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
 
-* [[Progressbar | Progressbar]]
+* [[Progress Bar | Progressbar]]
 * push-parent-jdk-1.5
 * scala-extensions-parent
 * annotation
@@ -117,8 +117,8 @@ Some useful git commands are located on the [[Helpful-Git-Commands]] page.
 * client-and-server-validation
 * [[Datatable Autocomplete | Datatable-Autocomplete ]]
 * gmap2-parent
-* googlecharts-parent
-* [[InMethodGrid | InMethodGrid]]
+* [[Google Charts | GoogleCharts]]
+* [[In Method Grid | InMethodGrid]]
 * input-events-parent
 * jslibraries
 * jquery-parent
