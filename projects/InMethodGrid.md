@@ -1,5 +1,3 @@
-# Overview
-
 A data grid component with the following features:
 
 * Fully Ajaxified
