@@ -1,3 +1,5 @@
+[[/dev/images/wicketstuff-logo.png]]
+
 This is the wiki for the WicketStuff Core projects.  These are user contributed projects that are paired with Apache Wicket releases.
 
 Our release process is separate but the intent is to give end users an easy way to track a project relative to the wicket release cycle.
