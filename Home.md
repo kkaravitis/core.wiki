@@ -20,6 +20,12 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 </dependency>
 ```
 
+## Current Stable Releases
+
+* 1.4.15 tracks wicket 1.4.15 (released Jan 3, 2011)
+
+* 1.5-RC1 tracks wicket 1.5-RC1 (released Jan 22, 2011)
+
 ## Downloading Snapshot Releases
 
 Presently there are two snapshot versions available:
