@@ -1,6 +1,3 @@
-# Progress Bar Project
-
-## Overview
 
 Wicketstuff progressbar provides a progress bar component for wicket.
 
