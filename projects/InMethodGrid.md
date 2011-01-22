@@ -1,3 +1,5 @@
+# In Method Grid Project
+
 A data grid component with the following features:
 
 * Fully Ajaxified
