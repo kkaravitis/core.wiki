@@ -26,6 +26,18 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 
 * 1.5-RC1 tracks wicket 1.5-RC1 (released Jan 22, 2011)
 
+All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
+
+```xml
+<repository>
+	<id>wicketstuff-core-releases</id>
+	<url>https://oss.sonatype.org/content/repositories/releases</url>
+	<releases>
+		<enabled>true</enabled>
+	</releases>		
+</repository>
+```
+
 ## Downloading Snapshot Releases
 
 Presently there are two snapshot versions available:
