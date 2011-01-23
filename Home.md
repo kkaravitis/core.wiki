@@ -85,9 +85,20 @@ If you project has Java 6 dependencies then it should be placed into the jdk-1.6
 The contract is that we build Java 5 modules first and then Java 6.
 
 
+## How to contribute a new project
+
+Create a new subdirectory in `jdk-1.5-parent` or jdk-1.6-parent` to contain your project artifacts.  The suggested structure is:
+
+* `/yourproject-parent` with a **pom** packaging.
+* `/yourproject-parent/yourproject` with a **jar** packaging
+* `/yourproject-parent/yourproject-examples` with a **war** packaged web application that demonstrates your project.
+
+Then edit the **modules** section of the `jdk-1.5-parent/pom.xml` or `jdk-1.6-parent/pom.xml` to include the top level directory of your project.  This is what tells the core build process to also process your module and is what will get your project included in the SNAPSHOT and release versions of wicketstuff-core.
+
+
 ## Licensing
 
-Wicket is Apache licensed, but Wicket Stuff is not. Anyone is free to contribute and the various modules are licensed under whatever terms their authors choose. This enables authors to use some cool libraries that can never be used in Wicket Core or Wicket Extensions because their licenses are incompatible the ASF one.  The pom.xml of your project is the place to set the licence.  By default your project will be licensed under the Apache 2 license (this is inherited from the root pom.xml).
+Wicket is Apache licensed, but Wicket Stuff is not. Anyone is free to contribute and the various modules are licensed under whatever terms their authors choose. This enables authors to use some cool libraries that can never be used in Wicket Core or Wicket Extensions because their licenses are incompatible the ASF one.  The pom.xml of your project is the place to set the license.  By default your project will be licensed under the Apache 2 license (this is inherited from the root pom.xml). Override this setting in your parent pom if you want a different license.
 
 ## Git Workflow
 
