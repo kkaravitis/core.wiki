@@ -36,7 +36,7 @@ The Home page `/Home.md` should be updated with a link to the project.
 ### Project Page Markdown Template
 
 ```text
-# Overview
+# Project Name With White Space  (this shows up in the Pages listing as the name of the page)
 
 Description of the project and a representative picture of the control:
 
