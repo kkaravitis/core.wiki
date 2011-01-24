@@ -147,40 +147,40 @@ The release version will match the current wicket release if the wicket release 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
 
 * [[Progress Bar | Progressbar]]
-* push-parent-jdk-1.5
-* scala-extensions-parent
-* annotation
-* calendarviews-parent
-* client-and-server-validation
+* [[Push | Push]]
+* [[Scala Extensions | ScalaExtensions]]
+* [[Annotation | Annotation ]]
+* [[Calendar Views | CalendarViews]]
+* [[Client and Server Validation | ClientAndServerValidation ]]
 * [[Datatable Autocomplete | Datatable-Autocomplete ]]
-* gmap2-parent
+* [[Google Maps v2 | GMap2 ]]
 * [[Google Charts | GoogleCharts]]
 * [[In Method Grid | InMethodGrid]]
-* input-events-parent
-* jslibraries
-* jquery-parent
-* jsr303-parent
-* misc
-* minis-parent
- * objectautocomplete-parent
- * openlayers-parent
- * phonebook
- * prototype
- * scriptaculous-parent
- * simile-timeline-parent
-* tinymce-parent
-* yui-parent
-* artwork-parent
-* yav-parent
-* plugin
-* sitemap-xml-parent
- * multi-text-input-parent
-* shiro-security 
-* flot-parent
-* jwicket-parent
- * mbeanview-parent
-* ddcalendar-parent
-* fixed-feedback-panel
-* maven-support
-* theme-parent
-* jasperreports-parent
+* [[Input Events | InputEvents]]
+* [[ JSLibraries | JSLibraries]]
+* [[ JQuery | JQuery]]
+* [[JSR-303 | JSR303]] 
+* [[ Misc | Misc ]]
+* [[ Minis | Minis ]] 
+* [[ Object Auto Complete | ObjectAutoComplete ]] 
+* [[ Open Layers | OpenLayers ]]
+* [[ Phonebook | Phonebook ]]
+* [[ Prototype | Prototype ]]
+* [[ Scriptaculous | Scriptaculous ]]
+* [[ Simile Timeline | SimileTimeline ]]
+* [[ Tiny MCE | TinyMCE ]]
+* [[YUI | YUI ]]
+* [[ Artwork | Artwork ]]
+* [[ YAV | YAV ]]
+* [[ Plugin | Plugin ]]
+* [[ Site Map XML | SiteMapXML ]]
+* [[ Multi-Line Text Input | MultiTextInput ]]
+* [[ Shiro Security | ShiroSecurity ]] 
+* [[ Flot | Flot ]]
+* [[jWicket | jWicket ]]
+* [[ MBean View | MBeanView ]] 
+* [[ DDCalendar | DDCalendar ]]
+* [[ Fixed Feedback | FixedFeedback ]]
+* [[ Maven Support | MavenSupport ]]
+* [[ Theme | Theme ]]
+* [[ Jasper Reports | JasperReports ]]
