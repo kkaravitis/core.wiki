@@ -56,13 +56,9 @@ These instructions are useful if you want to import an older wicketstuff project
 ** Approach: **
 
 * Add the external git repository as a remote
-
 * Fetch the remote branches
-
 * Create a local branch from the target remote branch.
-
 * Use `git filter-branch --subdirectory-filter` to extract a branch containing only the subdirectory of interest.
-
 * Import the entire filtered branch as one **squashed** commit against the wicketstuff branch.
 
 ## In depth steps
@@ -132,11 +128,8 @@ Since most development has occurred on the core-1.4.x branch it is likely to be 
 **Approach:**
 
 * Create a new project-1.4.x branch from core-1.4.x
-
 * Use `git filter-branch --subdirectory-filter jdk-1.5-parent/module` to create a new branch containing only the module files.
-
 * Switch back to master and use a subtree merge to merge the core-1.4.x module on top of the existing 1.5 module.
-
 * Commit everything as a squashed commit.
 
 The only downside to this approach is that the filter-branch process creates new commits so if the end result is not squashed together it might not make sense.
@@ -185,7 +178,6 @@ wicketstuff/jasperreports/JRResource.java
 ```
 
 * **Note** that the pom's have changed back to 1.4-SNAPSHOT so you will have to change them back to 1.5-SNAPSHOT
-
 * After making the changes to the pom.xml's you can commit the merge `git commit`.  Write a single commit message to represent the changes merged in from the core-1.4.x branch.  Build up a description based on the squashed commits that make up the initial message.
 
 # Reverting a commit
@@ -195,7 +187,6 @@ If you committed something that is wrong to a public branch the only way to undo
 Steps:
 
 * You get the **SHA1** of the commit that was made in error.
-
 * You run `git revert <SHA1>` and then if there are conflicts resolve them with `git mergetool`.
 
 
