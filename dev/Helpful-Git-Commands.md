@@ -49,7 +49,81 @@ The aim is to upgrade it to latest Cometd and Jetty versions.
 
 ```
 
-# Port Features from core-1.4.x into master
+# Import a New project from an external git repository
+
+These instructions are useful if you want to import an older wicketstuff project from the [[sandbox | https://github.com/wicketstuff/sandbox ]] repository.  But it could work for any external git repository.
+
+** Approach: **
+
+* Add the external git repository as a remote
+
+* Fetch the remote branches
+
+* Create a local branch from the target remote branch.
+
+* Use `git filter-branch --subdirectory-filter` to extract a branch containing only the subdirectory of interest.
+
+* Import the entire filtered branch as one **squashed** commit against the wicketstuff branch.
+
+## In depth steps
+
+In this case we are importing the **wicketstuff-dojo** project from the [[sandbox | https://github.com/wicketstuff/sandbox ]] in the wicketstuff-dojo subdirectory into the jdk-1.5-parent/dojo-parent directory of the **master** branch.
+
+```text
+
+$ git remote add sandbox git://github.com/wicketstuff/sandbox.git
+
+$ git fetch sandbox
+
+$ git checkout -b wicketstuff-dojo sandbox/master
+
+$ git filter-branch --subdirectory-filter wicketstuff-dojo
+
+$ ls
+
+LICENSE.txt  pom.xml  wicketstuff-dojo-api  wicketstuff-dojo-resources
+
+```
+
+At this point we have a new branch called wicketstuff-dojo that contains the rewritten history for only that module.
+
+But we have differnent naming conventions for the core project (i.e. we need to strip off the leading wicketstuff- parts of the project names and artifact names).
+
+```text
+
+$ gvim pom.xml */pom.xml
+
+[Edit the contents of the pom to change wicketstuff-dojo-api to dojo-api etc. ]
+
+$ git commit -a -m "preparations for inclusion into wicketstuff-core"
+
+```
+
+Now we are ready to import the **wicketstuff-dojo** branch contents into the jdk-1.5-parent/dojo-parent directory of the **master** branch.
+
+```text
+$ git merge -s ours --no-commit --squash wicketstuff-dojo
+Squash commit -- not updating HEAD
+Automatic merge went well; stopped before committing as requested
+
+$ git read-tree --prefix=jdk-1.5-parent/dojo-parent -u wicketstuff-dojo
+
+$ ls jdk-1.5-parent/dojo-parent
+
+LICENSE.txt  pom.xml  dojo-api  dojo-resources
+
+$ git status
+... confirm the correct/expected files are going to be added ...
+
+$ git commit
+[ modify the commit message to somthing suitably descriptive ]
+
+```
+
+At this point the module is in the master branch.  You should make sure that the code still compiles and if so then either push the commits into the wicketstuff/core repository or issue a pull request from your repository.
+
+
+# Port Features from core-1.4.x into master (on top of an existing code)
 
 As we get started with 1.5 releases much of the content in the master branch is from when the branch was originally split from the core-1.4.x branch.
 
