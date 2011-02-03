@@ -182,3 +182,4 @@ The release version will match the current wicket release if the wicket release 
 * [[ Maven Support | MavenSupport ]]
 * [[ Theme | Theme ]]
 * [[ Jasper Reports | JasperReports ]]
+* [[ DataTables | DataTables ]]
