@@ -23,7 +23,7 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 ## Current Stable Releases
 
 * 1.4.15 tracks wicket 1.4.15 (released Jan 3, 2011)
-* 1.5-RC1 tracks wicket 1.5-RC1 (released Jan 22, 2011)
+* 1.5-RC1.1 tracks wicket 1.5-RC1 (released Feb 5, 2011)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
 
