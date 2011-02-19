@@ -63,5 +63,8 @@ authenticationManagerRef.get().authenticate(token);
 AbstractRememberMeServices rememberMeServices = rememberMeServicesRef.get();
 ```
 
+### Dependencies
+Wicketstuff-springreference depends on wicket-core 1.5-RC1<= and spring-web 3.0<=.
+
 ### Further reading
 For more info see the javadoc of SpringReference and SpringReferenceSupporter classes. For a complete @SpringBean - SpringReference example see the "wicketstuff-springreference-examples" web application.
