@@ -1,3 +1,5 @@
+# SpringReference Project
+
 ### About
 The wicketstuff-springreference module can be used to integrate a wicket web application with spring. It is independent from wicket-spring and can be used for cases where @SpringBean is not an option.
 
