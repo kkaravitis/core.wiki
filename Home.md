@@ -179,6 +179,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Shiro Security | ShiroSecurity ]] 
 * [[ Simile Timeline | SimileTimeline ]]
 * [[ Site Map XML | SiteMapXML ]]
+* [[ SpringReference | SpringReference ]]
 * [[ Theme | Theme ]]
 * [[ Tiny MCE | TinyMCE ]]
 * [[ YAV | YAV ]]
