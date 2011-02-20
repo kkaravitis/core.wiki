@@ -18,7 +18,7 @@ Caused by: java.lang.IllegalArgumentException: No visible constructors in class 
 	at net.sf.cglib.proxy.Enhancer.generateClass(Enhancer.java:448)
 ```
 
-The SpringReference class from wicketstuff-springresource is not annotation/dyanmic proxy based so it works in all cases (but using it does not look that cool as an annotation). Because SpringReference does not depend on IComponentInstantiationListener-s and looks up beans lazily it could also be slightly faster than @SpringBean.
+The SpringReference class from wicketstuff-springreference is not annotation/dynamic proxy based so it works in all cases (but using it does not look that cool as an annotation). Because SpringReference does not depend on IComponentInstantiationListener-s and looks up beans lazily it could also be slightly faster than @SpringBean.
 
 ### Maven snippet
 Add this to your pom.xml:
