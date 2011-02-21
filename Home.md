@@ -162,6 +162,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ JSLibraries | JSLibraries]]
 * [[JSR-303 | JSR303]] 
 * [[jWicket | jWicket ]]
+* [[ Logback | Logback ]]
 * [[ Maven Support | MavenSupport ]]
 * [[ MBean View | MBeanView ]] 
 * [[ Minis | Minis ]] 
