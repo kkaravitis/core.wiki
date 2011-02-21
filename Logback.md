@@ -41,7 +41,7 @@ Placeholders (for example ${user.home}) in logbackConfigLocation are supported. 
 - **log-relfile.xml** (is a relative file path) -> loaded as file relative to the servlet container working directory
 
 ## WicketWebPatternEncoder
-**WicketWebPatternEncoder** is a PatternLayoutEncoder (a logback class) subclass that can be used in logback config as an encoder for an appender. Additionally to its superclass it provides support for the **"web"** conversion word. **"%web"** gets converted to a detailed String holding information extracted from the current HttpServletRequest. This involves the http method, url, query string, session id, etc. If no request is available (because for example not in a web request handling thread) the conversion word is replaced with an empty string.
+**WicketWebPatternEncoder** can automatically add detailed information about the current HttpServletRequest to the log message. This class is extending its superclass (PatternLayoutEncoder from logback) with a new conversion word: **"%web"**. If **WicketWebPatternEncoder** is configured as encoder for a logback appender the **"%web"** in pattern gets replaced with information about the current request. This involves the http method, url, query string, session id, etc. If no request is available (because for example not in a web request handling thread) the conversion word is replaced with an empty string.
 
 ### logback.xml snippet
 To use it you have to define it in your logback config (note **org.wicketstuff.logback.WicketWebPatternEncoder** and **%web**).
