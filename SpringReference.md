@@ -1,9 +1,9 @@
 # SpringReference Project
 
-### About
+## About
 The wicketstuff-springreference module can be used to integrate a wicket web application with spring. It is independent from wicket-spring and can be used for cases where @SpringBean is not an option.
 
-### Why?
+## Why?
 From wicket-spring the @SpringBean annotation together with the SpringComponentInjector class give a slick way to inject spring beans into components. However it is using a technology called "dynamic proxy" and this is not always working. This limits the usability of @SpringBean in some cases. When you hit these limitations you probably see strange exceptions like these:
 ```
 Caused by: java.lang.IllegalArgumentException: Protected method: fooMethod()V
@@ -20,7 +20,7 @@ Caused by: java.lang.IllegalArgumentException: No visible constructors in class 
 
 The SpringReference class from wicketstuff-springreference is not annotation/dynamic proxy based so it works in all cases (but using it does not look that cool as an annotation). Because SpringReference does not depend on IComponentInstantiationListener-s and looks up beans lazily it could also be slightly faster than @SpringBean.
 
-### Maven snippet
+## Maven snippet
 Add this to your pom.xml:
 ```xml
 <dependency>
@@ -30,7 +30,7 @@ Add this to your pom.xml:
 </dependency>
 ```
 
-### Java snippet
+## Java snippet
 To enable SpringReference support you have to register a SpringReferenceSupporter with your WebApplication. This can be done in the init() method:
 ```java
 public class App extends WebApplication {
@@ -65,8 +65,8 @@ authenticationManagerRef.get().authenticate(token);
 AbstractRememberMeServices rememberMeServices = rememberMeServicesRef.get();
 ```
 
-### Dependencies
+## Dependencies
 Wicketstuff-springreference depends on wicket-core 1.5-RC1<= and spring-web 3.0<=.
 
-### Further reading
+## Further reading
 For more info see the javadoc of SpringReference and SpringReferenceSupporter classes. For a complete @SpringBean - SpringReference example see the "wicketstuff-springreference-examples" web application.
