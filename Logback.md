@@ -3,6 +3,16 @@
 ## About
 The wicketstuff-logback module is the home for classes that can help with using wicket and logback together. The two important class in this module are detailed below: LogbackConfigListener for logback config relocation and WicketWebPatternEncoder to enrich your log messages with request information.
 
+## Maven snippet
+Add this to your pom.xml:
+```xml
+<dependency>
+	<groupId>org.wicketstuff</groupId>
+	<artifactId>wicketstuff-logback</artifactId>
+	<version>some-version</version>
+</dependency>
+```
+
 ## LogbackConfigListener
 **LogbackConfigListener** is a ServletContextListener that can be used in web applications to define the location of the logback configuration file. It was modelled after spring's Log4jConfigListener which is the same for log4j.
 
@@ -54,6 +64,9 @@ For the above config, if a request is available, a log would look like this (not
 	Caller+0	 at org.wicketstuff.logback.examples.HomePage.<init>(HomePage.java:19)
 	Logging is good - said the lumberjack.
 ```
+
+## Dependencies
+Wicketstuff-logback depends on wicket-core 1.5-RC1<= and logback-classic 0.9.28<=.
 
 ## Further reading
 For more info see the javadoc of the classes. For a complete example see the "wicketstuff-logback-examples" web application.
