@@ -1,7 +1,7 @@
 # Logback Project
 
 ## About
-The wicketstuff-logback module is the home for classes that can help with using wicket and logback together. The two important class in this module are detailed below: LogbackConfigListener for logback config relocation and WicketWebPatternEncoder to enrich your log messages with request information.
+The wicketstuff-logback module is the home for classes that can help with using wicket and logback together. The two important classes in this module are detailed below: LogbackConfigListener for logback config relocation and WicketWebPatternEncoder to enrich your log messages with request information.
 
 ## Maven snippet
 Add this to your pom.xml:
