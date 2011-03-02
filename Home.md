@@ -4,7 +4,7 @@ This is the wiki for the WicketStuff Core projects.  These are user contributed 
 
 Our release process is separate but the intent is to give end users an easy way to track a project relative to the wicket release cycle.
 
-For example, for the wicket 1.4.14 release we then release the 1.4.14 wicketstuff-core release that includes all projects and a transitive dependency on wicket 1.4.14.
+For example, for the wicket 1.4.15 release we then release the 1.4.15 wicketstuff-core release that includes all projects and a transitive dependency on wicket 1.4.15.
 
 # Downloading Releases
 
@@ -16,14 +16,14 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 <dependency>
 <groupId>org.wicketstuff</groupId>
 <artifactId>phonebook</artifactId>
-<version>1.4.14</version>
+<version>1.4.15</version>
 </dependency>
 ```
 
 ## Current Stable Releases
 
 * 1.4.15 tracks wicket 1.4.15 (released Jan 3, 2011)
-* 1.5-RC1.1 tracks wicket 1.5-RC1 (released Feb 5, 2011)
+* 1.5-rc2 tracks wicket 1.5-rc2 (released Feb 26, 2011)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
 
@@ -51,7 +51,7 @@ You can use them by adding the following `<repository>` to your own projects `po
 ```xml
 <repository>
 	<id>wicketstuff-core-snapshots</id>
-	<url>ttps://oss.sonatype.org/content/repositories/snapshots</url>
+	<url>https://oss.sonatype.org/content/repositories/snapshots</url>
 	<snapshots>
 		<enabled>true</enabled>
 	</snapshots>		
