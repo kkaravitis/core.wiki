@@ -14,14 +14,20 @@ Add this to your pom.xml:
 ```
 
 ## LogbackConfigListener
-**LogbackConfigListener** is a ServletContextListener that can be used in web applications to define the location of the logback configuration file. It was modelled after spring's Log4jConfigListener which is the same for log4j.
+**LogbackConfigListener** is a ServletContextListener that can be used in web applications to define the location of the logback configuration file and optionally to make the webapp's context path available as a placeholder in the logback config. **LogbackConfigListener** was modelled after spring's Log4jConfigListener which is the same for log4j.
 
 ### web.xml snippet
-It has to be defined in the **web.xml**. The config location is specified in the **"logbackConfigLocation"** contex-param.
+It has to be defined in the **web.xml**. The config location is specified in the **"logbackConfigLocation"** contex-param. The context path placeholder name can optionally be specified with **"logbackConfigContextPathKey"**.
 ```xml
 <context-param>
 	<param-name>logbackConfigLocation</param-name>
 	<param-value>/WEB-INF/log-sc.xml</param-value>
+</context-param>
+
+<!-- Optional: make context path available in logback config with ${contextPath} -->
+<context-param>
+	<param-name>logbackConfigContextPathKey</param-name>
+	<param-value>contextPath</param-value>
 </context-param>
 
 <listener>
