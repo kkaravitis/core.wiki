@@ -16,13 +16,13 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 <dependency>
 <groupId>org.wicketstuff</groupId>
 <artifactId>phonebook</artifactId>
-<version>1.4.15</version>
+<version>1.4.16</version>
 </dependency>
 ```
 
 ## Current Stable Releases
 
-* 1.4.15 tracks wicket 1.4.15 (released Jan 3, 2011)
+* 1.4.16 tracks wicket 1.4.16 (released March 2, 2011)
 * 1.5-rc2 tracks wicket 1.5-rc2 (released Feb 26, 2011)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
