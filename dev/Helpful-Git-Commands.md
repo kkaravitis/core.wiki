@@ -189,6 +189,9 @@ Steps:
 * You get the **SHA1** of the commit that was made in error.
 * You run `git revert <SHA1>` and then if there are conflicts resolve them with `git mergetool`.
 
+This is also useful when cutting point releases because sometimes there will be a divergence in the upstream wicket version and the current stable version.  For the point release we need to find (typically by a compile error showing up) the commits that changed things to the current upstream and revert them.
+
+The wicketstuff-core-1.5-rc2.1 release tag has an example of this reversion process.
 
 
 
