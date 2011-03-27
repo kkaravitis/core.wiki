@@ -72,7 +72,7 @@ Inserting images needs to be done by checking out the wiki git repository (you w
 
 ## Gaining Commit (Push) Access
 
-Please send an email to the wicket developer mailing list with a subject of  **Wicket Stuff commit access** and your githib.com username.
+Please send an email to the wicket developer mailing list with a subject of  **Wicket Stuff commit access** and your github.com username.
 
 ## Java Version
 
