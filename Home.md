@@ -156,6 +156,7 @@ The release version will match the current wicket release if the wicket release 
 * [[Datatable Autocomplete | Datatable-Autocomplete ]]
 * [[ DataTables | DataTables ]]
 * [[ DDCalendar | DDCalendar ]]
+* [[ Eidogo | Eidogo ]]
 * [[ Fixed Feedback | FixedFeedback ]]
 * [[ Flot | Flot ]]
 * [[Google Charts | GoogleCharts]]
