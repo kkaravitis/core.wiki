@@ -26,8 +26,8 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 
 ## Current Stable Releases
 
-* 1.4.16.1 tracks wicket 1.4.16 (released March 26, 2011)
-* 1.5-rc2.1 tracks wicket 1.5-rc2 (released March 26, 2011)
+* 1.4.17 tracks wicket 1.4.17 (released April 3, 2011)
+* 1.5-RC3 tracks wicket 1.5-RC3 (released April 3, 2011)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
 
@@ -94,6 +94,10 @@ Create a new subdirectory in `jdk-1.5-parent` or jdk-1.6-parent` to contain your
 * `/yourproject-parent` with a **pom** packaging.
 * `/yourproject-parent/yourproject` with a **jar** packaging
 * `/yourproject-parent/yourproject-examples` with a **war** packaged web application that demonstrates your project.
+
+The **preferred** naming convention is to not include _wicket _or _wicketstuff_ in the title, just a descriptive name.
+
+i.e. not wicketstuff-datatable-autocomplete but datatable-autocomplete.
 
 Then edit the **modules** section of the `jdk-1.5-parent/pom.xml` or `jdk-1.6-parent/pom.xml` to include the top level directory of your project.  This is what tells the core build process to also process your module and is what will get your project included in the SNAPSHOT and release versions of wicketstuff-core.
 
