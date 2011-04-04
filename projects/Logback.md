@@ -9,7 +9,7 @@ Add this to your pom.xml:
 <dependency>
 	<groupId>org.wicketstuff</groupId>
 	<artifactId>wicketstuff-logback</artifactId>
-	<version>some-version</version>
+	<version>[some-version]</version>
 </dependency>
 ```
 
@@ -86,7 +86,7 @@ A log message would look like this (note the part in the first line after the la
 ```
 
 ## Dependencies
-Wicketstuff-logback depends on wicket-core 1.5-RC1<= and logback-classic 0.9.28<=.
+Wicketstuff-logback depends on wicket-core 1.5-RC3<= and logback-classic 0.9.28<=.
 
 ## Further reading
 For more info see the javadoc of the classes. For a complete example see the "wicketstuff-logback-examples" web application.

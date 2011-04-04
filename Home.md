@@ -165,6 +165,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Flot | Flot ]]
 * [[Google Charts | GoogleCharts]]
 * [[Google Maps v2 | GMap2 ]]
+* [[Html5 | Html5 ]]
 * [[In Method Grid | InMethodGrid]]
 * [[Input Events | InputEvents]]
 * [[ JQuery | JQuery]]
