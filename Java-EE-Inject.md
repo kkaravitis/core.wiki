@@ -9,7 +9,7 @@ With JavaEE Inject you can use in your wicket components three annotations:
 
 * [[ How to use EJB annotation | How-to-use-@EJB-annotation-in-your-Wicket-components ]]
 * [[ How to use PersistenceUnit annotation | How-to-use-@PersistenceUnit-annotation ]]
-* [[ How to use Resource annotation | JavaEEInjectResannot ]]
+* [[ How to use Resource annotation | How-to-use-@Resource-annotation ]]
 
 The old example projects with Wicket 1.3-compatible source:
 
