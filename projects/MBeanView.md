@@ -1,3 +1,7 @@
 # MBean View Project
 
-TODO
+## About
+
+Jmx panel, to view and operate the applications mbeans
+
+[[mbean_screenshot.jpg]]
