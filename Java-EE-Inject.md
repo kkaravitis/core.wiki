@@ -7,7 +7,7 @@ With JavaEE Inject you can use in your wicket components three annotations:
 
 ## Documentation
 
-* [[ How to use EJB annotation | JavaEEInjectEJBannot ]]
+* [[ How to use EJB annotation | How-to-use-@EJB-annotation-in-your-Wicket-components ]]
 * [[ How to use PersistenceUnit annotation | JavaEEInjectPUannot ]]
 * [[ How to use Resource annotation | JavaEEInjectResannot ]]
 
