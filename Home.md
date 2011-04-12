@@ -179,6 +179,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ MBean View | MBeanView ]] 
 * [[ Minis | Minis ]] 
 * [[ Misc | Misc ]]
+* [[ Mootools Meiomask | Mootools-Meiomask-Plugin-Integration ]]
 * [[ Multi-Line Text Input | MultiTextInput ]]
 * [[ Object Auto Complete | ObjectAutoComplete ]] 
 * [[ Open Layers | OpenLayers ]]
