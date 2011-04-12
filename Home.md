@@ -170,7 +170,7 @@ The release version will match the current wicket release if the wicket release 
 * [[Input Events | InputEvents]]
 * [[ JQuery | JQuery]]
 * [[ Jasper Reports | JasperReports ]]
-* [[ JavaEE Inject | JavaEEInject ]]
+* [[ JavaEE Inject | Java-EE-Inject ]]
 * [[ JSLibraries | JSLibraries]]
 * [[JSR-303 | JSR303]] 
 * [[jWicket | jWicket ]]
