@@ -102,6 +102,17 @@ i.e. not wicketstuff-datatable-autocomplete but datatable-autocomplete.
 Then edit the **modules** section of the `jdk-1.5-parent/pom.xml` or `jdk-1.6-parent/pom.xml` to include the top level directory of your project.  This is what tells the core build process to also process your module and is what will get your project included in the SNAPSHOT and release versions of wicketstuff-core.
 
 
+## Code Formatting
+
+In April 2011 the wicketstuff committers decided to unify the code formatting of the different wicketstuff projects. This should be applied to existing and future projects too.
+
+The main rule is: we follow Apache Wicket style of formatting+clean up in java files. In xml, html, js, css files tab is used for indentation.
+
+These rules are currently not enforced/checked by an automated process. The main reason behind this is that contributors can use different kind of developer environments so the repo is kept IDE independent (no IDE specific files in locations where they would be picked up automatically). Devs can provide/use IDE specific settings in the config directory of the repo.
+
+To keep the code consistent from time to time the whole java code is reformatted. These formatting changes are committed/pushed separately without any functional change.
+
+
 ## Licensing
 
 Wicket is Apache licensed, but Wicket Stuff is not. Anyone is free to contribute and the various modules are licensed under whatever terms their authors choose. This enables authors to use some cool libraries that can never be used in Wicket Core or Wicket Extensions because their licenses are incompatible the ASF one.  The pom.xml of your project is the place to set the license.  By default your project will be licensed under the Apache 2 license (this is inherited from the root pom.xml). Override this setting in your parent pom if you want a different license.
