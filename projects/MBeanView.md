@@ -9,18 +9,17 @@ JMX panel, to view and operate the applications mbeans
 This JMX panel tries to access the platform MBeanServer by invoking ManagementFactory#getPlatformMBeanServer and present its structure using a tree component, and its managed beans in property panels. 
 
 ## Maven Stable
- ```xml
+```xml
 <dependency>
     <groupId>org.wicketstuff</groupId>
     <artifactId>mbeanview</artifactId>
     <version>1.4.17</version>
 </dependency>
-
- ```
+```
 
 ## Maven Development
 
- ```xml
+```xml
 <dependency>
     <groupId>org.wicketstuff</groupId>
     <artifactId>mbeanview</artifactId>
@@ -34,18 +33,17 @@ This JMX panel tries to access the platform MBeanServer by invoking ManagementFa
 		<enabled>true</enabled>
 	</snapshots>		
 </repository>
- ```
+```
 
 ## Java
- ```java
+```java
 add(new MBeansPanel("example"));
- ```
+```
 
 ## HTML
- ```html
-<!-- HTML example of how the component can be attached to markup -->
+```html
 <div wicket:id="example"></div>
- ```
+```
 
 # Project Maintainers
 
