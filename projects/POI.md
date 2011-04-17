@@ -13,12 +13,17 @@ Misc types to integrate Wicket projects to Apache POI. The project has a handler
  
 # Documentation
 
+In Wicket projects we end up creating several types of components for the same purpose: generate an HTML table component. This project aims to provide integration components to generate a POI Workbook for those. In order to understand the table structure TableComponentAsXlsHandler will parse the generated markup while trying to maintain a link between markup and Wicket components for in the table data. Even if the component only generates the table markup, TableComponentAsXlsHandler will still be able to generate a Workbook because it will use the parsed content.
+
 ##TableComponentAsXlsHandler
 Request handler that respond the specified table component as a XLS file.
 It uses an CellExporter to delegate the task of resolve and set the table data in the POI Cell component.
 
+###Pagination friendly
+If the Wicket table component set to be exported to a XLS file implements the IPageable interface, TableComponentAsXlsHandler will visit all pages in order to generate rows for the table content in every pages.
+
 ##GeneralPurposeExporter
-A general purpose exporter that parse the table HTML looking for the first most nested tag. If the tag has a correspondent Wicket component, set its model value respection its type in the POI Cell component. If the conterpart Wicket component can not be resolved, set the tag text component.
+A general purpose exporter that parse the table HTML looking for the first most nested tag. If the tag has a correspondent Wicket component, set its model value respecting its type in the POI Cell component. If the counterpart Wicket component can not be resolved, set the tag text component.
 
 ##XlsStream
 XLS file stream for a POI Workbook. It can be used to create a Wicket resource.
@@ -52,6 +57,7 @@ add(new Link<Void>("exportToXLS")
 	@Override
 	public void onClick()
 	{
+		Component tableComponent; //any Wicket component generating HTML table tag and its inner markup
 		IRequestHandler handler = new TableComponentAsXlsHandler(tableComponent);
 		RequestCycle.get().scheduleRequestHandlerAfterCurrent(handler);
 	}
