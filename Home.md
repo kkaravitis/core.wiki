@@ -195,6 +195,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Object Auto Complete | ObjectAutoComplete ]] 
 * [[ Open Layers | OpenLayers ]]
 * [[ Phonebook | Phonebook ]]
+* [[ POI Integration | POI ]]
 * [[ Plugin | Plugin ]]
 * [[Progress Bar | Progressbar]]
 * [[ Prototype | Prototype ]]
