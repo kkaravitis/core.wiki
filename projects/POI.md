@@ -2,7 +2,7 @@
 
 Misc types to integrate Wicket projects to Apache POI. The project has a handler able to respond a XLS file to a request, based in the rendered table and its data components.
 
-[[/projects/images/wicket-poi/poi-screenshot.png]]
+[[/projects/images/wicket-poi/poi-screenshot.jpg]]
 
 # Maven Artifacts
 
