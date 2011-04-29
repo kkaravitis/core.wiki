@@ -78,6 +78,26 @@ Inserting images needs to be done by checking out the wiki git repository (you w
 
 Please send an email to the wicket developer mailing list with a subject of  **Wicket Stuff commit access** and your github.com username.
 
+## Release Message
+
+When the wicketstuff-core project is released there is an announce message that is sent to the wicket users mailing list.  A part of this release message gives a brief summary of what has changed since the previous release.
+
+We use the ```git shortlog``` command that prints out the commits of interest like this:
+
+```text
+git shortlog wicketstuff-core-1.4.17..wicketstuff-core-1.4.17.1
+
+will show the changes between these two tags in a format like:
+
+user.name (# of commits):
+first line of first commit
+first line of the second commit
+...
+first line of the nth commit
+```
+
+So the first line of your commit is important since it will appear in this listing.  It should be informative about the module that is effects and a brief note about the change.  If the user is interested they can lookup the full commit message and see the full details about the change.
+
 ## Java Version
 
 Wicket is compiled under Java 5 so the default is to have your project in the jdk-1.5-parent subdirectory.
