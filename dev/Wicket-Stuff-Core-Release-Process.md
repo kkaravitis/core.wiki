@@ -112,4 +112,53 @@ git commit -a
 git push origin core-1.4.x
 ```
 
+# Creating the release message.
+
+We have a changelog directory that contains a **release-message-core-1.4-next.txt** where developers can write in custom explainations about the changes they have made.
+
+We can also use the following git command to  pull out the list of changes made between the **new-release-tag** and the **old-release-tag**.
+
+```text
+git shortlog old-release-tag..new-release-tag
+```
+
+For example the changes between 1.4.17 and 1.4.17.1 can be extracted as:
+```text
+git shortlog wicketstuff-core-1.4.17..wicketstuff-core-1.4.17.1
+
+Inaiat Henrique (2):
+      [meiomask] mootools meiomask wicket 1.4x
+      [meiomask] added mootols meiomask module to pom
+
+Isammoc (1):
+      Merged pull request #25 from lambdadaku/core-1.4.x.
+
+Michael O'Cleirigh (3):
+      datatable-autocomplete: add styling and selection capabilities.
+      datatable-autocomplete: add highlight selected row capability.
+      commit wicketstuff-core 1.4.17.1 release pom's
+
+Nick Wiedenbrueck (3):
+      [console] backport to core-1.4.x
+      [console] removed onInitilize for extension
+      Merge branch 'core-1.4.x' into console-1.4.x
+
+cretzel (3):
+      [console] fixing build dependencies
+      [console] fixing hibernate driver class
+      [console] remove java 6 dependencies
+
+lambdadaku (1):
+      Added multiple controls and map types (adapted to latest google maps     2)     - controls: 3d Zoom Control, hierarchical, navlabel, and overview map     - map types: physical, aerial, and aerial 3d
+
+seb (5):
+      wicket-shiro, wicket-minis: (license header, serialVersionUID, javadoc)
+      ServerHostNameAndTimeFilter backport
+      Merge branch 'refs/heads/core-1.4.x' of ssh://git@github.com/wicketstuff/core.git into HEAD
+      updated change log
+      minis: code cleanu
+
+```
+
+
 
