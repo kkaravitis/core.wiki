@@ -196,7 +196,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Flot | Flot ]]
 * [[Google Charts | GoogleCharts]]
 * [[Google Maps v2 | GMap2 ]]
-* [[Html5 | Html5 ]]
+* [[Html5 | Html5 ]] - Some simple components and behaviors to support HTML5.
 * [[In Method Grid | InMethodGrid]]
 * [[Input Events | InputEvents]]
 * [[ JQuery | JQuery]]
@@ -205,11 +205,11 @@ The release version will match the current wicket release if the wicket release 
 * [[ JSLibraries | JSLibraries]]
 * [[JSR-303 | JSR303]] 
 * [[jWicket | jWicket ]]
-* [[ Logback | Logback ]]
+* [[ Logback | Logback ]] - Classes that can help with using wicket and logback together.
 * [[ Maven Support | MavenSupport ]]
 * [[ MBean View | MBeanView ]] 
-* [[ Minis | Minis ]] 
-* [[ Misc | Misc ]]
+* [[ Minis | Minis ]] - A collection of assorted components and behaviors that are too small to warrant their own project.
+* [[ Misc | Misc ]] - In 1.5 this module was merged into [[Minis]].
 * [[ Mootools Meiomask | Mootools-Meiomask-Plugin-Integration ]]
 * [[ Multi-Line Text Input | MultiTextInput ]]
 * [[ Object Auto Complete | ObjectAutoComplete ]] 
@@ -225,7 +225,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Shiro Security | ShiroSecurity ]] 
 * [[ Simile Timeline | SimileTimeline ]]
 * [[ Site Map XML | SiteMapXML ]]
-* [[ SpringReference | SpringReference ]]
+* [[ SpringReference | SpringReference ]] - Alternative to @SpringBean for integrating wicket with spring.
 * [[ Theme | Theme ]]
 * [[ Tiny MCE | TinyMCE ]]
 * [[ YAV | YAV ]]
