@@ -20,13 +20,13 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 <dependency>
 <groupId>org.wicketstuff</groupId>
 <artifactId>phonebook</artifactId>
-<version>1.4.17.1</version>
+<version>1.4.17.2</version>
 </dependency>
 ```
 
 ## Current Stable Releases
 
-* 1.4.17.1 tracks wicket 1.4.17 (released April 28, 2011)
+* 1.4.17.2 tracks wicket 1.4.17 (released June 1, 2011)
 * 1.5-RC4.2 tracks wicket 1.5-RC4.2 (released May 11, 2011)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
@@ -188,7 +188,7 @@ The release version will match the current wicket release if the wicket release 
 * [[Calendar Views | CalendarViews]]
 * [[Client and Server Validation | ClientAndServerValidation ]]
 * [[ Console | Console ]]
-* [[Datatable Autocomplete | Datatable-Autocomplete ]]
+* [[Datatable Autocomplete | Datatable-Autocomplete ]] - Autocomplete using a datatable to show the options and the data coming from an in memory index (Trie).
 * [[ DataTables | DataTables ]]
 * [[ DDCalendar | DDCalendar ]]
 * [[ Eidogo | Eidogo ]]
