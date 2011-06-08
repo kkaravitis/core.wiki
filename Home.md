@@ -222,6 +222,7 @@ The release version will match the current wicket release if the wicket release 
 * [[Push | Push]]
 * [[Scala Extensions | ScalaExtensions]]
 * [[ Scriptaculous | Scriptaculous ]]
+* [[ Kryo Serializer | Kryo Serializer ]]
 * [[ Shiro Security | ShiroSecurity ]] 
 * [[ Simile Timeline | SimileTimeline ]]
 * [[ Site Map XML | SiteMapXML ]]
