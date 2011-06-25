@@ -2,6 +2,8 @@ We try and release once per month and as soon as possible following each wicket 
 
 If there hasn't been a wicket release we will release a point release on the current stable branch.
 
+Sometimes there is a divergence in the API between the current wicket snapshot and the stable release.  In this case we will try to revert commits to allow the build to work but if that doesn't work we will just wait until the next upstream release.
+
 # Steps to create New Version
 
 Preliminaries:
@@ -98,28 +100,13 @@ Ninth we push the release tag into github
 ```text
 git push origin wicketstuff-core-1.4.15
 ```
-
-Tenth we bump up the core-1.4.x pom version to **1.4.16-SNAPSHOT**:
-
-```text
-mvn -Pnext-version versions:set -DnewVersion=1.4.16-SNAPSHOT
-```
-
-Eleventh we commit the changes to the core-1.4.x branch and push them into github:
-
-```text
-git commit -a
-git push origin core-1.4.x
-```
-
 # Creating the release message.
 
-We have a changelog directory that contains a **release-message-core-1.4-next.txt** where developers can write in custom explainations about the changes they have made.
+We let **git shortlog** do the heavy lifting of what changed between the **new-release-tag** and the **old-release-tag**.
 
-We can also use the following git command to  pull out the list of changes made between the **new-release-tag** and the **old-release-tag**.
 
 ```text
-git shortlog old-release-tag..new-release-tag
+git shortlog -n old-release-tag..new-release-tag
 ```
 
 For example the changes between 1.4.17 and 1.4.17.1 can be extracted as:
@@ -159,6 +146,13 @@ seb (5):
       minis: code cleanu
 
 ```
+
+# Getting the list of new modules
+
+```
+git log --name-status --diff-filter=A wicketstuff-core-1.4.17..wicketstuff-core-1.4.17.1
+```
+Then we look for new top level directories being created and add then to the release message if found.
 
 
 
