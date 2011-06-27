@@ -214,6 +214,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Multi-Line Text Input | MultiTextInput ]]
 * [[ Object Auto Complete | ObjectAutoComplete ]] 
 * [[ Open Layers | OpenLayers ]]
+* [[ OSGi | OSGi ]]
 * [[ Phonebook | Phonebook ]]
 * [[ POI Integration | POI ]]
 * [[ Plugin | Plugin ]]
