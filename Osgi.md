@@ -2,7 +2,7 @@
 
 ## About
  
-The OSGi Integration Project lets you use Wicket in OSGi environment. It provides alternative variants of the main Wicket artifacts as OSGi bundles and some additional glue code to let your Wicket components and applications interact with the OSGi service registry.
+The OSGi Integration Project lets you use Wicket in OSGi environments. It provides alternative variants of the main Wicket artifacts as OSGi bundles and some additional glue code to let your Wicket components and applications interact with the OSGi service registry.
 
 ## Summary
 
