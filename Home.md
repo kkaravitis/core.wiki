@@ -115,9 +115,12 @@ Create a new subdirectory in `jdk-1.5-parent` or jdk-1.6-parent` to contain your
 * `/yourproject-parent/yourproject` with a **jar** packaging
 * `/yourproject-parent/yourproject-examples` with a **war** packaged web application that demonstrates your project.
 
-The **preferred** naming convention is to not include _wicket _or _wicketstuff_ in the title, just a descriptive name.
+The **preferred** naming convention for folders is to not include _wicket _or _wicketstuff_ in the title, just a descriptive name. 
+**BUT** remember to **prefix** the **artifactId** of your JAR module with _wicketstuff-_. If you want to prefix all of your artifacts, please do it.
 
 i.e. not wicketstuff-datatable-autocomplete but datatable-autocomplete.
+
+i.e. ```<artifactId>wicketstuff-datatable-autocomplete</artifactId>```
 
 Then edit the **modules** section of the `jdk-1.5-parent/pom.xml` or `jdk-1.6-parent/pom.xml` to include the top level directory of your project.  This is what tells the core build process to also process your module and is what will get your project included in the SNAPSHOT and release versions of wicketstuff-core.
 
