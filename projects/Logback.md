@@ -44,7 +44,7 @@ It has to be defined in the **web.xml**. The config location is specified in the
 </listener>
 ```
 
-Where the configuration file is a web application resource. {/WEB-INF/log-sc.xml} is a standard logback config file.
+Where the configuration file is a web application resource. `/WEB-INF/log-sc.xml` is a standard logback config file.
 
 ### logbackConfigLocation value
 Placeholders (for example ${user.home}) in logbackConfigLocation are supported. Some example locations:
