@@ -1,7 +1,13 @@
 # Logback Project
 
 ## About
-The wicketstuff-logback module is the home for classes that can help with using wicket and logback together. The two important classes in this module are detailed below: **LogbackConfigListener** for logback config relocation and **WicketWebPatternEncoder** to enrich your log messages with request information.
+The wicketstuff-logback module is the home for classes that can help with using wicket and logback together.
+
+Features:
+
+- **LogbackConfigListener** for logback config relocation
+- a new conversion word `%web` to enrich your log messages with request information
+- **ConfiguratorPage** to inspect and change effective loging level per logger online
 
 ## Maven snippet
 Add this to your pom.xml:
@@ -14,11 +20,12 @@ Add this to your pom.xml:
 ```
 
 ## LogbackConfigListener
-**LogbackConfigListener** is a ServletContextListener that can be used in web applications to define the location of the logback configuration file and optionally to make the webapp's context path available as a placeholder in the logback config. **LogbackConfigListener** was modelled after spring's Log4jConfigListener which is the same for log4j.
+**LogbackConfigListener** is a ServletContextListener that can be used in web applications to define the location of the logback configuration file and optionally to make the webapp's context path available as a placeholder in the logback config. **LogbackConfigListener** was modelled after spring's Log4jConfigListener which is the same for log4j. **LogbackConfigListener** also registers the converter **WicketWebFormattingConverter** to handle the `%web` conversion word.
 
 ### web.xml snippet
-It has to be defined in the **web.xml**. The config location is specified in the **"logbackConfigLocation"** contex-param. The context path placeholder name can optionally be specified with **"logbackConfigContextPathKey"**.
+It has to be defined in the **web.xml**. The config location is specified in the `logbackConfigLocation` contex-param. The context path placeholder name can optionally be specified with `logbackConfigContextPathKey`.
 ```xml
+<!-- Optional: using a web app resource to configure logback -->
 <context-param>
 	<param-name>logbackConfigLocation</param-name>
 	<param-value>/WEB-INF/log-sc.xml</param-value>
@@ -30,30 +37,34 @@ It has to be defined in the **web.xml**. The config location is specified in the
 	<param-value>contextPath</param-value>
 </context-param>
 
+<!-- Mandatory: adds %web handling and applies custom config location if
+	logbackConfigLocation was specified -->
 <listener>
 	<listener-class>org.wicketstuff.logback.LogbackConfigListener</listener-class>
 </listener>
 ```
 
-Where the configuration file is a web application resource. "/WEB-INF/log-sc.xml" is a standard logback config file.
+Where the configuration file is a web application resource. {/WEB-INF/log-sc.xml} is a standard logback config file.
 
 ### logbackConfigLocation value
 Placeholders (for example ${user.home}) in logbackConfigLocation are supported. Some example locations:
 
-- **/WEB-INF/log-sc.xml** (starts with '/') -> loaded from servlet context
-- **classpath:foo/log-cp.xml** (starts with "classpath:") -> loaded from classpath
+- **/WEB-INF/log-sc.xml** (starts with `/`) -> loaded from servlet context
+- **classpath:foo/log-cp.xml** (starts with `classpath:`) -> loaded from classpath
 - **file:/D:/log-absfile.xml** (is a valid url) -> loaded as url
 - **D:/log-absfile.xml** (is an absolute file path) -> loaded as absolute file
 - **log-relfile.xml** (is a relative file path) -> loaded as file relative to the servlet container working directory
 
-## WicketWebPatternEncoder
-**WicketWebPatternEncoder** can automatically add detailed information about the current HttpServletRequest to the log message. This class is extending its superclass (PatternLayoutEncoder from logback) with a new conversion word: **"%web"**. If **WicketWebPatternEncoder** is configured as encoder for a logback appender the **"%web"** in pattern gets replaced with information about the current request. This involves the http method, url, query string, session id, etc. If no request is available (because for example not in a web request handling thread) the conversion word is replaced with an empty string.
+## %web conversion word (**WicketWebFormattingConverter**)
+**WicketWebFormattingConverter** can automatically add detailed information about the current HttpServletRequest to the log message. This class can be registered with logback's **PatternLayoutEncoder** to add support for a new conversion word: `%web`. **LogbackConfigListener** does the registration at web app startup.
+
+If **PatternLayoutEncoder** is configured as encoder for a logback appender the `%web` in pattern gets replaced with information about the current request. This involves the http method, url, query string, session id, etc. If no request is available (because for example not in a web request handling thread) the conversion word is replaced with an empty string.
 
 ### logback.xml snippet
-To use it you have to define it in your logback config (note **org.wicketstuff.logback.WicketWebPatternEncoder** and **%web**).
+To use it you have to define it in your logback config (note `%web` in the pattern).
 ```xml
 <appender name="appender" class="ch.qos.logback.core.ConsoleAppender">
-	<encoder class="org.wicketstuff.logback.WicketWebPatternEncoder">
+	<encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
 		<charset>UTF-8</charset>
 		<pattern>%d|%p|%t|%c{36}|%r|%web%n\t%caller{1}\t%m%n%xEx</pattern>
 	</encoder>
@@ -85,8 +96,11 @@ A log message would look like this (note the part in the first line after the la
 	Logging is good - said the lumberjack.
 ```
 
+## ConfiguratorPage
+**ConfiguratorPage** is a wicket webpage that can be mounted in your app to do some online work with logback: inspect or modify current logging levels for each Logger registered in logback.
+
 ## Dependencies
-Wicketstuff-logback depends on wicket-core 1.5-RC3<= and logback-classic 0.9.28<=.
+Wicketstuff-logback depends on wicket-core 1.5-RC6<= and logback-classic 0.9.29<=.
 
 ## Further reading
 For more info see the javadoc of the classes. For a complete example see the "wicketstuff-logback-examples" web application.
