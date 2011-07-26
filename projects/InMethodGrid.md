@@ -3,10 +3,9 @@
 A data grid component with the following features:
 
 * Fully Ajaxified
-
 * Editable cells
-
 * Pageable
+* OSGi-ready
 
 Here is how it might look:
 
