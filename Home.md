@@ -213,6 +213,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ MBean View | MBeanView ]] 
 * [[ Minis | Minis ]] - A collection of assorted components and behaviors that are too small to warrant their own project.
 * [[ Misc | Misc ]] - In 1.5 this module was merged into [[Minis]].
+* [[ ModalX | ModalX]] - Lightweight framework for ModalWindow extensions simplifying modal form definition.
 * [[ Mootools Meiomask | Mootools-Meiomask-Plugin-Integration ]]
 * [[ Multi-Line Text Input | MultiTextInput ]]
 * [[ Object Auto Complete | ObjectAutoComplete ]] 
