@@ -187,6 +187,7 @@ The release version will match the current wicket release if the wicket release 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
 
 * [[Annotation | Annotation ]]
+* [[ BrowserId | BrowserId ]]
 * [[ Artwork | Artwork ]]
 * [[Calendar Views | CalendarViews]]
 * [[Client and Server Validation | ClientAndServerValidation ]]
