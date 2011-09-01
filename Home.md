@@ -20,16 +20,18 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 <dependency>
 <groupId>org.wicketstuff</groupId>
 <artifactId>phonebook</artifactId>
-<version>1.4.17.2</version>
+<version>1.4.18</version>
 </dependency>
 ```
 
 ## Current Stable Releases
 
-* 1.4.17.3 tracks wicket 1.4.17 (released July 13, 2011)
-* 1.5-RC5.1 tracks wicket 1.5-RC5.1 (released June 25, 2011)
+* 1.4.18 tracks wicket 1.4.18 (released August 12, 2011)
+* 1.5-RC7 tracks wicket 1.5-RC7 (released August 29, 2011)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
+
+1.5.x releases starting from 1.5-RC5.1 have renamed the artifact names to include a wicketstuff- or wicket- prefix.  This avoids confusion when inspecting the jars in the classpath where the wicketstuff and upstream jars would have had the same name.
 
 ```xml
 <repository>
