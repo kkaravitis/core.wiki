@@ -3,6 +3,7 @@ This project is an integration between [Apache Wicket](http://wicket.apache.org/
 # Usage
 Add an instance of org.wicketstuff.tagit.TagItTextField to your form.
 For example:
+
     form.add(new TagItTextField<String>("tagit", Model.of("")) {
 
             @Override
@@ -14,4 +15,4 @@ TagItTextField.getChoices(String) method implementation should return a collecti
 
 After submit the form component value is a comma separated list of all chosen values. 
 
-To override TagIt configuration you should override org.wicketstuff.tagit.TagItAjaxBehavior.getTagItConfig(). 
+To modify the default TagIt configuration you should override org.wicketstuff.tagit.TagItAjaxBehavior.getTagItConfig(). 
