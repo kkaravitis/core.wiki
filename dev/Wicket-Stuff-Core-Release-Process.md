@@ -38,6 +38,7 @@ There will be some matches because there are projects that are currently disable
 Sixth we build the release artifacts and stage them through oss.sonatype.org:
 
 A) Build the core pom.xml artifact
+
 ```text
 mvn -DperformRelease=true deploy
 ...
