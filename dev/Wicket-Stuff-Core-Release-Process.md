@@ -51,7 +51,6 @@ GPG Passphrase: *******
 B) Then the Java 5 artifacts: 
 
 ```text
-
 cd jdk-1.5-parent
 JAVA_HOME=/usr/lib/jvm/java-1.5.0-sun MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true deploy
 ...
@@ -59,7 +58,6 @@ JAVA_HOME=/usr/lib/jvm/java-1.5.0-sun MAVEN_OPTS=-Xmx512m mvn -DperformRelease=t
 [INFO] [gpg:sign {execution: sign-artifacts}]
 GPG Passphrase: *******
 ....
-
 ```
 C) Then the Java 6 artifacts:
 
@@ -71,7 +69,6 @@ JAVA_HOME=/usr/lib/jvm/java-6-sun MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true 
 [INFO] [gpg:sign {execution: sign-artifacts}]
 GPG Passphrase: *******
 ....
-
 ```
 
 Seventh we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
@@ -111,6 +108,7 @@ git shortlog -n old-release-tag..new-release-tag
 ```
 
 For example the changes between 1.4.17 and 1.4.17.1 can be extracted as:
+
 ```text
 git shortlog wicketstuff-core-1.4.17..wicketstuff-core-1.4.17.1
 
@@ -145,7 +143,6 @@ seb (5):
       Merge branch 'refs/heads/core-1.4.x' of ssh://git@github.com/wicketstuff/core.git into HEAD
       updated change log
       minis: code cleanu
-
 ```
 
 # Getting the list of new modules
