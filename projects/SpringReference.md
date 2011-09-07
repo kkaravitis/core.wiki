@@ -5,6 +5,7 @@ The wicketstuff-springreference module can be used to integrate a wicket web app
 
 ## Why?
 From wicket-spring the @SpringBean annotation together with the SpringComponentInjector class give a slick way to inject spring beans into components. However it is using a technology called "dynamic proxy" and this is not always working. This limits the usability of @SpringBean in some cases. When you hit these limitations you probably see strange exceptions like these:
+
 ```
 Caused by: java.lang.IllegalArgumentException: Protected method: fooMethod()V
 	at net.sf.cglib.proxy.MethodProxy.invoke(MethodProxy.java:196)
@@ -12,6 +13,7 @@ Caused by: java.lang.IllegalArgumentException: Protected method: fooMethod()V
 ```
 
 or
+
 ```
 Caused by: java.lang.IllegalArgumentException: No visible constructors in class FooClass
 	at net.sf.cglib.proxy.Enhancer.filterConstructors(Enhancer.java:531)
@@ -26,6 +28,7 @@ AbstractSpringDependencies makes spring annotation driven injection possible in 
 
 ## Maven snippet
 Add this to your pom.xml:
+
 ```xml
 <dependency>
 	<groupId>org.wicketstuff</groupId>
@@ -36,6 +39,7 @@ Add this to your pom.xml:
 
 ## Java snippet
 To enable **SpringReference** or **AbstractSpringDependencies** support you have to register a **SpringReferenceSupporter** with your WebApplication. This can be done in the init() method:
+
 ```java
 public class App extends WebApplication {
 	@Override
@@ -57,6 +61,7 @@ Now you can refer spring beans in your wicket components, models, etc. and in yo
 
 ### SpringReference
 Declaring SpringReference is simple enough:
+
 ```java
 // reference by type and bean id
 private final SpringReference<AuthenticationManager> authenticationManagerRef =
@@ -67,6 +72,7 @@ private final SpringReference<AbstractRememberMeServices> rememberMeServicesRef 
 ```
 
 And to access the beans you can use the get() method of the SpringReference objects:
+
 ```java
 authenticationManagerRef.get().authenticate(token);
 AbstractRememberMeServices rememberMeServices = rememberMeServicesRef.get();
@@ -74,6 +80,7 @@ AbstractRememberMeServices rememberMeServices = rememberMeServicesRef.get();
 
 ### AbstractSpringDependencies
 This is a bit trickier. You have to define a subclass to encapsulate the spring dependencies. Note the Deps class in the example below. Also note that the dependencies are marked as transient so they are not serialized by wicket. They are reinjected by Deps (AbstractSpringDependencies) during deserialization.
+
 ```java
 public class MySession extends AuthenticatedWebSession
 {
