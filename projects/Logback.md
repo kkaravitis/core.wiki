@@ -1,7 +1,7 @@
 # Logback Project
 
 ## About
-The wicketstuff-logback module is the home for classes that can help with using wicket and logback together.
+The wicketstuff-logback module is the home for classes that can help with using [[wicket | http://wicket.apache.org]] and [[logback | http://logback.qos.ch]] together.
 
 Features:
 
