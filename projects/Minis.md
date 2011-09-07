@@ -9,7 +9,7 @@ Add this to your pom.xml:
 ```xml
 <dependency>
 	<groupId>org.wicketstuff</groupId>
-	<artifactId>minis</artifactId>
+	<artifactId>wicketstuff-minis</artifactId>
 	<version>[some-version]</version>
 </dependency>
 ```
