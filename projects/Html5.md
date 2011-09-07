@@ -48,7 +48,7 @@ uploadField.add(new FileFieldSizeCheckBehavior() {
 If you want to do something different than check for size you can subclass **FileFieldChangeBehavior**.
 
 ## Dependencies
-Wicketstuff-html5 depends on wicket-core 1.5-RC7<= and Java6.
+Wicketstuff-html5 depends on [[wicket | http://wicket.apache.org]] 1.5-RC7<= and Java 6<=.
 
 ## Further reading
-For more info see the javadoc of the classes. For a complete example see the "wicketstuff-html5-examples" web application.
+For more info see the [[javadoc of the classes | https://github.com/wicketstuff/core/tree/master/jdk-1.6-parent/wicket-html5-parent/wicket-html5]]. For a complete example see the [[wicketstuff-html5-examples | https://github.com/wicketstuff/core/tree/master/jdk-1.6-parent/wicket-html5-parent/wicket-html5-examples]] web application.
