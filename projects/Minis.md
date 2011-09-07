@@ -5,6 +5,7 @@ WicketStuff Minis is a collection of assorted components and behaviors that are 
 
 ## Maven snippet
 Add this to your pom.xml:
+
 ```xml
 <dependency>
 	<groupId>org.wicketstuff</groupId>
