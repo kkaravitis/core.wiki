@@ -11,6 +11,7 @@ Features:
 
 ## Maven snippet
 Add this to your pom.xml:
+
 ```xml
 <dependency>
 	<groupId>org.wicketstuff</groupId>
@@ -24,6 +25,7 @@ Add this to your pom.xml:
 
 ### web.xml snippet
 It has to be defined in the **web.xml**. The config location is specified in the `logbackConfigLocation` contex-param. The context path placeholder name can optionally be specified with `logbackConfigContextPathKey`.
+
 ```xml
 <!-- Optional: using a web app resource to configure logback -->
 <context-param>
@@ -62,6 +64,7 @@ If **PatternLayoutEncoder** is configured as encoder for a logback appender the 
 
 ### logback.xml snippet
 To use it you have to define it in your logback config (note `%web` in the pattern).
+
 ```xml
 <appender name="appender" class="ch.qos.logback.core.ConsoleAppender">
 	<encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
@@ -76,6 +79,7 @@ To use it you have to define it in your logback config (note `%web` in the patte
 
 ### Example output
 Let us say that you have the above logback config and a wicket HomePage logging every construction like this:
+
 ```java
 public class HomePage extends WebPage {
 	private static final long serialVersionUID = 2696517689763106924L;
@@ -90,6 +94,7 @@ public class HomePage extends WebPage {
 ```
 
 A log message would look like this (note the part in the first line after the last '|'):
+
 ```
 2011-02-21 14:18:26,281|INFO|"http-nio-8080"-exec-2|o.w.logback.examples.HomePage|28066|GET http://localhost:8080/wicketstuff-logback-examples/?null null null 127.0.0.1:59363 127.0.0.1:8080 null Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.13 (KHTML, like Gecko) Chrome/9.0.597.98 Safari/534.13
 	Caller+0	 at org.wicketstuff.logback.examples.HomePage.<init>(HomePage.java:19)
