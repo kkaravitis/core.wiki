@@ -105,7 +105,7 @@ A log message would look like this (note the part in the first line after the la
 **ConfiguratorPage** is a wicket webpage that can be mounted in your app to do some online work with logback: inspect or modify current logging levels for each Logger registered in logback.
 
 ## Dependencies
-Wicketstuff-logback depends on wicket-core 1.5-RC6<= and logback-classic 0.9.29<=.
+Wicketstuff-logback depends on [[wicket | http://wicket.apache.org]] 1.5-RC7<= and [[logback-classic | http://logback.qos.ch]] 0.9.29<=.
 
 ## Further reading
-For more info see the javadoc of the classes. For a complete example see the "wicketstuff-logback-examples" web application.
+For more info see the [[javadoc of the classes | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/wicketstuff-logback-parent/wicketstuff-logback]]. For a complete example see the [[wicketstuff-logback-examples | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/wicketstuff-logback-parent/wicketstuff-logback-examples]] web application.
