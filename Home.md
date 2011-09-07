@@ -204,6 +204,7 @@ The release version will match the current wicket release if the wicket release 
 * [[Google Charts | GoogleCharts]]
 * [[Google Maps v2 | GMap2 ]]
 * [[Html5 | Html5 ]] - Some simple components and behaviors to support HTML5.
+* [[Html Compressor | HtmlCompressor ]] - to minify html markup.
 * [[In Method Grid | InMethodGrid]]
 * [[Input Events | InputEvents]]
 * [[ JQuery | JQuery]]
