@@ -28,7 +28,7 @@ Similar to wicket's StringValidator this class can be used to construct exact le
 A simple FeedbackPanel variant which is only visible if there are messages attached to it. Useful if your designer is putting always visible elements (like border, sign image) on your feedback panels.
 
 ## Dependencies
-Wicketstuff-minis depends only on wicket-core.
+Wicketstuff-minis depends only on [[wicket | http://wicket.apache.org]].
 
 ## Further reading
-The above lists of behaviors, components are not complete. For more info see the javadoc of the classes. For examples see the "minis-examples" web application.
+The above lists of behaviors, components are not complete. For more info see the [[javadoc of the classes | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/minis-parent/minis]]. For examples see the [[minis-examples | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/minis-parent/minis-examples]] web application.
