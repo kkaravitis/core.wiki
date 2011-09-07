@@ -114,7 +114,7 @@ public class MySession extends AuthenticatedWebSession
 ```
 
 ## Dependencies
-Wicketstuff-springreference depends on wicket-core 1.5-RC3<= and spring-web 3.0<=.
+Wicketstuff-springreference depends on [[wicket | http://wicket.apache.org]] 1.5-RC7<= and [[spring-web | http://www.springsource.org]] 3.0<=.
 
 ## Further reading
-For more info see the javadoc of SpringReference, AbstractSpringDependencies and SpringReferenceSupporter classes. For a complete @SpringBean - SpringReference - AbstractSpringDependencies example see the "wicketstuff-springreference-examples" web application.
+For more info see the [[javadoc | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/wicketstuff-springreference-parent/wicketstuff-springreference]] of SpringReference, AbstractSpringDependencies and SpringReferenceSupporter classes. For a complete @SpringBean - SpringReference - AbstractSpringDependencies example see the [[wicketstuff-springreference-examples | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/wicketstuff-springreference-parent/wicketstuff-springreference-examples]] web application.
