@@ -80,6 +80,9 @@ Inserting images needs to be done by checking out the wiki git repository (you w
 
 Please send an email to the wicket developer mailing list with a subject of  **Wicket Stuff commit access** and your github.com username.
 
+## Accessing the Jenkins Build Server
+
+Any developer that has commit access to the **github.com/wicketstuff/core** repository can login and view the build status at http://ci.wicketstuff.org
 ## Release Message
 
 When the wicketstuff-core project is released there is an announce message that is sent to the wicket users mailing list.  A part of this release message gives a brief summary of what has changed since the previous release.
