@@ -21,13 +21,13 @@ Add this to your pom.xml:
 ```
 
 ## LogbackConfigListener
-**LogbackConfigListener** is a ServletContextListener that can be used in web applications to define the location of the logback configuration file and optionally to make the webapp's context path available as a placeholder in the logback config. **LogbackConfigListener** was modelled after spring's Log4jConfigListener which is the same for log4j. **LogbackConfigListener** also registers the converter **WicketWebFormattingConverter** to handle the `%web` conversion word.
+**LogbackConfigListener** is a ServletContextListener that can be used in web applications to define the location of the logback configuration file and optionally to make the webapp's context path available as a placeholder in the logback config. **LogbackConfigListener** was modelled after spring's Log4jConfigListener which is the same for log4j.
 
 ### web.xml snippet
 It has to be defined in the **web.xml**. The config location is specified in the `logbackConfigLocation` contex-param. The context path placeholder name can optionally be specified with `logbackConfigContextPathKey`.
 
 ```xml
-<!-- Optional: using a web app resource to configure logback -->
+<!-- Mandatory: using a web app resource to configure logback -->
 <context-param>
 	<param-name>logbackConfigLocation</param-name>
 	<param-value>/WEB-INF/log-sc.xml</param-value>
@@ -39,8 +39,7 @@ It has to be defined in the **web.xml**. The config location is specified in the
 	<param-value>contextPath</param-value>
 </context-param>
 
-<!-- Mandatory: adds %web handling and applies custom config location if
-	logbackConfigLocation was specified -->
+<!-- Mandatory: applies custom config location  -->
 <listener>
 	<listener-class>org.wicketstuff.logback.LogbackConfigListener</listener-class>
 </listener>
@@ -58,7 +57,7 @@ Placeholders (for example ${user.home}) in logbackConfigLocation are supported. 
 - **log-relfile.xml** (is a relative file path) -> loaded as file relative to the servlet container working directory
 
 ## %web conversion word (**WicketWebFormattingConverter**)
-**WicketWebFormattingConverter** can automatically add detailed information about the current HttpServletRequest to the log message. This class can be registered with logback's **PatternLayoutEncoder** to add support for a new conversion word: `%web`. **LogbackConfigListener** does the registration at web app startup.
+**WicketWebFormattingConverter** can automatically add detailed information about the current HttpServletRequest to the log message. This class can be registered with logback's **PatternLayoutEncoder** to add support for a new conversion word: `%web`. It needs to be registered with the `<conversionRule />` element in the logback config.
 
 If **PatternLayoutEncoder** is configured as encoder for a logback appender the `%web` in pattern gets replaced with information about the current request. This involves the http method, url, query string, session id, etc. If no request is available (because for example not in a web request handling thread) the conversion word is replaced with an empty string.
 
@@ -66,6 +65,9 @@ If **PatternLayoutEncoder** is configured as encoder for a logback appender the 
 To use it you have to define it in your logback config (note `%web` in the pattern).
 
 ```xml
+<conversionRule conversionWord="web"
+	converterClass="org.wicketstuff.logback.WicketWebFormattingConverter" />
+
 <appender name="appender" class="ch.qos.logback.core.ConsoleAppender">
 	<encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
 		<charset>UTF-8</charset>
@@ -105,7 +107,7 @@ A log message would look like this (note the part in the first line after the la
 **ConfiguratorPage** is a wicket webpage that can be mounted in your app to do some online work with logback: inspect or modify current logging levels for each Logger registered in logback.
 
 ## Dependencies
-Wicketstuff-logback depends on [[wicket | http://wicket.apache.org]] 1.5-RC7<= and [[logback-classic | http://logback.qos.ch]] 0.9.29<=.
+Wicketstuff-logback depends on [[wicket | http://wicket.apache.org]] 1.5.2<= and [[logback-classic | http://logback.qos.ch]] 1.0.0<=.
 
 ## Further reading
 For more info see the [[javadoc of the classes | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/wicketstuff-logback-parent/wicketstuff-logback]]. For a complete example see the [[wicketstuff-logback-examples | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/wicketstuff-logback-parent/wicketstuff-logback-examples]] web application.
