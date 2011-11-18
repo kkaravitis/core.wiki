@@ -27,7 +27,7 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 ## Current Stable Releases
 
 * 1.4.18 tracks wicket 1.4.18 (released August 12, 2011)
-* 1.5.1 tracks wicket 1.5.1 (released October 8, 2011)
+* 1.5.3 tracks wicket 1.5.3 (released November 16, 2011)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
 
@@ -45,12 +45,13 @@ All releases since 1.4.7 are available through [[maven central|http://repo1.mave
 
 ## Downloading Snapshot Releases
 
-Presently there are two snapshot versions available:
+Presently there are three snapshot versions available:
 
-* 1.4-SNAPSHOT that tracks wicket 1.4-SNAPSHOT
+* 6.0-SNAPSHOT that tracks wicket 6.0-SNAPSHOT
 * 1.5-SNAPSHOT that tracks wicket 1.5-SNAPSHOT
+* 1.4-SNAPSHOT that tracks wicket 1.4-SNAPSHOT
 
-Both are available through the [[OSS Sonatype Snapshot Repository| https://oss.sonatype.org/content/repositories/snapshots/org/wicketstuff/wicketstuff-core/ ]].
+They are available through the [[OSS Sonatype Snapshot Repository| https://oss.sonatype.org/content/repositories/snapshots/org/wicketstuff/wicketstuff-core/ ]].
 
 You can use them by adding the following `<repository>` to your own projects `pom.xml`:
 
@@ -82,7 +83,10 @@ Please send an email to the wicket developer mailing list with a subject of  **W
 
 ## Accessing the Jenkins Build Server
 
-Any developer that has commit access to the **github.com/wicketstuff/core** repository can login and view the build status at http://ci.wicketstuff.org
+Any developer that has commit access to the **github.com/wicketstuff/core** repository can login and view the build status at http://ci.wicketstuff.org.  
+
+Due to some issues with the Jenkins Github Oauth Plugin you need to make yourself a public member in the wicketstuff organization to be able to login.
+
 ## Release Message
 
 When the wicketstuff-core project is released there is an announce message that is sent to the wicket users mailing list.  A part of this release message gives a brief summary of what has changed since the previous release.
@@ -105,12 +109,13 @@ So the first line of your commit is important since it will appear in this listi
 
 ## Java Version
 
-Wicket is compiled under Java 5 so the default is to have your project in the jdk-1.5-parent subdirectory.
+Wicket 1.4.x and wicket 1.5.x is compiled under Java 5 so the default is to have your project in the jdk-1.5-parent sub directory.
 
-If you project has Java 6 dependencies then it should be placed into the jdk-1.6-parent subdirectory.    It is also possible to have split projects where some modules are Java 5 and others are Java 6.
+If you project has Java 6 dependencies then it should be placed into the jdk-1.6-parent sub directory.    It is also possible to have split projects where some modules are Java 5 and others are Java 6.
 
 The contract is that we build Java 5 modules first and then Java 6.
 
+Wicket 6.x will be compiled using Java 6 so there will not be a jdk-1.5-parent folder but there will be a jdk-1.6-parent and jdk-1.7-parent sub directory.
 
 ## How to contribute a new project
 
