@@ -1,4 +1,4 @@
-The Githib wiki is implemented using [[github/gollum|https://github.com/github/gollum#readme]].  For more complex editing its possible to **git clone** the wiki and work locally.
+The Github wiki is implemented using [[github/gollum|https://github.com/github/gollum#readme]].  For more complex editing its possible to **git clone** the wiki and work locally.
 
 # Clone Wiki
 
