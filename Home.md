@@ -207,6 +207,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ DataTables | DataTables ]]
 * [[ DDCalendar | DDCalendar ]]
 * [[ Eidogo | Eidogo ]]
+* [[ Facebook | Facebook ]]
 * [[ Fixed Feedback | FixedFeedback ]]
 * [[ Flot | Flot ]]
 * [[Google Charts | GoogleCharts]]
