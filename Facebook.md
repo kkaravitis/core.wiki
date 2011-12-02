@@ -4,7 +4,7 @@ The Facebook library contains wicket components and behaviors to use the Faceboo
 
 ## Quick Overview
 
-If you want to use social plugins or behaviors you have to add the FacebookSdk to your page. Otherwise you will get an MissingFacebookRootException.
+If you want to use social plugins or behaviors you have to add the FacebookSdk to your page. Otherwise you will get a MissingFacebookRootException.
 
 ```java
 public class MySocialPage extends WebPage
@@ -32,6 +32,7 @@ public class MySocialPage extends WebPage
 You can find the full list of social plugins on the Facebook developers site: https://developers.facebook.com/docs/plugins/
 
 This library contains the following:
+
 * Activity Feed
 * Comments
 * Facepile
@@ -85,6 +86,7 @@ There won't be any feedback by the login button itself weather the user logged i
 
 https://developers.facebook.com/docs/reference/javascript/FB.Event.subscribe/
 The library contains behaviors for the following events:
+
 * auth.login
 * auth.authResponseChange
 * auth.statusChange
