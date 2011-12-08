@@ -219,6 +219,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ JQuery | JQuery]]
 * [[ Jasper Reports | JasperReports ]]
 * [[ JavaEE Inject | Java-EE-Inject ]]
+* [[ JqPlot | JqPlot-Plugin-Integration ]] - A Versatile and Expandable jQuery Plotting Plugin.
 * [[ JSLibraries | JSLibraries]]
 * [[JSR-303 | JSR303]] 
 * [[jWicket | jWicket ]]
