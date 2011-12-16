@@ -249,6 +249,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ SpringReference | SpringReference ]] - Alternative to @SpringBean for integrating wicket with spring.
 * [[ Theme | Theme ]]
 * [[ Tiny MCE | TinyMCE ]]
+* [[ Twitter | Twitter ]]
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
 
