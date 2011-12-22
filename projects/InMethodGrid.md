@@ -73,10 +73,13 @@ Matej Knopp
 
 # Source Code
 
-## core-1.4.x Branch
+## core-1.4.x Branch (depends on wicket 1.4-SNAPSHOT)
 
 Path is: [[/jdk-1.5-parent/inmethod-grid-parent | https://github.com/wicketstuff/core/tree/core-1.4.x/jdk-1.5-parent/inmethod-grid-parent ]]
+ 
+## core-1.5.x Branch (depends on wicket 1.5-SNAPSHOT)
+Path is: [[/jdk-1.5-parent/inmethod-grid-parent | https://github.com/wicketstuff/core/tree/core-1.5.x/jdk-1.5-parent/inmethod-grid-parent ]]
 
-## master Branch
+## master Branch (depends on wicket 6.0-SNAPSHOT)
 
-Path is: [[/jdk-1.5-parent/inmethod-grid-parent | https://github.com/wicketstuff/core/tree/master/jdk-1.5-parent/inmethod-grid-parent ]]
+Path is: [[/jdk-1.6-parent/inmethod-grid-parent | https://github.com/wicketstuff/core/tree/master/jdk-1.6-parent/inmethod-grid-parent ]]
