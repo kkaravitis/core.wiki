@@ -28,17 +28,17 @@ This Visual Classworks/Javelin class diagram shows the core classes and how they
 
 ![ModalX Class Diagram](http://ems.pagebloom.com/pagebloom/o/76914/images/modalX_JavelinDiagram.png)
 
-## Maven Stable
+## Maven Stable 1.4
 ```xml
 <dependency>
     <groupId>org.wicketstuff</groupId>
     <artifactId>modalx</artifactId>
-    <version>1.4.17</version>
+    <version>1.4.18</version>
 </dependency>
 
 ```
 
-## Maven Development
+## Maven Development 1.4
 
 ```xml
 <dependency>
@@ -54,6 +54,35 @@ This Visual Classworks/Javelin class diagram shows the core classes and how they
 		<enabled>true</enabled>
 	</snapshots>		
 </repository>
+
+## Maven Stable 1.5
+```xml
+<dependency>
+    <groupId>org.wicketstuff</groupId>
+    <artifactId>modalx</artifactId>
+    <version>1.5.3</version>
+</dependency>
+
+```
+
+## Maven Development 1.5
+
+```xml
+<dependency>
+    <groupId>org.wicketstuff</groupId>
+    <artifactId>modalx</artifactId>
+    <version>1.5-SNAPSHOT</version>
+</dependency>
+
+<repository>
+	<id>wicketstuff-core-snapshots</id>
+	<url>ttps://oss.sonatype.org/content/repositories/snapshots</url>
+	<snapshots>
+		<enabled>true</enabled>
+	</snapshots>		
+</repository>
+
+
 ```
 
 ## Java
