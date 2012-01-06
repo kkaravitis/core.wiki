@@ -210,6 +210,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Facebook | Facebook ]]
 * [[ Fixed Feedback | FixedFeedback ]]
 * [[ Flot | Flot ]]
+* [[ GAE Initializer | Google AppEngine Initializer ]]
 * [[Google Charts | GoogleCharts]]
 * [[Google Maps v2 | GMap2 ]]
 * [[Html5 | Html5 ]] - Some simple components and behaviors to support HTML5.
@@ -252,4 +253,3 @@ The release version will match the current wicket release if the wicket release 
 * [[ Twitter | Twitter ]]
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
-
