@@ -131,7 +131,7 @@ There is no maven stable build yet.
 
 <repository>
 	<id>wicketstuff-core-snapshots</id>
-	<url>ttps://oss.sonatype.org/content/repositories/snapshots</url>
+	<url>https://oss.sonatype.org/content/repositories/snapshots</url>
 	<snapshots>
 		<enabled>true</enabled>
 	</snapshots>		
