@@ -7,7 +7,7 @@ Features:
 
 - **LogbackConfigListener** for logback config relocation
 - a new conversion word `%web` to enrich your log messages with request information
-- **ConfiguratorPage** to inspect and change effective loging level per logger online
+- **ConfiguratorPage** to inspect and change effective logging level per logger online
 
 ## Maven snippet
 Add this to your pom.xml:
