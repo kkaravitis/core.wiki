@@ -251,5 +251,6 @@ The release version will match the current wicket release if the wicket release 
 * [[ Theme | Theme ]]
 * [[ Tiny MCE | TinyMCE ]]
 * [[ Twitter | Twitter ]]
+* [[ Wicket7 | Wicket7 ]]
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
