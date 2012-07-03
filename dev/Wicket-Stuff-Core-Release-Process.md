@@ -12,13 +12,13 @@ We are assuming that the core-1.4.x pom.xml has a version of 1.4-SNAPSHOT and we
 
 Make sure that your ~/.m2/settings.xml contains your credentials to deploy to https://oss.sonatype.org:
 
-`
-    <server>
+```xml
+<server>
          <id>sonatype-nexus-staging</id>
          <username>YourUserName</username>
          <password>yourPasswd</password>
-    </server>
-`
+</server>
+```
 
 First we set the start point on the current 1.4 trunk:
 
@@ -92,8 +92,8 @@ GPG Passphrase: *******
 Eight we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
 
 * `A` : Click on the **Staging Repositories** Link.
-* `B` : Observe the three (3) rows deployed by you.  One for the parent project, one for the Java 5 compiled artifacts and the other is for the Java 6 compiled artifacts.
-* `C` : Check three repository check boxes and then click on **Close** to close the staging repositories.  
+* `B` : Observe the two (2) rows deployed by you.  One for the Java 5 compiled artifacts and the other is for the Java 6 compiled artifacts.
+* `C` : Check both repository check boxes and then click on **Close** to close the staging repositories.  
 * `D` : In B if you select a row (not the url part) you can expand this section to check the uploaded content.
 
 [[/dev/images/staging-repository.png]]
