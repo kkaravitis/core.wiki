@@ -8,7 +8,17 @@ Sometimes there is a divergence in the API between the current wicket snapshot a
 
 Preliminaries:
 
-We are assuming that the core-1.4.x pom.xml has a version of 1.4.15-SNAPSHOT and we are going to be creating the 1.4.15 release
+We are assuming that the core-1.4.x pom.xml has a version of 1.4-SNAPSHOT and we are going to be creating the 1.4.15 release.
+
+Make sure that your ~/.m2/settings.xml contains your credentials to deploy to https://oss.sonatype.org:
+
+`
+    <server>
+         <id>sonatype-nexus-staging</id>
+         <username>YourUserName</username>
+         <password>yourPasswd</password>
+    </server>
+`
 
 First we set the start point on the current 1.4 trunk:
 
@@ -48,7 +58,7 @@ Seventh we build the release artifacts and stage them through oss.sonatype.org:
 A) Build the core pom.xml artifact
 
 ```text
-mvn -DperformRelease=true clean deploy
+mvn -DperformRelease=true [-Dgpg.passphrase=yourGpgPassPhrase] clean deploy
 ...
 [INFO] Not executing Javadoc as the project is not a Java classpath-capable package
 [INFO] [gpg:sign {execution: sign-artifacts}]
@@ -60,7 +70,7 @@ B) Then the Java 5 artifacts:
 
 ```text
 cd jdk-1.5-parent
-JAVA_HOME=/usr/lib/jvm/java-1.5.0-sun MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true deploy
+JAVA_HOME=/usr/lib/jvm/java-1.5.0-sun MAVEN_OPTS=-Xmx512m mvn [-Dgpg.passphrase=yourGpgPassPhrase] -DperformRelease=true deploy
 ...
 [INFO] Not executing Javadoc as the project is not a Java classpath-capable package
 [INFO] [gpg:sign {execution: sign-artifacts}]
@@ -71,7 +81,7 @@ C) Then the Java 6 artifacts:
 
 ```text
 cd jdk-1.5-parent
-JAVA_HOME=/usr/lib/jvm/java-6-sun MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true deploy
+JAVA_HOME=/usr/lib/jvm/java-6-sun MAVEN_OPTS=-Xmx512m mvn [-Dgpg.passphrase=yourGpgPassPhrase] -DperformRelease=true deploy
 ...
 [INFO] Not executing Javadoc as the project is not a Java classpath-capable package
 [INFO] [gpg:sign {execution: sign-artifacts}]
@@ -159,6 +169,5 @@ seb (5):
 git log --name-status --diff-filter=A wicketstuff-core-1.4.17..wicketstuff-core-1.4.17.1
 ```
 Then we look for new top level directories being created and add then to the release message if found.
-
 
 
