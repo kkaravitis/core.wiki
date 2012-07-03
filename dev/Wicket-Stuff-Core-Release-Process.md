@@ -58,7 +58,7 @@ Seventh we build the release artifacts and stage them through oss.sonatype.org:
 A) Build the core pom.xml artifact
 
 ```text
-mvn -DperformRelease=true [-Dgpg.passphrase=yourGpgPassPhrase] clean deploy
+mvn -DperformRelease=true [-Dgpg.passphrase=yourGpgPassPhrase] -N clean deploy
 ...
 [INFO] Not executing Javadoc as the project is not a Java classpath-capable package
 [INFO] [gpg:sign {execution: sign-artifacts}]
@@ -92,8 +92,8 @@ GPG Passphrase: *******
 Eight we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
 
 * `A` : Click on the **Staging Repositories** Link.
-* `B` : Observe the two (2) rows.  One is the java 5 compiled artifacts and the other is the java 6 compiled artifacts.
-* `C` : Check both repository check boxes and then click on **Close** to close the staging repositories.  
+* `B` : Observe the three (3) rows deployed by you.  One for the parent project, one for the Java 5 compiled artifacts and the other is for the Java 6 compiled artifacts.
+* `C` : Check three repository check boxes and then click on **Close** to close the staging repositories.  
 * `D` : In B if you select a row (not the url part) you can expand this section to check the uploaded content.
 
 [[/dev/images/staging-repository.png]]
