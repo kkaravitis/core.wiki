@@ -80,7 +80,7 @@ GPG Passphrase: *******
 C) Then the Java 6 artifacts:
 
 ```text
-cd jdk-1.5-parent
+cd jdk-1.6-parent
 JAVA_HOME=/usr/lib/jvm/java-6-sun MAVEN_OPTS=-Xmx512m mvn [-Dgpg.passphrase=yourGpgPassPhrase] -DperformRelease=true deploy
 ...
 [INFO] Not executing Javadoc as the project is not a Java classpath-capable package
