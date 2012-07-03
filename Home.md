@@ -26,8 +26,8 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 
 ## Current Stable Releases
 
-* 1.4.10.1 tracks Wicket 1.4.20 (released April 19, 2012)
-* 1.5.5 tracks Wicket 1.5.5 (released March 13, 2012)
+* 1.4.20.1 tracks Wicket 1.4.20 (released April 19, 2012)
+* 1.5.7 tracks Wicket 1.5.7 (released July 3, 2012)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
 
@@ -106,6 +106,8 @@ first line of the nth commit
 ```
 
 So the first line of your commit is important since it will appear in this listing.  It should be informative about the module that is effects and a brief note about the change.  If the user is interested they can lookup the full commit message and see the full details about the change.
+
+Full documentation about releasing can be found at [[ Wicket Stuff Core Release Process | Wicket Stuff Core Release Process ]]
 
 ## Java Version
 
