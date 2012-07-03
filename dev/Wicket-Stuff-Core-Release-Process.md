@@ -24,7 +24,7 @@ Fourth we change the '''scm''' section url to point at the tag that will be crea
 
 ```xml
 <scm>
-<url>https://github.com/wicketstuff/core/tree/core-1.4.x</url>
+<url>https://github.com/wicketstuff/core/tree/wicketstuff-core-1.4.15</url>
 ```
 
 Fifth we change all of the pom versions to be **1.4.15**:
