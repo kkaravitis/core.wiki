@@ -20,14 +20,22 @@ Second we create a local branch to stage the stable release into.
 
 Third we edit the pom.xml and change **<wicket.version>** in the properties section to be **1.4.15**.
 
-Fourth we change all of the pom versions to be **1.4.15**:
+Fourth we change the '''scm''' section url to point at the tag that will be created for this release.  e.g.
 
-```text
-mvn -Pnext-version -DnewVersion=1.4.15 versions:set
-mvn -Pnext-version -DnewVersion=1.4.15 versions:commit
+```xml
+<scm>
+<url>https://github.com/wicketstuff/core/tree/core-1.4.x</url>
 ```
 
-Fifth we check if there are any snapshot dependencies:
+Fifth we change all of the pom versions to be **1.4.15**:
+
+
+```text
+mvn -DnewVersion=1.4.15 versions:set
+mvn -DnewVersion=1.4.15 versions:commit
+```
+
+Sixth we check if there are any snapshot dependencies:
 
 ```text
 find . -name pom.xml | while read POM; do grep -H SNAPSHOT $POM; done;
@@ -35,12 +43,12 @@ find . -name pom.xml | while read POM; do grep -H SNAPSHOT $POM; done;
 
 There will be some matches because there are projects that are currently disabled.  We are interested in modules that are reachable with SNAPSHOT artifacts present (they need to either be fixed if possible or commented out).
 
-Sixth we build the release artifacts and stage them through oss.sonatype.org:
+Seventh we build the release artifacts and stage them through oss.sonatype.org:
 
 A) Build the core pom.xml artifact
 
 ```text
-mvn -DperformRelease=true deploy
+mvn -DperformRelease=true clean deploy
 ...
 [INFO] Not executing Javadoc as the project is not a Java classpath-capable package
 [INFO] [gpg:sign {execution: sign-artifacts}]
@@ -71,7 +79,7 @@ GPG Passphrase: *******
 ....
 ```
 
-Seventh we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
+Eight we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
 
 * `A` : Click on the **Staging Repositories** Link.
 * `B` : Observe the two (2) rows.  One is the java 5 compiled artifacts and the other is the java 6 compiled artifacts.
@@ -85,7 +93,7 @@ Seventh we close the staging repository and check that everything was uploaded p
 
 [[/dev/images/closing-repositories.png]]
 
-Eighth we commit any changes to the local **core-1.4.15** stable branch and tag the release:
+Ninth we commit any changes to the local **core-1.4.15** stable branch and tag the release:
 
 ```text
 git commit -a
@@ -93,7 +101,7 @@ git tag -s wicketstuff-core-1.4.15 -m "wicketstuff-core-1.4.15 release tag"
 ```
 Enter your GPG phass phrase to sign the tag using the same key used for the release
 
-Ninth we push the release tag into github
+Tenth we push the release tag into github
 
 ```text
 git push origin wicketstuff-core-1.4.15
