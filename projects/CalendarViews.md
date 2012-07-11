@@ -1,3 +1,0 @@
-# Calendar Views Project
-
-TODO
