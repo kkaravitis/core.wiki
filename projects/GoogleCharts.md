@@ -18,7 +18,7 @@ The Google Charts Project allows creation of charts using the [[Google Chart API
 <dependency>
     <groupId>org.wicketstuff</groupId>
     <artifactId>googlecharts</artifactId>
-    <version>1.4.14</version>
+    <version>1.4.20.1</version>
 </dependency>
 
 ```
@@ -29,7 +29,7 @@ The Google Charts Project allows creation of charts using the [[Google Chart API
 <dependency>
     <groupId>org.wicketstuff</groupId>
     <artifactId>googlecharts</artifactId>
-    <version>1.4-SNAPSHOT</version>
+    <version>1.5-SNAPSHOT</version>
 </dependency>
 
 <repository>
