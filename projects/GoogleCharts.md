@@ -57,7 +57,7 @@ The Google Charts Project allows creation of charts using the [[Google Chart API
 
 ## HTML
 ```html
-<div wicket:id="venn"></div>
+<img wicket:id="venn"></img>
 ```
 
 ## Result
