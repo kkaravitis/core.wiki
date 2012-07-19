@@ -113,6 +113,8 @@ Full documentation about releasing can be found at [[ Wicket Stuff Core Release 
 
 Wicket 1.4.x and wicket 1.5.x is compiled under Java 5 so the default is to have your project in the jdk-1.5-parent sub directory.
 
+**NOTE:** When building a project under jdk-1.5-parent a new environment variable needs to be setup `JAVA_5_HOME`, which points to the `JDK_HOME` for your java 5 installation
+
 If you project has Java 6 dependencies then it should be placed into the jdk-1.6-parent sub directory.    It is also possible to have split projects where some modules are Java 5 and others are Java 6.
 
 The contract is that we build Java 5 modules first and then Java 6.
