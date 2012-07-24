@@ -200,30 +200,30 @@ The release version will match the current wicket release if the wicket release 
 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
 
-* [[Annotation | Annotation ]]
-* [[Autocomplete Tag It | Autocomplete TagIt ]]
-* [[ BrowserId | BrowserId ]]
+* [[Annotation | Annotation ]] - Library to mount pages via Java annotations.
+* [[Autocomplete Tag It | Autocomplete TagIt ]] - Integrates the jQuery UI widget Tag-it!
+* [[ BrowserId | BrowserId ]] - Integrates Mozillas BrowserId. A secure, distributed, and easy to use identification system.
 * [[ Artwork | Artwork ]]
 * [[Calendar Views | CalendarViews]]
 * [[Client and Server Validation | ClientAndServerValidation ]]
-* [[ Console | Console ]]
+* [[ Console | Console ]] - Provides support for executing code dynamically at runtime. Intended for debugging and testing purposes.
 * [[Datatable Autocomplete | Datatable-Autocomplete ]] - Autocomplete using a datatable to show the options and the data coming from an in memory index (Trie).
-* [[ DataTables | DataTables ]]
+* [[ DataTables | DataTables ]] - Integrates the jQuery plug-in DataTables.
 * [[ DDCalendar | DDCalendar ]]
 * [[ Eidogo | Eidogo ]]
-* [[ Facebook | Facebook ]]
+* [[ Facebook | Facebook ]] - Integrates the Facebook social plug-ins.
 * [[ Fixed Feedback | FixedFeedback ]]
 * [[ Flot | Flot ]]
-* [[ GAE Initializer | Google AppEngine Initializer ]]
-* [[Google Charts | GoogleCharts]]
+* [[ GAE Initializer | Google AppEngine Initializer ]] - Auto-configures a Wicket application to be runable at Google AppEngine.
+* [[Google Charts | GoogleCharts]] - Allows creation of charts using the Google Chart API.
 * [[Google Maps v2 | GMap2 ]]
 * [[Html5 | Html5 ]] - Some simple components and behaviors to support HTML5.
 * [[Html Compressor | HtmlCompressor ]] - to minify html markup.
-* [[In Method Grid | InMethodGrid]]
+* [[In Method Grid | InMethodGrid]] - A pageable data grid component with editable cells, fully ajaxified.
 * [[Input Events | InputEvents]]
 * [[ JQuery | JQuery]]
 * [[ Jasper Reports | JasperReports ]]
-* [[ JavaEE Inject | Java-EE-Inject ]]
+* [[ JavaEE Inject | Java-EE-Inject ]] - Provides integration through Java EE 5 resource injection
 * [[ JqPlot | JqPlot-Plugin-Integration ]] - A Versatile and Expandable jQuery Plotting Plugin.
 * [[ JSLibraries | JSLibraries]]
 * [[JSR-303 | JSR303]] 
@@ -242,10 +242,10 @@ The release version will match the current wicket release if the wicket release 
 * [[ Phonebook | Phonebook ]]
 * [[ POI Integration | POI ]]
 * [[ Plugin | Plugin ]]
-* [[Progress Bar | Progressbar]]
-* [[ Prototype | Prototype ]]
+* [[Progress Bar | Progressbar]] - A progress bar component.
+* [[ Prototype | Prototype ]] - Deprecated project (since Wicket 1.5).
 * [[Push | Push]]
-* [[Scala Extensions | ScalaExtensions]]
+* [[Scala Extensions | ScalaExtensions]] - Improves the syntax of Wicket models when using the Scala programming language.
 * [[ Scriptaculous | Scriptaculous ]]
 * [[ Kryo Serializer | Kryo Serializer ]]
 * [[ Shiro Security | ShiroSecurity ]] 
@@ -254,7 +254,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ SpringReference | SpringReference ]] - Alternative to @SpringBean for integrating wicket with spring.
 * [[ Theme | Theme ]]
 * [[ Tiny MCE | TinyMCE ]]
-* [[ Twitter | Twitter ]]
-* [[ Wicket7 | Wicket7 ]]
+* [[ Twitter | Twitter ]] - Contains Wicket components and behaviors to use the Twitter widgets.
+* [[ Wicket7 | Wicket7 ]] - Provides implementations of Wicket core interfaces based on JDK7 goodies.
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
