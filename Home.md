@@ -141,9 +141,9 @@ Then edit the **modules** section of the `jdk-1.5-parent/pom.xml` or `jdk-1.6-pa
 
 ## Code Formatting
 
-In April 2011 the wicketstuff committers decided to unify the code formatting of the different wicketstuff projects. This should be applied to existing and future projects too.
+In April 2011 the wicketstuff committers decided to unify the code formatting of the different wicketstuff projects (see the [discussion](http://mail-archives.apache.org/mod_mbox/wicket-dev/201104.mbox/%3CBANLkTinmpWCDfY5a2MMgVBQX%2BAcFtxrung%40mail.gmail.com%3E) and the [voting](http://mail-archives.apache.org/mod_mbox/wicket-dev/201104.mbox/%3CBANLkTimLkcsveBnJCwixYZ0R8bz-wtJmyQ@mail.gmail.com%3E) if you are interested in the details). This should be applied to existing and future projects too.
 
-The main rule is: we follow Apache Wicket style of formatting+clean up in java files. In xml, html, js, css files tab is used for indentation.
+The main rule is: we follow [Apache Wicket style of formatting](https://cwiki.apache.org/WICKET/wicket-reference.html)+clean up in java files. In xml, html, js, css files tab is used for indentation.
 
 These rules are currently not enforced/checked by an automated process. The main reason behind this is that contributors can use different kind of developer environments so the repo is kept IDE independent (no IDE specific files in locations where they would be picked up automatically). Devs can provide/use IDE specific settings in the config directory of the repo.
 
