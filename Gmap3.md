@@ -59,6 +59,8 @@ public class SimplePage extends WebPage
     }
 }
 ```
+Since version 3 the Google Maps API does not need an API-key anymore. Even though it is still supported by Google (for tracking) this component does NOT provide the possibility to pass a key at the moment.
+
 The setXXXEnabled methods modifies the behavior and/or the appearance of the map.
 More setters of this kind are:
 * setDoubleClickZoomEnabled
@@ -102,7 +104,7 @@ A GMarker is only one overlay among others. Also available:
 * GPolygon
 * GPolyline
 
-For more examples see the example-project.
+For more examples see the example-project. It covers nearly all methods provided by this component.
 
 ## Source Code
 
