@@ -217,6 +217,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ GAE Initializer | Google AppEngine Initializer ]] - Auto-configures a Wicket application to be runable at Google AppEngine.
 * [[Google Charts | GoogleCharts]] - Allows creation of charts using the Google Chart API.
 * [[Google Maps v2 | GMap2 ]]
+* [[Google Maps v3 | GMap3]] - Component for using Google Maps v3 in Wicket 6 applications.
 * [[Html5 | Html5 ]] - Some simple components and behaviors to support HTML5.
 * [[Html Compressor | HtmlCompressor ]] - to minify html markup.
 * [[In Method Grid | InMethodGrid]] - A pageable data grid component with editable cells, fully ajaxified.
