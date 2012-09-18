@@ -22,10 +22,10 @@ public class MyWicketApplication extends WebApplication
 With annotation, you annotate each page like this:
 
 ```java
-@MountPath(path = "terms")
+@MountPath("terms")
 public class Terms extends WebPage { ... }
 
-@MountPath(path = "terms")
+@MountPath("terms")
 @MountMixedParam(parameterNames={"sport", "show"})
 public class Dogs extends WebPage { ... }
 ```
