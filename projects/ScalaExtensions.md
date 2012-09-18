@@ -11,3 +11,7 @@ This small project improves the syntax of Wicket models when using the Scala pro
 You can set up a new Scala+Wicket project including this library with the following archetype (replace the archetypeVersion by the latest from [the maven repository](http://mvnrepository.com/artifact/org.wicketstuff.scala/wicket-scala-archetype)
 
     mvn archetype:generate -DarchetypeGroupId=org.wicketstuff.scala -DarchetypeArtifactId=wicket-scala-archetype -DarchetypeVersion=1.5-RC5.1
+
+## Scala DSL for Wicket
+This project now offers a Scala DSL for Wicket, originally from the Gamboa Project.
+Add the trait DSLWicket to your page and check the features.
