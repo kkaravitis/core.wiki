@@ -229,6 +229,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ JSLibraries | JSLibraries]]
 * [[JSR-303 | JSR303]] 
 * [[jWicket | jWicket ]]
+* [[ Lightbox2 | Lightbox2-Plugin-Integration ]] - Lightbox is a simple, unobtrusive script used to overlay images on top of the current page.
 * [[ Logback | Logback ]] - Classes that can help with using wicket and logback together.
 * [[ Maven Support | MavenSupport ]]
 * [[ MBean View | MBeanView ]] 
