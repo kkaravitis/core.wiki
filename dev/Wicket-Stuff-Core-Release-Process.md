@@ -128,6 +128,7 @@ git shortlog -n old-release-tag..new-release-tag
 For example the changes between 1.4.17 and 1.4.17.1 can be extracted as:
 
 ```text
+git fetch origin --tags
 git shortlog wicketstuff-core-1.4.17..wicketstuff-core-1.4.17.1
 
 Inaiat Henrique (2):
