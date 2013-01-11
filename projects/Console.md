@@ -17,3 +17,15 @@ Here's a list of possible applications of Wicket Console, which are also availab
 * Read system properties
 
 There's basically no limitation in what you can do. So keep in mind, though, that with great power comes great responsibility. Think twice before using this in a production environment and to which user to give access to Wicket Console.
+
+## Issues
+There are some classpath issues when running the Scala interpreter of the console on Tomcat (Jetty works). I was not able to fix these:
+
+`
+Failed to initialize compiler: object scala not found.
+** Note that as of 2.8 scala does not assume use of the java classpath.
+** For the old behavior pass -usejavacp to scala, or if using a Settings
+** object programatically, settings.usejavacp.value = true.
+`
+
+Maybe somebody could try to fix it or migrate to a newer Scala version.
