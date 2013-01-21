@@ -210,6 +210,7 @@ The release version will match the current wicket release if the wicket release 
 * [[Datatable Autocomplete | Datatable-Autocomplete ]] - Autocomplete using a datatable to show the options and the data coming from an in memory index (Trie).
 * [[ DataTables | DataTables ]] - Integrates the jQuery plug-in DataTables.
 * [[ DDCalendar | DDCalendar ]]
+* [[ Editable Grid | Editable-Grid]] - Editable Grid with Add/Edit/Delete Functionality all at once
 * [[ Eidogo | Eidogo ]]
 * [[ Facebook | Facebook ]] - Integrates the Facebook social plug-ins.
 * [[ Fixed Feedback | FixedFeedback ]]
