@@ -1,4 +1,3 @@
-
 ## About
 A grid component with add/edit/delete feature all at once, apart from supporting sorting/filtering/paging.
 
@@ -50,9 +49,6 @@ TODO:
 ```html
 TODO:
 ```
-
-## Result
-
 
 ## Project Maintainers
 
