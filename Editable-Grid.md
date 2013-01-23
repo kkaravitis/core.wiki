@@ -43,11 +43,55 @@ A grid component with add/edit/delete feature all at once, apart from supporting
 ## Java
 
 ```java
-TODO:
+add(new EditableGrid<Person, String>("grid", getColumns(), new EditableListDataProvider<Person, String>(getPersons()), 5, Person.class)
+		{
+			private static final long serialVersionUID = 1L;
+
+			@Override
+			protected void onError(AjaxRequestTarget target)
+			{
+				target.add(feedbackPanel);
+			}
+			@Override
+			protected void onCancel(AjaxRequestTarget target)
+			{
+				target.add(feedbackPanel);
+			}
+			@Override
+			protected void onDelete(AjaxRequestTarget target, IModel<Person> rowModel)
+			{
+				target.add(feedbackPanel);
+			}
+			@Override
+			protected void onSave(AjaxRequestTarget target, IModel<Person> rowModel)
+			{
+				target.add(feedbackPanel);
+			}
+		});
+
+
+private List<AbstractEditablePropertyColumn<Person, String>> getColumns()
+	{
+		List<AbstractEditablePropertyColumn<Person, String>> columns = new ArrayList<AbstractEditablePropertyColumn<Person, String>>();
+		columns.add(new RequiredEditableTextFieldColumn<Person, String>(new Model<String>("Name"), "name"));
+		columns.add(new RequiredEditableTextFieldColumn<Person, String>(new Model<String>("Address"), "address"));
+		columns.add(new AbstractEditablePropertyColumn<Person, String>(new Model<String>("Age"), "age")
+		{
+
+			private static final long serialVersionUID = 1L;
+
+			public EditableCellPanel<Person> getEditableCellPanel(String componentId)
+			{
+				return new EditableRequiredDropDownCellPanel<Person, String>(componentId, this, Arrays.asList("10","11","12","13","14","15"));
+			}
+			
+		});
+		return columns;
+	}
 ```
 ## HTML
 ```html
-TODO:
+<div wicket:id="grid"></div>
 ```
 
 ## Project Maintainers
@@ -68,4 +112,3 @@ Path is: [[/jdk-1.6-parent/editable-grid-parent|https://github.com/wicketstuff/c
 ### Inmethod grid && Editable Grid
 
 In method grid is really awesome++, However It does not allow us to add a row, more over editable components are not configurable, it is always text field, what if I want drop down, or textare ?
-
