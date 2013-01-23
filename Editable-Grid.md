@@ -63,3 +63,9 @@ Path is: [[/jdk-1.6-parent/editable-grid-parent|https://github.com/wicketstuff/c
 ### master Branch
 
 Path is: [[/jdk-1.6-parent/editable-grid-parent|https://github.com/wicketstuff/core/tree/master/jdk-1.6-parent/editable-grid-parent]]
+
+### Comparision
+## Inmethod grid && Editable Grid
+
+In method grid is really awesome++, However It does not allow us to add a row, more over editable components are not configurable, it is always text field, what if I want drop down, or textare ?
+
