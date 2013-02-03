@@ -21,7 +21,7 @@ A grid component with add/edit/delete feature all at once, apart from supporting
 	<version>[version]</version>
 </dependency>
 ```
-**NOTE: this is not currently available. Please wait for next wicketstuff release or get source.**
+
 
 ## Maven Development
 ```xml
