@@ -228,8 +228,9 @@ The release version will match the current wicket release if the wicket release 
 * [[ JavaEE Inject | Java-EE-Inject ]] - Provides integration through Java EE 5 resource injection
 * [[ JqPlot | JqPlot-Plugin-Integration ]] - A Versatile and Expandable jQuery Plotting Plugin.
 * [[ JSLibraries | JSLibraries]]
-* [[JSR-303 | JSR303]] 
-* [[jWicket | jWicket ]]
+* [[ JSR-303 | JSR303 ]] 
+* [[ jWicket | jWicket ]]
+* [[ Lazymodel | LazyModel ]] - Compile-time type safe models.
 * [[ Lightbox2 | Lightbox2-Plugin-Integration ]] - Lightbox is a simple, unobtrusive script used to overlay images on top of the current page.
 * [[ Logback | Logback ]] - Classes that can help with using wicket and logback together.
 * [[ Maven Support | MavenSupport ]]
@@ -245,10 +246,10 @@ The release version will match the current wicket release if the wicket release 
 * [[ Phonebook | Phonebook ]]
 * [[ POI Integration | POI ]]
 * [[ Plugin | Plugin ]]
-* [[Progress Bar | Progressbar]] - A progress bar component.
+* [[ Progress Bar | Progressbar ]] - A progress bar component.
 * [[ Prototype | Prototype ]] - Deprecated project (since Wicket 1.5).
-* [[Push | Push]]
-* [[Scala Extensions | ScalaExtensions]] - Improves the syntax of Wicket models when using the Scala programming language.
+* [[ Push | Push ]]
+* [[ Scala Extensions | ScalaExtensions ]] - Improves the syntax of Wicket models when using the Scala programming language.
 * [[ Scriptaculous | Scriptaculous ]]
 * [[ Kryo Serializer | Kryo Serializer ]]
 * [[ Shiro Security | ShiroSecurity ]] 
