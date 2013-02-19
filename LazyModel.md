@@ -46,7 +46,7 @@ DataTables columns can be lazily evaluated too:
 LazyModel has to proxy all evaluation results, thus if you're concerned about performance you might want to cache lazy evaluations:
 
 ```java
-    private static final IModel<B> B = model(from(A.class).getB());
+    private static final LazyModel<B> B = model(from(A.class).getB());
 
     IModel<A> a = ...;
 
