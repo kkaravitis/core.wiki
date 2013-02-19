@@ -43,7 +43,21 @@ DataTables columns can be lazily evaluated too:
     column = new LazyColumn<A, B>(header, from(A.class).getB());
 ```
 
-LazyModel has to proxy all evaluation results, thus if you're concerned about performance you might want to cache lazy evaluations:
+LazyModel generates proxies for each method invocation to be able to 'record' the evaluation. 
+Method invocations cannot be evaluated lazily on primitive and final classes, since these cannot be subclassed.
+Let `getF()` a method returning an instance of a final class, then this works:
+
+```java
+    model(from(a).getF());
+```
+
+... but accessing a property on the final class doesn't work:
+
+```java
+    model(from(a).getF().getString()); // throws NullPointerException !!
+```
+
+All this proxying comes at a performance cost: depending on your usage LazyModel is 2 to 5 times slower than PropertyModel. If you're concerned about this you might want to cache lazy evaluations:
 
 ```java
     private static final LazyModel<B> B = model(from(A.class).getB());
@@ -52,6 +66,8 @@ LazyModel has to proxy all evaluation results, thus if you're concerned about pe
 
     add(new TextField<B>("b", B.bind(a));
 ```
+
+Caching model instances will increase performance for LazyModel to be slightly faster than PropertyModel.
 
 Inspired by:
 
