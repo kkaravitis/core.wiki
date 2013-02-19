@@ -44,16 +44,17 @@ DataTables columns can be lazily evaluated too:
 ```
 
 To be able to 'record' evaluations, LazyModel uses proxies for each method invocation's result: cglib is used to generate a subclass of the method's return type.
-For primitive or final return types this is not possible. To support this common usecase, LazyModel uses ThreadLocals:
+For primitive or final return types this is not possible. To support this common usecase, LazyModel utilizes ThreadLocals:
 
 ```java
-    model(from(a).getF()); // works although getF() return type is final
+    model(from(a).getI()); // works although #getI() has a primitive type as return type
+    model(from(a).getF()); // works although #getF() has final class F as return type
 ```
 
-But accessing a property on the final class does not work:
+But accessing a property on a final class does not work:
 
 ```java
-    model(from(a).getF().getString()); // getString() throws NullPointerException !!
+    model(from(a).getF().getString()); // fails since #getString() is a method on final class F
 ```
 
 All this proxying comes at a performance cost: depending on your usage LazyModel is 2 to 5 times slower than PropertyModel! If you're concerned about this you might want to cache lazy evaluations:
