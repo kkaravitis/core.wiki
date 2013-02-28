@@ -17,7 +17,7 @@ A type-safe model implementation for Apache Wicket, supporting:
 ```java
     IModel<A> a = ...;
     
-    IModel<List<String>> model = model(from(a).getB().getStrings());
+    IModel<Map<String, String>> model = model(from(a).getB().getStrings());
 ```
 
 ... or as a LoadableDetachableModel:
