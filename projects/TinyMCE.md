@@ -1,3 +1,0 @@
-# Tiny MCE Project
-
-TODO
