@@ -7,7 +7,7 @@ The Github wiki is implemented using [[github/gollum|https://github.com/github/g
 3. Copy **writable** git location.
 4. Clone the location like `git clone git@github.com:wicketstuff/core.wiki.git`
 
-You can then ***pull** changes made online or via other peoples cloned repositories and **push** your work back to the central site.
+You can then **pull** changes made online or via other peoples cloned repositories and **push** your work back to the central site.
 
 # Install Github/gollum 
 
