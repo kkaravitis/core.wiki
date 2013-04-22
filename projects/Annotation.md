@@ -25,7 +25,7 @@ With annotation, you annotate each page like this:
 @MountPath("terms")
 public class Terms extends WebPage { ... }
 
-@MountPath("terms")
+@MountPath("dogs")
 @MountMixedParam(parameterNames={"sport", "show"})
 public class Dogs extends WebPage { ... }
 ```
