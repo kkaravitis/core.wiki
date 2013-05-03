@@ -1,7 +1,3 @@
----
-layout: default
-title: Getting started with Swarm
----
 Getting started with Swarm
 ==========================
 
