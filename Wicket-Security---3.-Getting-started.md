@@ -11,37 +11,35 @@ The WebApplication
 The easiest way is to let your web app extend SwarmWebApplication as it takes
 care of most of the grunt work for you.
 
-{% highlight java %}
-package org.apache.wicket.security.examples.multilogin;
-
-public class MyApplication extends SwarmWebApplication {
-    public MyApplication() {
+    package org.apache.wicket.security.examples.multilogin;
+    
+    public class MyApplication extends SwarmWebApplication {
+        public MyApplication() {
+        }
+    
+        @Override
+        protected Object getHiveKey() {
+            // TODO Auto-generated method stub
+            return null;
+        }
+    
+        @Override
+        protected void setUpHive() {
+            // TODO Auto-generated method stub
+        }
+    
+        @Override
+        public Class getHomePage() {
+            // TODO Auto-generated method stub
+            return null;
+        }
+    
+        @Override
+        public Class getLoginPage() {
+            // TODO Auto-generated method stub
+            return null;
+        }
     }
-
-    @Override
-    protected Object getHiveKey() {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
-    protected void setUpHive() {
-        // TODO Auto-generated method stub
-    }
-
-    @Override
-    public Class getHomePage() {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
-    public Class getLoginPage() {
-        // TODO Auto-generated method stub
-        return null;
-    }
-}
-{% endhighlight %}
 
 These are 4 methods you must provide (one of them is already required by wicket anyway):
 
@@ -74,57 +72,52 @@ These are 4 methods you must provide (one of them is already required by wicket 
 
 So our application could look like this:
 
-{% highlight java %}
-package org.apache.wicket.security.examples.multilogin;
-
-public class MyApplication extends SwarmWebApplication {
-    public MyApplication() {
-    }
-
-    @Override
-    protected Object getHiveKey() {
-        //if you are using servlet api 2.5 I would suggest using:
-        //return getServletContext().getContextPath();
-
-        //if not you have several options:
-        //-an initparam in web.xml
-        //-a static object
-        //-a random object
-        //-whatever you can think of
-
-        //for this example we will be using a fixed string
-        return "multi-login";
-    }
-
-    @Override
-    protected void setUpHive() {
-        //create factory
-        // For 1.4 use new SwarmPolicyFileHiveFactory(getActionFactory());
-        PolicyFileHiveFactory factory = new PolicyFileHiveFactory();
-
-        try {
-            //this example uses 1 policy file but you can add as many as you like
-            factory.addPolicyFile(getServletContext().getResource("/WEB-INF/multilogin.hive"));
+    package org.apache.wicket.security.examples.multilogin;
+    
+    public class MyApplication extends SwarmWebApplication {
+        @Override
+        protected Object getHiveKey() {
+            //if you are using servlet api 2.5 I would suggest using:
+            //return getServletContext().getContextPath();
+    
+            //if not you have several options:
+            //-an initparam in web.xml
+            //-a static object
+            //-a random object
+            //-whatever you can think of
+    
+            //for this example we will be using a fixed string
+            return "multi-login";
         }
-        catch (MalformedURLException e) {
-            throw new WicketRuntimeException(e);
+    
+        @Override
+        protected void setUpHive() {
+            //create factory
+            // For 1.4 use new SwarmPolicyFileHiveFactory(getActionFactory());
+            PolicyFileHiveFactory factory = new PolicyFileHiveFactory();
+    
+            try {
+                //this example uses 1 policy file but you can add as many as you like
+                factory.addPolicyFile(getServletContext().getResource("/WEB-INF/multilogin.hive"));
+            }
+            catch (MalformedURLException e) {
+                throw new WicketRuntimeException(e);
+            }
+            //register factory
+            HiveMind.registerHive(getHiveKey(), factory);
+            //note we are not checking if a hive already exist because this app will only be deployed once
         }
-        //register factory
-        HiveMind.registerHive(getHiveKey(), factory);
-        //note we are not checking if a hive already exist because this app will only be deployed once
+    
+        @Override
+        public Class getHomePage() {
+            return HomePage.class;
+        }
+    
+        @Override
+        public Class getLoginPage() {
+            return LoginPage.class;
+        }
     }
-
-    @Override
-    public Class getHomePage() {
-        return HomePage.class;
-    }
-
-    @Override
-    public Class getLoginPage() {
-        return LoginPage.class;
-    }
-}
-{% endhighlight %}
 
 The Hive
 --------
