@@ -1,0 +1,148 @@
+# About
+
+This is a set of Wicket components which enable you to read and write URL fragment parameters. With this you can build bookmarkable AJAX features and still support the back button.
+
+# Change log
+12/05/2013:
+* UrlUtil can be configured via overriding #getOptions() (thanks to Maxim Solodovnik)
+
+01/05/2013:
+* fragment parameters can be concatenated with a custom delimiter (#!param1=value1|value2&param2=...)
+* set/addFragmentParameter new recieves an Object as the value and uses its toString method
+
+25/04/2013:
+* URL fragment starts with the hashbang #!
+* using jQuery hashchange event for cross-browser hashchange handling
+
+# Future features (unordered)
+* Callback for requests with "_escaped_fragment_" query parameter (see https://developers.google.com/webmasters/ajax-crawling/docs/specification)
+* Binding Behaviors to certain URL fragment parameters
+* href of BookmarkableAjaxLink with url fragment (href="http://www.mysite.com/#!key1=value1")
+* more bookmarkable Ajax components (AjaxSubmitLink)
+* more and custom strategies for rendering state into the URL fragment (e.g. #!param1/value1/param2/value2|value3)
+
+# Usage
+Working with the URL fragment means reading parameters from it and writing parameters into it. This is done by the following components:
+
+* reading: **AsyncUrlFragmentAwarePage**, **AsyncUrlFragmentAwarePanel**
+* writing: **BookmarkableAjaxLink**, **BookmarkableAjaxButton**
+
+## Reading URL fragment (and query) parameters
+
+URL fragment parameters are expected to come in the following form: ../path/to/page#!param1=value1&param2=value2
+The parameters will be sent to the server in an asynchronous request:
+
+1. user requests page, page will be loaded initially (page contains JavaScript provided by **UrlParametersReceivingBehavior**)
+2. the JavaScript module **UrlUtil** reads the URL query **and** fragment parameters and sends them to the **UrlParametersReceivingBehavior**
+3. **UrlParametersReceivingBehavior** invokes its abstract method **onParameterIncome(IRequestParameters requestParameters, AjaxRequestTarget target)** which you have to implement
+
+**AsyncUrlFragmentAwarePage** and **AsyncUrlFragmentAwarePanel** can be used to read the query and fragment parameters. They abstract away the **UrlParametersReceivingBehavior** for you, so you only need to implement the abstract method **onParameterIncome**.
+
+### **AsyncUrlFragmentAwarePage**
+```java
+public class MyHomePage extends AsyncUrlFragmentAwarePage {
+  public MyHomePage(PageParameters parameters) {
+    super(parameters);
+    WebMarkupContainer emptyContentPanel = new WebMarkupContainer("content"); // initial content
+    emptyContentPanel.setOutputMarkupId(true);
+    add(emptyContentPanel);
+  }
+ 
+  @Override
+  protected void onParameterArrival(IRequestParameters requestParameters, AjaxRequestTarget target) {
+    ContentPanel content = new ContentPanel("content", requestParameters); // content based on URL fragment parameters
+    content.setOutputMarkupId(true);
+    MyHomePage.this.replace(content);
+    target.add(content);
+  }
+}
+```
+At first the page is built with initial content which is independent from URL fragment parameters. Since the panel with the real contant depends on URL fragment parameters, it will be initialized in **onParameterIncome**.
+This example shows you that it is necessary to have initial content for components depending on URL fragment parameters. While the solution with an empty **WebMarkupContainer** may look strange from a Wicket perspective, it avoids sending uninitialized markup to the client.
+
+### **AsyncUrlFragmentAwarePanel**
+```java
+public class AsyncContentPanel extends AsyncUrlFragmentAwarePanel {
+      
+  private final IModel<String> sortingModel;
+  private final Label sortingLabel;
+    
+  public AsyncContentPanel(String id) {
+    super(id);
+    
+    sortingModel = Model.of(""); // initial state
+    
+    sortingLabel = new Label("sorting", sortingModel);
+    sortingLabel.setOutputMarkupId(true);
+    add(sortingLabel); // render label with initial content
+  }
+    
+  @Override
+  protected void onParameterArrival(IRequestParameters requestParameters, AjaxRequestTarget target) {
+    String sorting = requestParameters.getParameterValue("sorting").toString();
+    sortingModel.setObject(sorting);
+    target.add(sortingLabel); // render with content based on URL fragment parameter(s)
+  }
+}
+```
+This examples works almost the same as the previous. **onParameterIncome** is implemented to initialize components based on URL fragment parameters. The only difference is, that these components aren't wrapped in a container but instead will be rendered on the initial page load. This may look cleaner from a Wicket perspective but does lead to sending the **Label** to the client twice.
+
+## Writing and Removing URL fragment parameters
+
+Parameters are written to the URL fragment in the following form: ../path/to/page#!param1=value1&param2=value2
+Manipulating the URL fragment on AJAX events is done by prepending JavaScript to the corresponding **AjaxRequestTarget**.
+
+### **BookmarkableAjaxLink**
+```java
+add(new BookmarkableAjaxLink<Void>("asc", "sorting", "asc") {
+  @Override
+  public void onBookmarkableClick(AjaxRequestTarget target) {
+    // handle click event
+       
+    setFragmentParameter("amount", "100000");
+    addFragmentParameter("type", "money", "|");
+    removeFragmentParameter("currency");
+  }
+});
+```
+### **BookmarkableAjaxButton**
+```java
+add(new BookmarkableAjaxButton<Void>("submit") {
+  @Override
+  public void onBookmarkableSubmit(AjaxRequestTarget target, Form<?> form) {
+    // handle submit event        
+        
+    setFragmentParameter("amount", "100000");
+    addFragmentParameter("type", "money", "|");
+    removeFragmentParameter("currency");
+  }
+      
+  @Override
+  public void onBookmarkableError(AjaxRequestTarget target, Form<?> form) {
+    // handle error event        
+        
+    setFragmentParameter("amount", "100000");
+    addFragmentParameter("type", "money", "|");
+    removeFragmentParameter("currency");
+  }
+});
+```
+## Writing your own URL fragment parameter aware components
+
+You can use **UrlParametersReceivingBehavior** to build fragment parameter aware components (link, buttons, panels etc.) by yourself.
+
+## Back button support
+
+The **hashchange event** is bound to **UrlUtil.reload()** via the jQuery hashchange event plugin. In the current version **UrlUtil** will asynchronously call **UrlParametersReceivingBehavior** just like after the initial page load.
+
+# License
+Copyright (c) 2013 Martin Knopf
+Licensed under the MIT license.
+
+## Hashchange (cross-browser hash change event)
+jQuery hashchange event - v1.3 - 7/21/2010
+http://benalman.com/projects/jquery-hashchange-plugin/
+
+Copyright (c) 2010 "Cowboy" Ben Alman
+Dual licensed under the MIT and GPL licenses.
+http://benalman.com/about/license/
