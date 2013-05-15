@@ -3,9 +3,9 @@
 This is a set of Wicket components which enable you to read and write URL fragment parameters. With this you can build bookmarkable AJAX features and still support the back button.
 
 1. [Usage](UrlFragment#usage)
-2. [Change log](#change-log)
-3. [Future Features](#future-features)
-4. [License](#license)
+2. [Change log](UrlFragment#change-log)
+3. [Future Features](UrlFragment#future-features)
+4. [License](UrlFragment#license)
 
 # Usage
 Working with the URL fragment means reading parameters from it and writing parameters into it. This is done by the following components:
