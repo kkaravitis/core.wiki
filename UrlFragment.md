@@ -4,7 +4,7 @@ This is a set of Wicket components which enable you to read and write URL fragme
 
 1. [Usage](UrlFragment#usage)
 2. [Change log](UrlFragment#change-log)
-3. [Future Features](UrlFragment#future-features)
+3. [Future Features](UrlFragment#future-features-(unordered))
 4. [License](UrlFragment#license)
 
 # Usage
