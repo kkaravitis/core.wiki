@@ -4,7 +4,7 @@ This is a set of Wicket components which enable you to read and write URL fragme
 
 1. [Usage](UrlFragment#usage)
 2. [Change log](UrlFragment#change-log)
-3. [Future Features](UrlFragment#future-features-(unordered))
+3. [Future Features](UrlFragment#future-features)
 4. [License](UrlFragment#license)
 
 # Usage
@@ -121,8 +121,6 @@ add(new BookmarkableAjaxButton<Void>("submit") {
 ## Back button support
 Since editing the URL fragment does not lead to a page reload, back button events containing only changes to the URL fragment will be handled via the jQuery hashchange event plugin. Such events will lead to an asynchronous call to **UrlParametersReceivingBehavior** just like after the initial page load. This also works when manually editing the URL fragment.
 
-
-
 # Change log
 14/05/2013:
 * changed fragment updating API in order to better encapsulate the corresponding JavaScripts:
@@ -143,7 +141,7 @@ Since editing the URL fragment does not lead to a page reload, back button event
 * URL fragment starts with the hashbang #!
 * using jQuery hashchange event for cross-browser hashchange handling
 
-# Future features (unordered)
+# Future features
 * more bookmarkable Ajax components (AjaxSubmitLink)
 * Callback for requests with "_escaped_fragment_" query parameter (see https://developers.google.com/webmasters/ajax-crawling/docs/specification)
 * Binding Behaviors to certain URL fragment parameters
