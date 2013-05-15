@@ -78,6 +78,11 @@ public class AsyncContentPanel extends AsyncUrlFragmentAwarePanel {
 ```
 This examples works almost the same as the previous. **onParameterArrival** is implemented to initialize components based on URL fragment parameters. The only difference is, that these components aren't wrapped in a container but instead will be rendered on the initial page load. This may look cleaner from a Wicket perspective but does lead to sending the **Label** to the client twice.
 
+### Configuration of URL fragment manipulation
+By overriding **AsyncUrlFragmentAwarePage.getOptions()** or **AsyncUrlFragmentAwarePanel.getOptions()** you can configure the following constants used to render the URL fragment:
+* fragmentIdentifierSuffix (defaults to '!')
+* keyValueDelimiter (defaults to '=')
+
 ## Writing and Removing URL fragment parameters
 
 Parameters are written to the URL fragment in the following form: ../path/to/page#!param1=value1&param2=value2
@@ -90,10 +95,11 @@ add(new BookmarkableAjaxLink<Void>("link") {
   public void onBookmarkableClick(AjaxRequestTarget target) {
     // handle click event
     
-    urlFragment().setParameter("param", "value1");
-    urlFragment().addParameter("param", "value2", "|");
-    urlFragment().removeParameter("param");
-    urlFragment().set("new location hash");
+    urlFragment().set("new window.location.hash");
+    urlFragment().set("key", "value");
+    urlFragment().putParameter("key", "value1");
+    urlFragment().putParameter("key", "value2", "|");
+    urlFragment().removeParameter("key");
   }
 });
 ```
@@ -102,22 +108,24 @@ add(new BookmarkableAjaxLink<Void>("link") {
 add(new BookmarkableAjaxButton<Void>("submit") {
   @Override
   public void onBookmarkableSubmit(AjaxRequestTarget target, Form<?> form) {
-    // handle submit event        
+    // handle submit event
     
-    urlFragment().setParameter("param", "value1");
-    urlFragment().addParameter("param", "value2", "|");
-    urlFragment().removeParameter("param");
-    urlFragment().set("new location hash");
+    urlFragment().set("new window.location.hash");
+    urlFragment().set("key", "value");
+    urlFragment().putParameter("key", "value1");
+    urlFragment().putParameter("key", "value2", "|");
+    urlFragment().removeParameter("key");
   }
       
   @Override
   public void onBookmarkableError(AjaxRequestTarget target, Form<?> form) {
-    // handle error event        
+    // handle error event
     
-    urlFragment().setParameter("param", "value1");
-    urlFragment().addParameter("param", "value2", "|");
-    urlFragment().removeParameter("param");
-    urlFragment().set("new location hash");
+    urlFragment().set("new window.location.hash");
+    urlFragment().set("key", "value");
+    urlFragment().putParameter("key", "value1");
+    urlFragment().putParameter("key", "value2", "|");
+    urlFragment().removeParameter("key");
   }
 });
 ```
@@ -125,11 +133,20 @@ add(new BookmarkableAjaxButton<Void>("submit") {
 Since editing the URL fragment does not lead to a page reload, back button events containing only changes to the URL fragment will be handled via the jQuery hashchange event plugin. Such events will lead to an asynchronous call to **UrlParametersReceivingBehavior** just like after the initial page load. This also works when manually editing the URL fragment.
 
 # Change log
+15/05/2013:
+* added a method for replacing the URL fragment with a key-value-pair (thanks to Maxim Solodovnik)
+* changed fragment updating API:
+ * urlFragment().set("fragment")
+ * urlFragment().set("key", "value")
+ * urlFragment().putParameter("key", "value")
+ * urlFragment().putParameter("key", "value", "delimiter")
+ * urlFragment().removeParameter("key")
+
 14/05/2013:
 * changed fragment updating API in order to better encapsulate the corresponding JavaScripts:
- * setFragmentParameter("param", value") -> urlFragment().setParameter("param", "value");
- * addFragmentParameter("param", value", "delim") -> urlFragment().addParameter("param", "value", "delim");
- * removeFragmentParameter("param") -> urlFragment().removeParameter("param");
+ * setFragmentParameter("key", value") -> urlFragment().setParameter("key", "value")
+ * addFragmentParameter("key", value", "delim") -> urlFragment().addParameter("key", "value", "delim")
+ * removeFragmentParameter("param") -> urlFragment().removeParameter("key")
 * introduced JavaScript for changing location.hash completely (thanks to Maxim Solodovnik)
  * urlFragment().set("new location hash")
 
