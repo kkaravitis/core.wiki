@@ -24,7 +24,7 @@ The parameters will be sent to the server in an asynchronous request:
 
 Reading the URL fragment currently only works for this pattern: **param1=value1&param2=value2**
 
-**AsyncUrlFragmentAwarePage** and **AsyncUrlFragmentAwarePanel** can be used to read the query and fragment parameters. They abstract away the **UrlParametersReceivingBehavior** for you, so you only need to implement the abstract method **onParameterIncome**.
+**AsyncUrlFragmentAwarePage** and **AsyncUrlFragmentAwarePanel** can be used to read the query and fragment parameters. They abstract away the **UrlParametersReceivingBehavior** for you, so you only need to implement the abstract method **onParameterArrival**.
 
 ### **AsyncUrlFragmentAwarePage**
 ```java
