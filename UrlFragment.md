@@ -45,7 +45,7 @@ public class MyHomePage extends AsyncUrlFragmentAwarePage {
   }
 }
 ```
-At first the page is built with initial content which is independent from URL fragment parameters. Since the panel with the real contant depends on URL fragment parameters, it will be initialized in **onParameterIncome**.
+At first the page is built with initial content which is independent from URL fragment parameters. Since the panel with the real content depends on URL fragment parameters, it will be initialized in **onParameterArrival**.
 This example shows you that it is necessary to have initial content for components depending on URL fragment parameters. While the solution with an empty **WebMarkupContainer** may look strange from a Wicket perspective, it avoids sending uninitialized markup to the client.
 
 ### **AsyncUrlFragmentAwarePanel**
@@ -73,7 +73,7 @@ public class AsyncContentPanel extends AsyncUrlFragmentAwarePanel {
   }
 }
 ```
-This examples works almost the same as the previous. **onParameterIncome** is implemented to initialize components based on URL fragment parameters. The only difference is, that these components aren't wrapped in a container but instead will be rendered on the initial page load. This may look cleaner from a Wicket perspective but does lead to sending the **Label** to the client twice.
+This examples works almost the same as the previous. **onParameterArrival** is implemented to initialize components based on URL fragment parameters. The only difference is, that these components aren't wrapped in a container but instead will be rendered on the initial page load. This may look cleaner from a Wicket perspective but does lead to sending the **Label** to the client twice.
 
 ## Writing and Removing URL fragment parameters
 
