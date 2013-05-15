@@ -2,24 +2,10 @@
 
 This is a set of Wicket components which enable you to read and write URL fragment parameters. With this you can build bookmarkable AJAX features and still support the back button.
 
-# Change log
-12/05/2013:
-* UrlUtil can be configured via overriding #getOptions() (thanks to Maxim Solodovnik)
-
-01/05/2013:
-* fragment parameters can be concatenated with a custom delimiter (#!param1=value1|value2&param2=...)
-* set/addFragmentParameter new recieves an Object as the value and uses its toString method
-
-25/04/2013:
-* URL fragment starts with the hashbang #!
-* using jQuery hashchange event for cross-browser hashchange handling
-
-# Future features (unordered)
-* Callback for requests with "_escaped_fragment_" query parameter (see https://developers.google.com/webmasters/ajax-crawling/docs/specification)
-* Binding Behaviors to certain URL fragment parameters
-* href of BookmarkableAjaxLink with url fragment (href="http://www.mysite.com/#!key1=value1")
-* more bookmarkable Ajax components (AjaxSubmitLink)
-* more and custom strategies for rendering state into the URL fragment (e.g. #!param1/value1/param2/value2|value3)
+1. [Usage](#usage)
+2. [Change log](#change-log)
+3. [Future Features](#future-features)
+4. [License](#license)
 
 # Usage
 Working with the URL fragment means reading parameters from it and writing parameters into it. This is done by the following components:
@@ -34,7 +20,9 @@ The parameters will be sent to the server in an asynchronous request:
 
 1. user requests page, page will be loaded initially (page contains JavaScript provided by **UrlParametersReceivingBehavior**)
 2. the JavaScript module **UrlUtil** reads the URL query **and** fragment parameters and sends them to the **UrlParametersReceivingBehavior**
-3. **UrlParametersReceivingBehavior** invokes its abstract method **onParameterIncome(IRequestParameters requestParameters, AjaxRequestTarget target)** which you have to implement
+3. **UrlParametersReceivingBehavior** invokes its abstract method **onParameterArrival(IRequestParameters requestParameters, AjaxRequestTarget target)** which you have to implement
+
+Reading the URL fragment currently only works for this pattern: **param1=value1&param2=value2**
 
 **AsyncUrlFragmentAwarePage** and **AsyncUrlFragmentAwarePanel** can be used to read the query and fragment parameters. They abstract away the **UrlParametersReceivingBehavior** for you, so you only need to implement the abstract method **onParameterIncome**.
 
@@ -94,14 +82,15 @@ Manipulating the URL fragment on AJAX events is done by prepending JavaScript to
 
 ### **BookmarkableAjaxLink**
 ```java
-add(new BookmarkableAjaxLink<Void>("asc", "sorting", "asc") {
+add(new BookmarkableAjaxLink<Void>("link") {
   @Override
   public void onBookmarkableClick(AjaxRequestTarget target) {
     // handle click event
-       
-    setFragmentParameter("amount", "100000");
-    addFragmentParameter("type", "money", "|");
-    removeFragmentParameter("currency");
+    
+    urlFragment().setParameter("param", "value1");
+    urlFragment().addParameter("param", "value2", "|");
+    urlFragment().removeParameter("param");
+    urlFragment().set("new location hash");
   }
 });
 ```
@@ -111,29 +100,56 @@ add(new BookmarkableAjaxButton<Void>("submit") {
   @Override
   public void onBookmarkableSubmit(AjaxRequestTarget target, Form<?> form) {
     // handle submit event        
-        
-    setFragmentParameter("amount", "100000");
-    addFragmentParameter("type", "money", "|");
-    removeFragmentParameter("currency");
+    
+    urlFragment().setParameter("param", "value1");
+    urlFragment().addParameter("param", "value2", "|");
+    urlFragment().removeParameter("param");
+    urlFragment().set("new location hash");
   }
       
   @Override
   public void onBookmarkableError(AjaxRequestTarget target, Form<?> form) {
     // handle error event        
-        
-    setFragmentParameter("amount", "100000");
-    addFragmentParameter("type", "money", "|");
-    removeFragmentParameter("currency");
+    
+    urlFragment().setParameter("param", "value1");
+    urlFragment().addParameter("param", "value2", "|");
+    urlFragment().removeParameter("param");
+    urlFragment().set("new location hash");
   }
 });
 ```
-## Writing your own URL fragment parameter aware components
-
-You can use **UrlParametersReceivingBehavior** to build fragment parameter aware components (link, buttons, panels etc.) by yourself.
-
 ## Back button support
+Since editing the URL fragment does not lead to a page reload, back button events containing only changes to the URL fragment will be handled via the jQuery hashchange event plugin. Such events will lead to an asynchronous call to **UrlParametersReceivingBehavior** just like after the initial page load. This also works when manually editing the URL fragment.
 
-The **hashchange event** is bound to **UrlUtil.reload()** via the jQuery hashchange event plugin. In the current version **UrlUtil** will asynchronously call **UrlParametersReceivingBehavior** just like after the initial page load.
+
+
+# Change log
+14/05/2013:
+* changed fragment updating API in order to better encapsulate the corresponding JavaScripts:
+ * setFragmentParameter("param", value") -> urlFragment().setParameter("param", "value");
+ * addFragmentParameter("param", value", "delim") -> urlFragment().addParameter("param", "value", "delim");
+ * removeFragmentParameter("param") -> urlFragment().removeParameter("param");
+* introduced JavaScript for changing location.hash completely (thanks to Maxim Solodovnik)
+ * urlFragment().set("new location hash")
+
+12/05/2013:
+* UrlUtil can be configured via overriding #getOptions() (thanks to Maxim Solodovnik)
+
+01/05/2013:
+* fragment parameters can be concatenated with a custom delimiter (#!param1=value1|value2&param2=...)
+* set/addFragmentParameter new recieves an Object as the value and uses its toString method
+
+25/04/2013:
+* URL fragment starts with the hashbang #!
+* using jQuery hashchange event for cross-browser hashchange handling
+
+# Future features (unordered)
+* more bookmarkable Ajax components (AjaxSubmitLink)
+* Callback for requests with "_escaped_fragment_" query parameter (see https://developers.google.com/webmasters/ajax-crawling/docs/specification)
+* Binding Behaviors to certain URL fragment parameters
+* mirroring URL fragment on the server
+* href of BookmarkableAjaxLink with url fragment (href="http://www.mysite.com/#!key1=value1")
+* more and custom strategies for rendering state into the URL fragment (e.g. #!param1/value1/param2/value2|value3)
 
 # License
 Copyright (c) 2013 Martin Knopf
