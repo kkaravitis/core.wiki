@@ -259,6 +259,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Theme | Theme ]]
 * [[ Tiny MCE | TinyMCE ]]
 * [[ Twitter | Twitter ]] - Contains Wicket components and behaviors to use the Twitter widgets.
+* [[ UrlFragment | UrlFragment ]] - Bookmarkable AJAX components.
 * [[ Wicket7 | Wicket7 ]] - Provides implementations of Wicket core interfaces based on JDK7 goodies.
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
