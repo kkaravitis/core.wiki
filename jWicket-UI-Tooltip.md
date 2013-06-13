@@ -86,7 +86,7 @@ component.add(tooltip_1_10_3()); // markup id of component will be selector
 <div wicket:id="component" class="componentWithTooltip">...</div>
 ```
 ```javascript
-$('#componentWithTooltip1').tooltip({...});
+$('#component1').tooltip({...});
 ```
 ### Adding JQueryUiTooltip to a page
 ```java
