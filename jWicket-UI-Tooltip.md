@@ -6,11 +6,12 @@ This is an integration of the jQuery UI tooltip widget. This Wicket Behavior wil
  1. [Tooltip with content from `title` attribute](jWicket UI Tooltip#tooltip-with-content-from-title-attribute)
  2. [Tooltip with content from `data-tooltip` attribute](jWicket UI Tooltip#tooltip-with-content-from-data-tooltip-attribute)
  3. [Tooltip with dynamic content](jWicket UI Tooltip#tooltip-with-dynamic-content)
- 4. [Tooltip with custom jQuery selector](jWicket UI Tooltip#tooltip-with-custom-jquery-selector)
- 5. [General tooltip configuration](jWicket UI Tooltip#general-tooltip-configuration)
- 6. [Single tooltip configuration for multiple components](jWicket UI Tooltip#single-tooltip-configuration-for-multiple-components)
- 7. [Custom tooltip styling](jWicket UI Tooltip#custom-tooltip-styling)
- 8. [Custom jQuery UI library](jWicket UI Tooltip#custom-jquery-ui-library)
+ 4. [Tooltip with default jQuery selectors](jWicket UI Tooltip#tooltip-with-default-jquery-selectors)
+ 5. [Tooltip with custom jQuery selector](jWicket UI Tooltip#tooltip-with-custom-jquery-selector)
+ 6. [General tooltip configuration](jWicket UI Tooltip#general-tooltip-configuration)
+ 7. [Single tooltip configuration for multiple components](jWicket UI Tooltip#single-tooltip-configuration-for-multiple-components)
+ 8. [Custom tooltip styling](jWicket UI Tooltip#custom-tooltip-styling)
+ 9. [Custom jQuery UI library](jWicket UI Tooltip#custom-jquery-ui-library)
 2. [License](jWicket UI Tooltip#license)
 
 # Usage
@@ -75,6 +76,26 @@ $('#component1').tooltip({content:$('#markupIdOfOtherComponent').html(),...});
 ```
 **Note that obtaining content from elsewhere than the `title` attribute requires you to** [**specify the `items` option.**](http://api.jqueryui.com/tooltip/#option-content)
 
+## Tooltip with default jQuery selectors
+If no custom jQuery selectors are provided, default ones will be used.
+### Adding JQueryUiTooltip to a component
+```java
+component.add(tooltip_1_10_3()); // markup id of component will be selector
+```
+```html
+<div wicket:id="component" class="componentWithTooltip">...</div>
+```
+```javascript
+$('#componentWithTooltip1').tooltip({...});
+```
+### Adding JQueryUiTooltip to a page
+```java
+page.add(tooltip_1_10_3()); // document will be selector
+```
+```javascript
+$(document).tooltip({...});
+```
+
 ## Tooltip with custom jQuery selector
 ```java
 component.add(tooltip_1_10_3(".componentWithTooltip"));
@@ -85,7 +106,7 @@ component.add(tooltip_1_10_3(".componentWithTooltip"));
 ```javascript
 $('.componentWithTooltip').tooltip({...});
 ```
-A selector provided to the tooltip factory method will overwrite the default selector. Use this for example if you can't use the component's markup id.
+A selector provided to the tooltip factory method will overwrite the default selector.
 
 ## General tooltip configuration
 [JQueryUiTooltip](https://github.com/wicketstuff/core/blob/master/jdk-1.6-parent/jwicket-parent/jwicket-ui/jwicket-ui-tooltip/src/main/java/org/wicketstuff/jwicket/ui/tooltip/JQueryUiTooltip.java) provides all configuration options of the jQuery UI tooltip widget. It will simply generate the JavaScript code to configure the widget. Please refer to the [tooltip API documentation](http://api.jqueryui.com/tooltip/) to learn about the configuration of this widget.
@@ -131,6 +152,12 @@ To use a custom CSS resource for your jQuery UI tooltips you can provide them li
 ```java
 component.add(new JQueryUiTooltip().addCssResource(new CssResourceReference(getClass(), "jquery-ui-custom.css")));
 ```
+
+To avoid adding a CSS resource to the response (e.g. when providing a custom tooltip class through ```setTooltipClass("class")```):
+```java
+component.add(new JQueryUiTooltip().withoutCss());
+```
+
 ## Custom jQuery UI library
 You can provide a custom version of the jQuery UI tooltip library like so:
 ```java
