@@ -164,7 +164,7 @@ Since editing the URL fragment does not lead to a page reload, back button event
 # Future features
 * more bookmarkable Ajax components (AjaxSubmitLink)
 * Callback for requests with "_escaped_fragment_" query parameter (see https://developers.google.com/webmasters/ajax-crawling/docs/specification)
-* Binding Behaviors to certain URL fragment parameters
+* Binding JavaScript callbacks to certain URL fragment parameters (e.g. Behavior callbacks)
 * mirroring URL fragment on the server
 * href of BookmarkableAjaxLink with url fragment (href="http://www.mysite.com/#!key1=value1")
 * more and custom strategies for rendering state into the URL fragment (e.g. #!param1/value1/param2/value2|value3)
