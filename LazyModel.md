@@ -12,7 +12,7 @@ A type-safe model implementation for Apache Wicket, supporting:
     IModel<B> model = model(from(a).getB());
 ```
 
-... or starting from a model:
+... or starting from a model (must be an IObjectClassAwareModel, e.g. PropertyModel or subclass of AbstractReadonlyModel):
 
 ```java
     IModel<A> a = ...;
