@@ -4,11 +4,6 @@ The Wicket asynchronous task components allow you to control a background proces
 * ProgressButton: Allows to start, restart or cancle a background task. This is the main component of this bundle.
 * ProgressBar: Shows the state of a background task. A ProgressBar always exists as an addition to a ProgressButton. If you need a progress bar that displays the progress of a task that is independently started, refer to the "progressbar" project within wicketstuff.
 
-[[/projects/images/async-task/start.png]]
-[[/projects/images/async-task/running.png]]
-[[/projects/images/async-task/cancled.png]]
-[[/projects/images/async-task/error.png]]
-
 ## Maven Artifacts
 
 * async-tasks-parent
