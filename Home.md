@@ -201,6 +201,7 @@ The release version will match the current wicket release if the wicket release 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
 
 * [[Annotation | Annotation ]] - Library to mount pages via Java annotations.
+* [[Async tasks | Async tasks]] - Allows managing of background processes.
 * [[Autocomplete Tag It | Autocomplete TagIt ]] - Integrates the jQuery UI widget Tag-it!
 * [[ BrowserId | BrowserId ]] - Integrates Mozillas BrowserId. A secure, distributed, and easy to use identification system.
 * [[ Artwork | Artwork ]]
