@@ -152,7 +152,7 @@ To keep the code consistent from time to time the whole java code is reformatted
 
 ## Naming convention for test cases 
 
-By default test cases for Wicket Stuff modules must have a class name ending with **Test**. If you need to use a different name you can specify a different name pattern in you pom plugin _maven-surefire-plugin_.
+By default test cases for Wicket Stuff modules must have a class name ending with **Test**. If you need to use a different name you can specify a different name pattern in your pom with plugin _maven-surefire-plugin_.
 
 
 ## Licensing
