@@ -150,6 +150,11 @@ These rules are currently not enforced/checked by an automated process. The main
 To keep the code consistent from time to time the whole java code is reformatted. These formatting changes are committed/pushed separately without any functional change.
 
 
+## Naming convention for test cases 
+
+By default test cases for Wicket Stuff modules must have a class name ending with **Test**. If you need to use a different name you can specify a different name pattern in you pom plugin _maven-surefire-plugin_.
+
+
 ## Licensing
 
 Wicket is Apache licensed, but Wicket Stuff is not. Anyone is free to contribute and the various modules are licensed under whatever terms their authors choose. This enables authors to use some cool libraries that can never be used in Wicket Core or Wicket Extensions because their licenses are incompatible the ASF one.  The pom.xml of your project is the place to set the license.  By default your project will be licensed under the Apache 2 license (this is inherited from the root pom.xml). Override this setting in your parent pom if you want a different license.
