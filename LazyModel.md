@@ -40,7 +40,7 @@ Evaluations can be nested too:
 DataTables columns can be lazily evaluated too:
 
 ```java
-    column = new LazyColumn<A, B>(header, from(A.class).getB());
+    column = new LazyColumn<A, Void, B>(header, from(A.class).getB());
 ```
 
 To be able to 'record' evaluations, LazyModel uses proxies for each method invocation's result: cglib is used to generate a subclass of the method's return type.
