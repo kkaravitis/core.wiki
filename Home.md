@@ -267,5 +267,6 @@ The release version will match the current wicket release if the wicket release 
 * [[ Twitter | Twitter ]] - Contains Wicket components and behaviors to use the Twitter widgets.
 * [[ UrlFragment | UrlFragment ]] - Bookmarkable AJAX components.
 * [[ Wicket7 | Wicket7 ]] - Provides implementations of Wicket core interfaces based on JDK7 goodies.
+* [[ Wicket REST annotations | WicketRestAnnot ]] - Provides support to implement REST API/services with Wicket.
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
