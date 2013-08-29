@@ -12,7 +12,7 @@ A type-safe model implementation for Apache Wicket, supporting:
     IModel<B> model = model(from(a).getB());
 ```
 
-... or starting from a model (must be an IObjectClassAwareModel, e.g. PropertyModel or subclass of AbstractReadonlyModel):
+... or starting from a model (must be an `IObjectClassAwareModel`, e.g. `PropertyModel` or subclass of `AbstractReadonlyModel`):
 
 ```java
     IModel<A> a = ...;
@@ -20,7 +20,7 @@ A type-safe model implementation for Apache Wicket, supporting:
     IModel<Map<String, String>> model = model(from(a).getB().getStrings());
 ```
 
-... or as a LoadableDetachableModel:
+... or as a `LoadableDetachableModel` (loaded once per request only):
 
 ```java
     IModel<A> a = ...;
@@ -37,7 +37,7 @@ Evaluations can be nested too:
     IModel<C> model = model(from(a1).getB().getCs().get( from(d).getIndex() ));
 ```
 
-DataTables columns can be lazily evaluated too:
+`DataTable`s columns can be lazily evaluated too:
 
 ```java
     column = new LazyColumn<A, Void, B>(header, from(A.class).getB());
@@ -49,12 +49,6 @@ For primitive or final return types this is not possible. To support this common
 ```java
     model(from(a).getI()); // works although #getI() has a primitive type as return type
     model(from(a).getF()); // works although #getF() has final class F as return type
-```
-
-But accessing a property on a final class does not work:
-
-```java
-    model(from(a).getF().getString()); // fails since #getString() is a method on final class F
 ```
 
 All this proxying comes at a performance cost: depending on your usage LazyModel is 2 to 5 times slower than PropertyModel! If you're concerned about this you might want to cache lazy evaluations:
@@ -79,3 +73,16 @@ Using:
 
 - http://cglib.sourceforge.net
 - http://code.google.com/p/objenesis
+
+Limitations:
+- no lazy evaluations on final classes (`F` is final)
+```java
+    model(from(a).getF().getString());
+```
+
+- no lazy evaluations of final methods (`#getFinalB()` is final)
+```java
+    model(from(a).getFinalB().getCharacter());
+```
+
+Note that these unsupported cases will fail with a `NullPointerException`!
