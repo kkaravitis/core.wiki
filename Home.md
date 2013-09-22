@@ -270,3 +270,4 @@ The release version will match the current wicket release if the wicket release 
 * [[ Wicket REST annotations | Wicket-REST-annotations ]] - Provides support to implement REST API/services with Wicket.
 * [[ YAV | YAV ]]
 * [[YUI | YUI ]]
+* [[Whiteboard | Whiteboard ]] - Whiteboard which provides drawing and synchronization capabilities
