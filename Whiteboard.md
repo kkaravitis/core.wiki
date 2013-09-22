@@ -20,7 +20,7 @@ The whiteboard is implemented on top of the Google Closure Library based whitebo
  <dependency>
      <groupId>org.wicketstuff</groupId>
      <artifactId>wicketstuff-whiteboard</artifactId>
-     <version>6.0-SNAPSHOT</version>
+     <version>6.11</version>
  </dependency>
 ```
 
@@ -34,8 +34,8 @@ The whiteboard is implemented on top of the Google Closure Library based whitebo
 * Add Whiteboard to your page like this,
 
 ```java
-Whiteboard whiteboard = new Whiteboard("Unique Id for Whiteboard","Whiteboard markup Container ID", "JSON String representing a saved Whiteboard. Can be null", "Location of the Pictures Folder. Relative to Context Root. Can be null", "Location of the Background Images Folder. Relative to Context Root. Can be null");
-this.add(whiteboard);
+Whiteboard whiteboard = new Whiteboard("Unique Id for Whiteboard","whiteboardContainer", "JSON String representing a saved Whiteboard. Can be null", "Location of the Pictures Folder. Relative to Context Root. Can be null", "Location of the Background Images Folder. Relative to Context Root. Can be null");
+add(whiteboard);
 ```
 ## Example Wicket Application
 
@@ -66,12 +66,8 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 
 public class HomePage extends WebPage {
-	private static final long serialVersionUID = 1L;
-	private static final Logger log = LoggerFactory.getLogger(WhiteboardBehavior.class);
 
-	public HomePage() {
-		this(new PageParameters());
-	}
+	private static final Logger log = LoggerFactory.getLogger(HomePage.class);
 
 	public HomePage(final PageParameters parameters) {
 		super(parameters);
@@ -100,7 +96,7 @@ public class HomePage extends WebPage {
 				}
 			}
 			Whiteboard whiteboard = new Whiteboard("whiteboard_example_1","whiteboardContainer", content, "ClipArts", "Documents");
-			this.add(whiteboard);
+			add(whiteboard);
 		}
 
 	}
@@ -193,4 +189,3 @@ Whiteboard is licensed under Apache 2.0.
 
 * Andun S.L. Gunawardana - https://github.com/andunslg
 * Maxim Solodovnik - https://github.com/solomax - Mentor of the GSOC Project
-
