@@ -1,4 +1,4 @@
-# Implementations of IDataStore interface
+# Implementations of [IDataStore](https://github.com/apache/wicket/blob/master/wicket-core/src/main/java/org/apache/wicket/pageStore/IDataStore.java?source=cc) interface
 ##  Overview
 
 By default Wicket provides DiskDataStore that persists serialized stateful pages in the local disk storage.
