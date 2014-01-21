@@ -42,7 +42,7 @@ Works with Apache Cassandra 1.2+.
 
 ### Redis
 
-Uses [Redis](http://redis.io/) as a backend and [spymemcached](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22redis.clients%22%20AND%20a%3A%22jedis%22) as a Java driver.
+Uses [Redis](http://redis.io/) as a backend and [Jetis](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22redis.clients%22%20AND%20a%3A%22jedis%22) as a Java driver.
 
 #### Maven
 
