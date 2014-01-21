@@ -116,17 +116,13 @@ Meta tags for facebook can be set directly at the FacebookSkd component.
  
 # Documentation
 
-## Maven Stable
-
-There is no maven stable build yet.
-
-## Maven Development
+## Maven
 
 ```xml
 <dependency>
     <groupId>org.wicketstuff</groupId>
     <artifactId>wicket-facebook</artifactId>
-    <version>1.5-SNAPSHOT</version>
+    <version>6.13.0</version>
 </dependency>
 
 <repository>
