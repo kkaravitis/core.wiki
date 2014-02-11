@@ -37,6 +37,8 @@ Evaluations can be nested too:
     IModel<C> model = model(from(a1).getB().getCs().get( from(d).getIndex() ));
 ```
 
+Any method returning `null` immediately stops the evaluation. The same holds for any access to an out-of-bound list index.
+
 `DataTable`s columns can be lazily evaluated too:
 
 ```java
