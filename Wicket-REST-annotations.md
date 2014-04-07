@@ -1,2 +1,2 @@
 This project provides support to implement REST API/services in much the same way as we do it with Spring MVC or with the standard JAX-RS.
-For further details and user documentation see [project page](https://github.com/wicketstuff/core/tree/master/jdk-1.6-parent/wicketstuff-restannotations-parent).
+For further details and user documentation see [project page](https://github.com/wicketstuff/core/tree/master/jdk-1.7-parent/wicketstuff-restannotations-parent).
