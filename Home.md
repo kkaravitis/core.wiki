@@ -213,6 +213,7 @@ The release version will match the current wicket release if the wicket release 
 * [[Calendar Views | CalendarViews]]
 * [[Client and Server Validation | ClientAndServerValidation ]]
 * [[ Console | Console ]] - Provides support for executing code dynamically at runtime. Intended for debugging and testing purposes.
+* [[Context | Context ]] - Library to locate the components/models/modelsobjects in the hierarchy tree
 * [[Datatable Autocomplete | Datatable-Autocomplete ]] - Autocomplete using a datatable to show the options and the data coming from an in memory index (Trie).
 * [[ DataTables | DataTables ]] - Integrates the jQuery plug-in DataTables.
 * [[ DataStores | DataStores ]] - Different implementations of Wicket's IDataStore interface.
