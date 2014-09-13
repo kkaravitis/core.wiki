@@ -123,6 +123,8 @@ The contract is that we build Java 5 modules first and then Java 6.
 
 Wicket 6.x will be compiled using Java 6 so there will not be a jdk-1.5-parent folder but there will be a jdk-1.6-parent and jdk-1.7-parent sub directory.
 
+Wicket 7.x will be compiled using Java 7 / Servlet 3 API so there will be a jdk-1.6-parent and jdk-1.7-parent sub directory - jdk-1.5-parent folder is dropped ot.
+
 ## How to contribute a new project
 
 Create a new subdirectory in `jdk-1.5-parent` or jdk-1.6-parent` to contain your project artifacts.  The suggested structure is:
