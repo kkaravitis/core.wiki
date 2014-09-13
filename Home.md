@@ -48,6 +48,7 @@ All releases since 1.4.7 are available through [[maven central|http://repo1.mave
 
 Presently there are three snapshot versions available:
 
+* 7.0-SNAPSHOT that tracks wicket 7.0-SNAPSHOT
 * 6.0-SNAPSHOT that tracks wicket 6.0-SNAPSHOT
 * 1.5-SNAPSHOT that tracks wicket 1.5-SNAPSHOT
 * 1.4-SNAPSHOT that tracks wicket 1.4-SNAPSHOT
