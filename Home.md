@@ -238,6 +238,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ JQuery | JQuery]]
 * [[ Jasper Reports | JasperReports ]]
 * [[ JavaEE Inject | Java-EE-Inject ]] - Provides integration through Java EE 5 resource injection
+* [[ JEE Web Integration | JEE-Web-Integration ]] - Used to embed JEE web components into Wicket markup.
 * [[ JqPlot | JqPlot-Plugin-Integration ]] - A Versatile and Expandable jQuery Plotting Plugin.
 * [[ JSLibraries | JSLibraries]]
 * [[ JSR-303 | JSR303 ]] 
