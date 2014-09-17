@@ -98,7 +98,7 @@ WebApplication:
     @Override
     protected void init() {
 	super.init();
-                getPageSettings().addComponentResolver(new JEEWebResolver());
+		getPageSettings().addComponentResolver(new JEEWebResolver());
 		JEEWebGlobalAjaxHandler.configure(this);
     }
 ```
