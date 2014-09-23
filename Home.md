@@ -83,11 +83,12 @@ Inserting images needs to be done by checking out the wiki git repository (you w
 
 Please send an email to the wicket developer mailing list with a subject of  **Wicket Stuff commit access** and your github.com username.
 
-## Accessing the Jenkins Build Server
+## Current build status (Build Server)
+**New** build server: The current status of a build can be watched on Travis CI: https://travis-ci.org/wicketstuff/core/builds 
 
-Any developer that has commit access to the **github.com/wicketstuff/core** repository can login and view the build status at http://ci.wicketstuff.org.  
+Because the project is public there is no login required.
 
-Due to some issues with the Jenkins Github Oauth Plugin you need to make yourself a public member in the wicketstuff organization to be able to login.
+**Outdated** build server: http://ci.wicketstuff.org (any developer with commit access can login if the user is a public member in the wicketstuff organization.)
 
 ## Release Message
 
