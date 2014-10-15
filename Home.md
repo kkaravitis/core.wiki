@@ -1,5 +1,28 @@
 [[/dev/images/wicketstuff-logo.png]]
 
+1. [Introduction](https://github.com/wicketstuff/core/wiki#introduction)
+2. [Downloading Releases](https://github.com/wicketstuff/core/wiki#downloading-releases)
+  1. [Current Stable Releases](https://github.com/wicketstuff/core/wiki#current-stable-releases)
+  2. [Downloading Snapshot Releases](https://github.com/wicketstuff/core/wiki#downloading-snapshot-releases)
+3. [Developer Information](https://github.com/wicketstuff/core/wiki#developer-information)
+  1. [Reporting Issues](https://github.com/wicketstuff/core/wiki#reporting-issues)
+  2. [Editing the Wiki](https://github.com/wicketstuff/core/wiki#editing-the-wiki)
+  3. [Gaining Commit (Push) Access](https://github.com/wicketstuff/core/wiki#gaining-commit-push-access)
+  4. [Current build status (Build Server)](https://github.com/wicketstuff/core/wiki#current-build-status-build-server)
+  5. [Release Message](https://github.com/wicketstuff/core/wiki#release-message)
+  6. [Java Version](https://github.com/wicketstuff/core/wiki#java-version)
+  7. [How to contribute a new project](https://github.com/wicketstuff/core/wiki#how-to-contribute-a-new-project)
+  8. [Code Formatting](https://github.com/wicketstuff/core/wiki#code-formatting)
+  9. [Naming convention for test cases](https://github.com/wicketstuff/core/wiki#naming-convention-for-test-cases)
+  10. [Licensing](https://github.com/wicketstuff/core/wiki#licensing)
+  11. [Git Workflow](https://github.com/wicketstuff/core/wiki#git-workflow)
+  12. [Alternate Workflow](https://github.com/wicketstuff/core/wiki#alternate-workflow)
+  13. [Helpful Git Commands](https://github.com/wicketstuff/core/wiki#helpful-git-commands)
+  14. [Release Process](https://github.com/wicketstuff/core/wiki#release-process)
+4. [Participating Projects](https://github.com/wicketstuff/core/wiki#participating-projects)
+
+# Introduction
+
 Wicket Stuff is a collection of open source projects for the Apache Wicket web framework created and maintained by the Wicket community. 
 
 The core release is essentially a container into which developers place their project that ensures that regular releases are made that pair the projects to a specific wicket version.
@@ -12,7 +35,7 @@ For example, if a user sees a org.wicketstuff:someproject artifact with a versio
 
 # Downloading Releases
 
-Although all participating projects are released under the wiketstuff-core umbrella you need to specify the artifacts of interest individually (see the **Participating Projects** section below for information on the artifact names).
+Although all participating projects are released under the wiketstuff-core umbrella you need to specify the artifacts of interest individually (see the **[Participating Projects](https://github.com/wicketstuff/core/wiki#participating-projects)** section below for information on the artifact names).
 
 Releases are available through [[maven central|http://repo2.maven.org/maven2/org/wicketstuff]] like this: 
 
@@ -213,12 +236,15 @@ The release version will match the current wicket release if the wicket release 
 (This is copied from the pom.xml initially, Developers please edit this page for your project and create a better name and link to your project page)
 
 * [[Annotation | Annotation ]] - Library to mount pages via Java annotations.
+* [[Annotation Event Dispatcher | AnnotationEventDispatcher]]
+* [[ Artwork | Artwork ]]
 * [[Async tasks | Async tasks]] - Allows managing of background processes.
 * [[Autocomplete Tag It | Autocomplete TagIt ]] - Integrates the jQuery UI widget Tag-it!
 * [[ BrowserId | BrowserId ]] - Integrates Mozillas BrowserId. A secure, distributed, and easy to use identification system.
-* [[ Artwork | Artwork ]]
 * [[Calendar Views | CalendarViews]]
 * [[Client and Server Validation | ClientAndServerValidation ]]
+* [[Closure Compiler | ClosureCompiler]]
+* [[ Common Serializer | CommonSerializer ]]
 * [[ Console | Console ]] - Provides support for executing code dynamically at runtime. Intended for debugging and testing purposes.
 * [[Context | Context ]] - Library to locate the components/models/modelsobjects in the hierarchy tree
 * [[Datatable Autocomplete | Datatable-Autocomplete ]] - Autocomplete using a datatable to show the options and the data coming from an in memory index (Trie).
@@ -228,6 +254,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Editable Grid | Editable-Grid]] - Editable Grid with Add/Edit/Delete Functionality all at once
 * [[ Eidogo | Eidogo ]]
 * [[ Facebook | Facebook ]] - Integrates the Facebook social plug-ins.
+* [[ Fast Serializer | FastSerializer ]]
 * [[ Fixed Feedback | FixedFeedback ]]
 * [[ Flot | Flot ]]
 * [[ GAE Initializer | Google AppEngine Initializer ]] - Auto-configures a Wicket application to be runable at Google AppEngine.
@@ -238,14 +265,16 @@ The release version will match the current wicket release if the wicket release 
 * [[Html Compressor | HtmlCompressor ]] - to minify html markup.
 * [[In Method Grid | InMethodGrid]] - A pageable data grid component with editable cells, fully ajaxified.
 * [[Input Events | InputEvents]]
-* [[ JQuery | JQuery]]
 * [[ Jasper Reports | JasperReports ]]
 * [[ JavaEE Inject | Java-EE-Inject ]] - Provides integration through Java EE 5 resource injection
 * [[ JEE Web Integration | JEE-Web-Integration ]] - Used to embed JEE web components into Wicket markup.
 * [[ JqPlot | JqPlot-Plugin-Integration ]] - A Versatile and Expandable jQuery Plotting Plugin.
+* [[ JQuery | JQuery]]
 * [[ JSLibraries | JSLibraries]]
 * [[ JSR-303 | JSR303 ]] 
 * [[ jWicket | jWicket ]]
+* [[ Kryo Serializer | KryoSerializer ]]
+* [[ Kryo 2 Serializer | Kryo2Serializer ]]
 * [[ Lazymodel | LazyModel ]] - Compile-time type safe models.
 * [[ Lightbox2 | Lightbox2-Plugin-Integration ]] - Lightbox is a simple, unobtrusive script used to overlay images on top of the current page.
 * [[ Logback | Logback ]] - Classes that can help with using wicket and logback together.
@@ -255,26 +284,34 @@ The release version will match the current wicket release if the wicket release 
 * [[ Misc | Misc ]] - In 1.5 this module was merged into [[Minis]].
 * [[ ModalX | ModalX]] - Lightweight framework for ModalWindow extensions simplifying modal form definition.
 * [[ Mootools Meiomask | Mootools-Meiomask-Plugin-Integration ]]
+* [[ Mount | Mount ]]
 * [[ Multi-Line Text Input | MultiTextInput ]]
 * [[ Object Auto Complete | ObjectAutoComplete ]] 
 * [[ Open Layers | OpenLayers ]]
+* [[ Open Layers 3 | OpenLayers3 ]]
 * [[ OSGi | OSGi ]]
 * [[ Phonebook | Phonebook ]]
 * [[ POI Integration | POI ]]
 * [[ Plugin | Plugin ]]
+* [[ Portlet | Portlet ]]
 * [[ Progress Bar | Progressbar ]] - A progress bar component.
 * [[ Prototype | Prototype ]] - Deprecated project (since Wicket 1.5).
 * [[ Push | Push ]]
 * [[ Scala Extensions | ScalaExtensions ]] - Improves the syntax of Wicket models when using the Scala programming language.
 * [[ Scriptaculous | Scriptaculous ]]
-* [[ Kryo Serializer | Kryo Serializer ]]
+* [[ Security | Security ]]
+* [[ Select 2 | Select2 ]]
+* [[ Servlet 3 | Servlet2 ]]
 * [[ Shiro Security | ShiroSecurity ]] 
 * [[ Simile Timeline | SimileTimeline ]]
 * [[ Site Map XML | SiteMapXML ]]
 * [[ SpringReference | SpringReference ]] - Alternative to @SpringBean for integrating wicket with spring.
+* [[ Stateless | Stateless ]]
 * [[ Theme | Theme ]]
-* [[ Tiny MCE | TinyMCE ]]
+* [[ Tiny MCE 3 | TinyMCE3 ]]
+* [[ Tiny MCE 4 | TinyMCE4 ]]
 * [[ Twitter | Twitter ]] - Contains Wicket components and behaviors to use the Twitter widgets.
+* [[ UI Serializer | UISerializer ]]
 * [[ UrlFragment | UrlFragment ]] - Bookmarkable AJAX components.
 * [[ Wicket7 | Wicket7 ]] - Provides implementations of Wicket core interfaces based on JDK7 goodies.
 * [[ Wicket REST annotations | Wicket-REST-annotations ]] - Provides support to implement REST API/services with Wicket.
