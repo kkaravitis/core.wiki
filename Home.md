@@ -300,7 +300,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Scala Extensions | ScalaExtensions ]] - Improves the syntax of Wicket models when using the Scala programming language.
 * [[ Scriptaculous | Scriptaculous ]]
 * [[ Security | Security ]]
-* [[ Select 2 | Select2 ]]
+* [[ Select 2 | Select2 ]] - Bridges Apache Wicket with [Select2](http://ivaynberg.github.io/select2/) components
 * [[ Servlet 3 | Servlet2 ]]
 * [[ Shiro Security | ShiroSecurity ]] 
 * [[ Simile Timeline | SimileTimeline ]]
@@ -308,8 +308,8 @@ The release version will match the current wicket release if the wicket release 
 * [[ SpringReference | SpringReference ]] - Alternative to @SpringBean for integrating wicket with spring.
 * [[ Stateless | Stateless ]]
 * [[ Theme | Theme ]]
-* [[ Tiny MCE 3 | TinyMCE3 ]]
-* [[ Tiny MCE 4 | TinyMCE4 ]]
+* [[ Tiny MCE 3 | TinyMCE3 ]] - Adds support for WYSIWYG editing (using [TinyMCE](www.tinymce.com/) 3) to Wicket
+* [[ Tiny MCE 4 | TinyMCE4 ]] - Adds support for WYSIWYG editing (using [TinyMCE](www.tinymce.com/) 4) to Wicket
 * [[ Twitter | Twitter ]] - Contains Wicket components and behaviors to use the Twitter widgets.
 * [[ UI Serializer | UISerializer ]]
 * [[ UrlFragment | UrlFragment ]] - Bookmarkable AJAX components.
