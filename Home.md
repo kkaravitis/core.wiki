@@ -255,6 +255,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Eidogo | Eidogo ]]
 * [[ Facebook | Facebook ]] - Integrates the Facebook social plug-ins.
 * [[ Fast Serializer | FastSerializer ]]
+* [[ Fast 2 Serializer | FastSerializer2 ]]
 * [[ Fixed Feedback | FixedFeedback ]]
 * [[ Flot | Flot ]]
 * [[ GAE Initializer | Google AppEngine Initializer ]] - Auto-configures a Wicket application to be runable at Google AppEngine.
