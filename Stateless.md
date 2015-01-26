@@ -1,0 +1,1 @@
+Documentation on [project's home page](https://github.com/wicketstuff/core/tree/master/jdk-1.7-parent/stateless-parent).
