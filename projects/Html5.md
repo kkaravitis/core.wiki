@@ -119,7 +119,7 @@ If onNotAvailable is called you can determine the cause via the **errorCode** pa
 
 The **errorMessage** parameter is mainly for debugging purposes since it does not have to contain a meaningful message which can be directly delegated to the user.
 
-### HTML5 Shapes
+## HTML5 Shapes
 
 The shapes are currently not working within in FF and IE, but all other browser are supporting shapes. They are used to let inline elements like text move along them - for example around one side of a background picture.
 
