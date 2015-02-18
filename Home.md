@@ -49,9 +49,9 @@ Releases are available through [[maven central|http://repo2.maven.org/maven2/org
 
 ## Current Stable Releases
 
-* 1.4.23 tracks Wicket 1.4.23 (released February 05, 2014)
-* 1.5.12 tracks Wicket 1.5.12 (released September 4, 2014)
-* 6.17.0 tracks Wicket 6.17.0 (released August 29, 2014)
+* 1.4.23 tracks Wicket 1.4.23 (released February, 2014)
+* 1.5.10 tracks Wicket 1.5.10 (released September, 2013)
+* 6.19.0 tracks Wicket 6.19.0 (released February, 2015)
 
 All releases since 1.4.7 are available through [[maven central|http://repo1.maven.org/maven2/org/wicketstuff]] and [[oss.sonatype.org | https://oss.sonatype.org/content/repositories/releases/org/wicketstuff]]
 
