@@ -24,6 +24,15 @@ A possible alternative to this component is the Wicket Stuff Table component.
 
 ## Maven Stable
 ```xml
+
+Since version 1.5-RC5.1.1:
+<dependency>
+    <groupId>org.wicketstuff</groupId>
+    <artifactId>wicketstuff-inmethod-grid</artifactId>
+    <version>6.19.0</version>
+</dependency>
+
+Prior version 1.5-RC5.1.1:
 <dependency>
     <groupId>org.wicketstuff</groupId>
     <artifactId>inmethod-grid</artifactId>
@@ -37,8 +46,8 @@ A possible alternative to this component is the Wicket Stuff Table component.
 ```xml
 <dependency>
     <groupId>org.wicketstuff</groupId>
-    <artifactId>inmethod-grid</artifactId>
-    <version>1.4-SNAPSHOT</version>
+    <artifactId>wicketstuff-inmethod-grid</artifactId>
+    <version>6.0-SNAPSHOT</version>
 </dependency>
 
 <repository>
