@@ -44,7 +44,7 @@ Take a look at a simple HTML file displaying a table with 3 columns:
 Now take a look at the Java code:
 
 ```java
-DemoDataTable table = new DemoDatatable("table");
+DemoDatatable table = new DemoDatatable("table");
 add(table);
 
 List<String[]> rows = ...
