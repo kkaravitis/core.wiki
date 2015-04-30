@@ -315,4 +315,9 @@ TODOS:
 
 
 ## Further reading
+
 For more info see the [[javadoc of the classes | https://github.com/wicketstuff/core/tree/master/jdk-1.6-parent/wicket-html5-parent/wicket-html5]]. For a complete example see the [[wicketstuff-html5-examples | https://github.com/wicketstuff/core/tree/master/jdk-1.6-parent/wicket-html5-parent/wicket-html5-examples]] web application.
+
+## Important
+
+Classes Html5Video / Html5Audio / Html5Media / MediaSource have been removed since wicketstuff-html5 < 7.0.0-M6, because of integration into the wicket core.
