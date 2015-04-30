@@ -1,7 +1,7 @@
 # Html5 Project
 
 ## About
-The wicket-html5 module contains classes that give wicket support for using exciting new Html5 features like **FileApi**, **Geolocation**, **&lt;video>**, **&lt;audio>**.
+The wicket-html5 module contains classes that give wicket support for using exciting new Html5 features like **FileApi**, **Geolocation**, (**&lt;video&gt;**, **&lt;audio&gt;** only in 6.x and previous since in 7.0.0 it is integrated into wicket core).
 
 ## Maven snippet
 Add this to your pom.xml:
