@@ -27,6 +27,32 @@ Similar to wicket's StringValidator this class can be used to construct exact le
 ### DefaultInvisibleFeedbackPanel
 A simple FeedbackPanel variant which is only visible if there are messages attached to it. Useful if your designer is putting always visible elements (like border, sign image) on your feedback panels.
 
+### ReplacingResourceModel (6.20.0 / 7.0.0-M6)
+
+The ReplacingResourceModel is used to replaced other keys marked up like ${key} with their corresponding values in the given key. The replacing mechanism also uses the default way to get the localized String.
+
+Java:
+```java
+add(new Label("label", new ReplacingResourceModel("key2")));
+```
+
+HTML:
+<pre>
+&lt;span wicket:id="label"&gt;&lt;/span&gt;
+</pre>
+
+Properties:
+<pre>
+key1=value of key1
+key2=value of key2 contains ${key1}
+</pre>
+
+Output:
+<pre>
+value of key2 contains value of key1
+</pre>
+
+
 ## Dependencies
 Wicketstuff-minis depends only on [[wicket | http://wicket.apache.org]].
 
