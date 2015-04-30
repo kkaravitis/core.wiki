@@ -208,6 +208,9 @@ Installing the Signal Server:
 * Start the signal server with "node server.js"
 * The listening port is 8000
 
+Installing STUN server:
+* Follow the instructions at http://www.stunprotocol.org/
+
 Wicket Java Integration:
 * Use the WebRTC class to display the video conference
 * Override getLocalVideo and put in the local video instantiation
