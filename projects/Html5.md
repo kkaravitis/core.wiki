@@ -323,4 +323,4 @@ For more info see the [[javadoc of the classes | https://github.com/wicketstuff/
 
 ## Important
 
-Classes Html5Video / Html5Audio / Html5Media / MediaSource have been removed since wicketstuff-html5 < 7.0.0-M6, because of integration into the wicket core.
+Classes Html5Video / Html5Audio / Html5Media / MediaSource have been removed since wicketstuff-html5 < 7.0.0-M6, because of integration into the wicket core. For further information see http://ci.apache.org/projects/wicket/guide/7.x
