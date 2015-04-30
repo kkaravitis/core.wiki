@@ -287,13 +287,6 @@ Further information:
 * https://github.com/HenrikJoreteg/SimpleWebRTC
 * https://github.com/HenrikJoreteg/webrtc.js
 
-TODO:
-* Sharing screen
-* ~~Bugfix if someone does not allow audio / video -> exception handling~~
-* ~~Update volume bars as meter (see SimpleWebRTC demo)~~
-* ~~Dummy GIF if someone entered the room without having a web cam~~
-* ~~Because of a little issue the remote volume visuals are not shown: https://github.com/HenrikJoreteg/SimpleWebRTC/issues/203 - have to update the libraries if fixed. -- Fixed - that was a fast response of fippo less then 10 minutes - awesome!~~
-
 Special thanks to:
 * Jörn Zaefferer who helped me out with NodeJS. :-)
 
@@ -312,10 +305,6 @@ HTML:
 
 Further information:
 * http://www.html5rocks.com/en/tutorials/canvas/integrating/
-
-TODOS:
-* ~~Follow the suggestion of Sven Meier and replace the stream with ResourceReference. See: http://apache-wicket.1842946.n4.nabble.com/CanvasImage-base64-content-in-HTML-pages-td4669414.html~~
-
 
 ## Further reading
 
