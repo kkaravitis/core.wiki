@@ -119,7 +119,7 @@ If onNotAvailable is called you can determine the cause via the **errorCode** pa
 
 The **errorMessage** parameter is mainly for debugging purposes since it does not have to contain a meaningful message which can be directly delegated to the user.
 
-## HTML5 Shapes
+## HTML5 Shapes (Wicketstuff 7.0.0-M5 / 6.19.0)
 
 The shapes are currently not working within in FF and IE, but all other browser are supporting shapes. They are used to let inline elements like text move along them - for example around one side of a background picture.
 
@@ -149,7 +149,7 @@ Further information:
 * http://www.html5rocks.com/en/tutorials/shapes/getting-started/
 * http://dev.w3.org/csswg/css-shapes/
 
-## WebVTT API
+## WebVTT API (Wicketstuff 7.0.0-M6)
 
 The WebVTT API is used to generate dynamically internationalized subtitles in Wicket videos. So you only have to record a video once and apply subtitles for each language. Note if you want to use cue-spans that closes in the middle set it as text (with #setString(String)) Example: &lt;v fred&gt;Hi everyone&lt;/v&gt; &lt;b&gt;HIII&lt;/b&gt;
 
@@ -197,7 +197,7 @@ video.add(track);
 add(video);
 ```
 
-##WebRTC API
+##WebRTC API (Wicketstuff 7.0.0-M6)
 
 In order to use the integration of WebRTC you have to process the following steps which are required for the data transfer / the communication layer. There are two servers required to communicate. The first is the STUN / TURN server so that the clients can communicate even if they are behind a NAT. The second is a signal server which provides a websocket layer so that the client can update data of other clients. For default the public google STUN server is used stun.l.google.com:19302. 
 
@@ -294,7 +294,7 @@ TODO:
 Special thanks to:
 * Jörn Zaefferer who helped me out with NodeJS. :-)
 
-## Canvas Image
+## Canvas Image (Wicketstuff 7.0.0-M6 / 6.20.0)
 The canvas image allows you to render the image content as base64 encoded content into the html page. (Example: src="data:image/jpeg;base64,......") The benefit is for example, that you could create HTML EMails without external image resources.
 
 Java:
@@ -312,8 +312,6 @@ Further information:
 
 TODOS:
 * ~~Follow the suggestion of Sven Meier and replace the stream with ResourceReference. See: http://apache-wicket.1842946.n4.nabble.com/CanvasImage-base64-content-in-HTML-pages-td4669414.html~~
-
-
 
 
 ## Further reading
