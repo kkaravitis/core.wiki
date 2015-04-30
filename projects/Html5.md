@@ -210,7 +210,7 @@ Installing the Signal Server:
 
 Wicket Java Integration:
 * Use the WebRTC class to display the video conference
-* The video id defined by overriding getLocalVideoId is the one you created the Video media tag with (Important: setOutputMarkupId(true) - for the video tag)
+* Override getLocalVideo and put in the local video instantiation
 * getRoomName() is used to configure the room name people are able to join to and - this name can be dynamically provided from the wicket application
 * Use getSocketIOUrl() to configure the url to the signal server (Example:http://192.168.2.110:8000)
 
