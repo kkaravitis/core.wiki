@@ -290,17 +290,17 @@ Further information:
 Special thanks to:
 * Jörn Zaefferer who helped me out with NodeJS. :-)
 
-## Canvas Image (Wicketstuff 7.0.0-M6 / 6.20.0)
-The canvas image allows you to render the image content as base64 encoded content into the html page. (Example: src="data:image/jpeg;base64,......") The benefit is for example, that you could create HTML EMails without external image resources.
+## InlineImage (Wicketstuff 7.0.0-M6 / 6.20.0)
+The inline image allows you to render the image content as base64 encoded content into the html page. (Example: src="data:image/jpeg;base64,......") The benefit is for example, that you could create HTML EMails without external image resources.
 
 Java:
 ```java
-add(new CanvasImage("canvasImage", 
+add(new InlineImage("inlineimage", 
 new PackageResourceReference(this.getClass(), "test.png")));
 ```
 HTML:
 <pre>
-&lt;img wicket:id="canvasImage" /&gt;
+&lt;img wicket:id="inlineimage" /&gt;
 </pre>
 
 Further information:
