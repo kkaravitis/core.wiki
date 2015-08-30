@@ -10,15 +10,16 @@
   3. [Gaining Commit (Push) Access](https://github.com/wicketstuff/core/wiki#gaining-commit-push-access)
   4. [Current build status (Build Server)](https://github.com/wicketstuff/core/wiki#current-build-status-build-server)
   5. [Release Message](https://github.com/wicketstuff/core/wiki#release-message)
-  6. [Java Version](https://github.com/wicketstuff/core/wiki#java-version)
-  7. [How to contribute a new project](https://github.com/wicketstuff/core/wiki#how-to-contribute-a-new-project)
-  8. [Code Formatting](https://github.com/wicketstuff/core/wiki#code-formatting)
-  9. [Naming convention for test cases](https://github.com/wicketstuff/core/wiki#naming-convention-for-test-cases)
-  10. [Licensing](https://github.com/wicketstuff/core/wiki#licensing)
-  11. [Git Workflow](https://github.com/wicketstuff/core/wiki#git-workflow)
-  12. [Alternate Workflow](https://github.com/wicketstuff/core/wiki#alternate-workflow)
-  13. [Helpful Git Commands](https://github.com/wicketstuff/core/wiki#helpful-git-commands)
-  14. [Release Process](https://github.com/wicketstuff/core/wiki#release-process)
+  6. [Toolchains](https://github.com/wicketstuff/core/wiki#toolchains)
+  7. [Java Version](https://github.com/wicketstuff/core/wiki#java-version)
+  8. [How to contribute a new project](https://github.com/wicketstuff/core/wiki#how-to-contribute-a-new-project)
+  9. [Code Formatting](https://github.com/wicketstuff/core/wiki#code-formatting)
+  10. [Naming convention for test cases](https://github.com/wicketstuff/core/wiki#naming-convention-for-test-cases)
+  11. [Licensing](https://github.com/wicketstuff/core/wiki#licensing)
+  12. [Git Workflow](https://github.com/wicketstuff/core/wiki#git-workflow)
+  13. [Alternate Workflow](https://github.com/wicketstuff/core/wiki#alternate-workflow)
+  14. [Helpful Git Commands](https://github.com/wicketstuff/core/wiki#helpful-git-commands)
+  15. [Release Process](https://github.com/wicketstuff/core/wiki#release-process)
 4. [Participating Projects](https://github.com/wicketstuff/core/wiki#participating-projects)
 
 # Introduction
@@ -35,7 +36,7 @@ For example, if a user sees a org.wicketstuff:someproject artifact with a versio
 
 # Downloading Releases
 
-Although all participating projects are released under the wiketstuff-core umbrella you need to specify the artifacts of interest individually (see the **[Participating Projects](https://github.com/wicketstuff/core/wiki#participating-projects)** section below for information on the artifact names).
+Although all participating projects are released under the wicketstuff-core umbrella you need to specify the artifacts of interest individually (see the **[Participating Projects](https://github.com/wicketstuff/core/wiki#participating-projects)** section below for information on the artifact names).
 
 Releases are available through [[maven central|http://repo2.maven.org/maven2/org/wicketstuff]] like this: 
 
@@ -137,7 +138,23 @@ So the first line of your commit is important since it will appear in this listi
 
 Full documentation about releasing can be found at [[ Wicket Stuff Core Release Process | Wicket Stuff Core Release Process ]]
 
-## Java Version
+## Toolchains
+
+To get rid of the distinction between JDK-versions on the folder level, the wicket-6x branch and all succeeding branches are now using [toolchains](https://maven.apache.org/guides/mini/guide-using-toolchains.html) (see [mailinglist](http://mail-archives.apache.org/mod_mbox/wicket-dev/201508.mbox/%3CCAMomwMoseQV4qTdfZxM=NyKVZEjYPOqRhS3S7ELzwcw31OuRfw@mail.gmail.com%3E) for more details). Thus you need to create a toolchains.xml in your .m2 directory in order to be able to compile wicketstuff.
+
+The default JDK on the wicket-6x branch is version 1.6.
+The default JDK on the master branch is version 1.7.
+
+If you create a new project which is in need of a higher version than the default one, you can overwrite these settings in your pom.xml like this:
+
+>     <properties>
+>         <maven.compiler.source>1.8</maven.compiler.source>
+>         <maven.compiler.target>1.8</maven.compiler.target>
+>     </properties>
+
+
+
+## Java Version (before using toolchains)
 
 Wicket 1.4.x and wicket 1.5.x is compiled under Java 5 so the default is to have your project in the jdk-1.5-parent sub directory.
 
@@ -153,7 +170,7 @@ Wicket 7.x will be compiled using Java 7 / Servlet 3 API so there will be a jdk-
 
 ## How to contribute a new project
 
-Create a new subdirectory in `jdk-1.5-parent` or jdk-1.6-parent` to contain your project artifacts.  The suggested structure is:
+Create a new subdirectory to contain your project artifacts.  The suggested structure is:
 
 * `/yourproject-parent` with a **pom** packaging.
 * `/yourproject-parent/yourproject` with a **jar** packaging
@@ -166,7 +183,7 @@ i.e. not wicketstuff-datatable-autocomplete but datatable-autocomplete.
 
 i.e. ```<artifactId>wicketstuff-datatable-autocomplete</artifactId>```
 
-Then edit the **modules** section of the `jdk-1.5-parent/pom.xml` or `jdk-1.6-parent/pom.xml` to include the top level directory of your project.  This is what tells the core build process to also process your module and is what will get your project included in the SNAPSHOT and release versions of wicketstuff-core.
+Then edit the **modules** section of the `pom.xml` to include the top level directory of your project.  This is what tells the core build process to also process your module and is what will get your project included in the SNAPSHOT and release versions of wicketstuff-core.
 
 
 ## Code Formatting
