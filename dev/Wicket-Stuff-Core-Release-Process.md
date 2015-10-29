@@ -58,7 +58,7 @@ Seventh we build the release artifacts and stage them through oss.sonatype.org:
 A) Build the core artifacts
 
 ```text
-MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true [-Dgpg.passphrase=yourGpgPassPhrase] -DperformRelease=true clean deploy
+MAVEN_OPTS=-Xmx512m mvn -DperformRelease=true [-Dgpg.passphrase=yourGpgPassPhrase] clean deploy
 ```
 
 Eight we close the staging repository and check that everything was uploaded properly using the oss.sonatype.org release account.
