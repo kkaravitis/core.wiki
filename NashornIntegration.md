@@ -97,4 +97,4 @@ You have to grant access to every resource which is required within the script t
 
 Important!!!
 -----
-**Beware that this integration try to make run scripts as save as possible, but there are a lot of way to may bypass this security attempts.**
+**Beware that this integration try to make run scripts as save as possible, but there are a lot of ways to may bypass this security attempts. So ensure not to make this interface public**
