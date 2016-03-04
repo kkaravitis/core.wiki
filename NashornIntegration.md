@@ -88,7 +88,8 @@ Security
 You are also able to add a security manager which only activated within a thread running the scripts the implementation is NashornSecurityManager and used like this:
 
 ```java
-System.setProperty("java.security.policy", MyClass.class.getResource("nashorn.policy").toString());
+System.setProperty("java.security.policy", 
+MyClass.class.getResource("nashorn.policy").toString());
 System.setSecurityManager(new NashornSecurityManager(false));
 ````
 
