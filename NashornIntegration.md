@@ -100,6 +100,11 @@ System.setSecurityManager(new NashornSecurityManager(false));
 
 You have to grant access to every resource which is required within the script thread. An example can be found in the javadoc of the security manager itself. If you change the boolean to true the current thread is also checked by the manager.
 
+Links
+-----
+* Nice tutorial for nashorn: http://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial/
+* Oracle technology network article: http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html
+
 Important!!!
 -----
 **Beware that this integration try to make run scripts as save as possible, but there are a lot of ways to may bypass this security attempts. So ensure not to make this interface public**
