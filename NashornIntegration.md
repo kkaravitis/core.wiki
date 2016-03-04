@@ -90,7 +90,7 @@ x;
 
 Security
 -----
-You are also able to add a security manager which only activated within a thread running the scripts the implementation is NashornSecurityManager and used like this:
+You are also able to add a security manager which is only activated within a thread running the scripts the implementation is NashornSecurityManager and used like this:
 
 ```java
 System.setProperty("java.security.policy", 
