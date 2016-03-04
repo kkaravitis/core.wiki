@@ -6,7 +6,7 @@ Another feature is that you are able to monitor the actual allocated bytes of th
 
 Setup
 -----
-WebApplication
+WebApplication:
 ```java
 public class NashornApplication extends WebApplication
 {
@@ -78,3 +78,22 @@ public class NashornApplication extends WebApplication
 	}
 }
 ```
+
+Usage
+-----
+Simply post a script to http://&lt;domain&gt;:&lt;port&gt;/nashorn and access the nashornObject within that script
+
+Security
+-----
+You are also able to add a security manager which only activated within a thread running the scripts the implementation is NashornSecurityManager and used like this:
+
+```java
+System.setProperty("java.security.policy", MyClass.class.getResource("nashorn.policy").toString());
+System.setSecurityManager(new NashornSecurityManager(false));
+````
+
+You have to grant access to every resource which is required within the script thread. An example can be found in the javadoc of the security manager itself. If you change the boolean to true the current thread is also checked by the manager.
+
+Important!!!
+-----
+**Beware that this integration try to make run scripts as save as possible, but there are a lot of way to may bypass this security attempts.**
