@@ -22,7 +22,10 @@ public class NashornApplication extends WebApplication
 	@Override
 	protected void init()
 	{
-		// 31457280 => 30mb
+		// Initial thread pool of 10 concurrent scripts
+		// Maximum run duration 5 Seconds
+		// Memory check interval 10 seconds (optional)
+		// Allowed memory 31457280 => 30mb (optional, but requires check interval)
 		mountResource("/nashorn", new NashornResourceReference("nashorn", 10, 5, TimeUnit.SECONDS,
 			10, TimeUnit.MILLISECONDS, 31457280)
 		{
@@ -32,25 +35,29 @@ public class NashornApplication extends WebApplication
 			@Override
 			protected void setup(Attributes attributes, Bindings bindings)
 			{
-				bindings.put("nashornObject", nashornObject); // which objects are going to be accessable
+				// which objects are going to be accessable
+				bindings.put("nashornObject", nashornObject); 
 			}
 
 			@Override
 			protected Writer getWriter()
 			{
-				return new BufferedWriter(new OutputStreamWriter(System.out)); // Where to write output
+				// Where to write output
+				return new BufferedWriter(new OutputStreamWriter(System.out)); 
 			}
 
 			@Override
 			protected Writer getErrorWriter()
 			{
-				return new BufferedWriter(new OutputStreamWriter(System.out)); // Where to write errors
+				// Where to write errors
+				return new BufferedWriter(new OutputStreamWriter(System.out));
 			}
 
 			@Override
 			protected boolean isDebug()
 			{
-				return true; // Outputs AST information and other stuff while executing the actual script
+				// Outputs AST information and other stuff while executing the actual script
+				return true;
 			}
 
 			protected ClassFilter getClassFilter()
@@ -61,7 +68,8 @@ public class NashornApplication extends WebApplication
 					@Override
 					public boolean exposeToScripts(String name)
 					{
-						return false; // which classes are allowed to be accessed (name is full qualified)
+						// which classes are allowed to be accessed (name is full qualified)
+						return false; 
 					}
 				};
 			}
