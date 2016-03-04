@@ -304,6 +304,7 @@ The release version will match the current wicket release if the wicket release 
 * [[ Mootools Meiomask | Mootools-Meiomask-Plugin-Integration ]]
 * [[ Mount | Mount ]]
 * [[ Multi-Line Text Input | MultiTextInput ]]
+* [[ Nashorn Integration | NashornIntegration ]] - Integration to run JavaScript on ServerSide
 * [[ Object Auto Complete | ObjectAutoComplete ]] 
 * [[ Open Layers | OpenLayers ]]
 * [[ Open Layers 3 | OpenLayers3 ]]
