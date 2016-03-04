@@ -104,6 +104,7 @@ Links
 -----
 * Nice tutorial for nashorn: http://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial/
 * Oracle technology network article: http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html
+* Oracle nashorn guids: https://docs.oracle.com/javase/8/docs/technotes/guides/scripting/nashorn/api.html
 
 Important!!!
 -----
