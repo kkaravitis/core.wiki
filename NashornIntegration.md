@@ -60,6 +60,7 @@ public class NashornApplication extends WebApplication
 				return true;
 			}
 
+			@Override
 			protected ClassFilter getClassFilter()
 			{
 				// default is to allow nothing!
