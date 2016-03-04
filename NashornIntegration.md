@@ -81,7 +81,12 @@ public class NashornApplication extends WebApplication
 
 Usage
 -----
-Simply post a script to http://&lt;domain&gt;:&lt;port&gt;/nashorn and access the nashornObject within that script
+Simply post a JavaScript to http://&lt;domain&gt;:&lt;port&gt;/nashorn and access the nashornObject within that script. The last value / function call in that script is going to be returned as response. Example in which 3 is going to be returned to the client:
+
+```javascript
+var x = 3;
+x;
+```
 
 Security
 -----
