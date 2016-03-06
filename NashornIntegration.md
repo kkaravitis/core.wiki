@@ -109,4 +109,4 @@ Links
 
 Important!!!
 -----
-**Beware that this integration try to make run scripts as save as possible, but there are a lot of ways to may bypass this security attempts. So ensure not to make this interface public**
+**Beware that this integration try to make run scripts as safe as possible, but there are a lot of ways to may bypass this security attempts. So ensure not to make this interface public**
