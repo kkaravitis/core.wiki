@@ -25,32 +25,32 @@ In your pom.xml add the following dependency
 In order to be able to download SNAPSHOT releases dependencies add the following in your pom.xml
 
 ```xml
-         <repositories>
-		<!-- for wicket snapshots -->
-		<repository>
-			<id>wicket-snapshots</id>
-			<name>Apache Wicket Snapshots</name>
-			<url>https://repository.apache.org/content/repositories/snapshots</url>
-			<snapshots>
-				<enabled>true</enabled>
-			</snapshots>
-			<releases>
-				<enabled>false</enabled>
-			</releases>
-		</repository>
-		<!-- for wicket bootstrap snapshots -->
-		<repository>
-			<id>sonatype-nexus-snapshots</id>
-			<name>Sonatype Nexus Snapshots</name>
-			<url>http://oss.sonatype.org/content/repositories/snapshots</url>
-			<snapshots>
-				<enabled>true</enabled>
-			</snapshots>
-			<releases>
-				<enabled>false</enabled>
-			</releases>
-		</repository>
-	</repositories>
+<repositories>
+   <!-- for wicket snapshots -->
+   <repository>
+      <id>wicket-snapshots</id>
+      <name>Apache Wicket Snapshots</name>
+      <url>https://repository.apache.org/content/repositories/snapshots</url>
+      <snapshots>
+	 <enabled>true</enabled>
+      </snapshots>
+      <releases>
+	 <enabled>false</enabled>
+      </releases>
+   </repository>
+   <!-- for wicket bootstrap snapshots -->
+   <repository>
+      <id>sonatype-nexus-snapshots</id>
+      <name>Sonatype Nexus Snapshots</name>
+      <url>http://oss.sonatype.org/content/repositories/snapshots</url>
+      <snapshots>
+	 <enabled>true</enabled>
+      </snapshots>
+      <releases>
+	 <enabled>false</enabled>
+      </releases>
+    </repository>
+</repositories>
 ```
 
  
