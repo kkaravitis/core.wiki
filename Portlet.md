@@ -19,5 +19,6 @@ In your pom.xml add the following dependency
    <groupId>org.wicketstuff</groupId>
    <artifactId>wicketstuff-portlet</artifactId>
    <version>6.0-SNAPSHOT</version>
+   <!--<version>7.3.0-SNAPSHOT</version>-->
 </dependency>
 ```
