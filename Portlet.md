@@ -14,6 +14,10 @@ The wicketstuff-portlet is functional with the following versions of Apache Wick
 
 In your pom.xml add the following dependency
 
-`<dependency>
+```xml
+<dependency>
    <groupId>org.wicketstuff</groupId>
-   <artifactId>wicketstuff-portlet</artifactId><version>6.0-SNAPSHOT</version></dependency>`
+   <artifactId>wicketstuff-portlet</artifactId>
+   <version>6.0-SNAPSHOT</version>
+</dependency>
+```
